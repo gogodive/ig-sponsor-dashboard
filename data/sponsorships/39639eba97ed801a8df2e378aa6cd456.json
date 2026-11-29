@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-28",
       "frozen": false,
-      "days_since_post": 0,
+      "days_since_post": 1,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -229,7 +229,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 73,
+      "days_since_post": 74,
       "computed": {
         "er": 0.0003049361539927578,
         "vs_baseline": null,
@@ -335,7 +335,7 @@
         "captured_at": "2026-09-27T08:25:49.590448+09:00"
       },
       "frozen": true,
-      "days_since_post": 92,
+      "days_since_post": 93,
       "computed": {
         "er": 0.0005717552887364208,
         "vs_baseline": 2.142857142857143,
