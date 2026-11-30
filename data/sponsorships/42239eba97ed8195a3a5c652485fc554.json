@@ -9,60 +9,113 @@
     "서포터즈"
   ],
   "manager": "김호진",
-  "followers_notion_raw": "",
+  "followers_notion_raw": "658",
   "product_value_krw": null,
   "delivery_date": "2026-11-01",
   "output_link_prop": null,
   "username": "ur___jung",
-  "followers_notion": null,
+  "followers_notion": 658,
   "posts": [
-    {
-      "notion_row_id": "42839eba-97ed-814b-a206-cd68736d3edd",
-      "url": "https://www.instagram.com/reel/DgPktZHSIrb/",
-      "shortcode": "DgPktZHSIrb",
-      "media_kind": "릴스",
-      "upload_date_notion": null,
-      "first_seen": "2026-11-30",
-      "frozen": false,
-      "days_since_post": 0,
-      "computed": {
-        "er": null,
-        "vs_baseline": null,
-        "cost_per_eng": null,
-        "cost_per_view": null
-      }
-    },
     {
       "notion_row_id": "42239eba-97ed-810f-850f-dec29f0d52e8",
       "url": "https://www.instagram.com/p/DgCX4zPkZRJ/",
       "shortcode": "DgCX4zPkZRJ",
       "media_kind": "피드",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-23",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 6,
+      "days_since_post": 8,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
+        "er": 0.1276595744680851,
+        "vs_baseline": 0.8,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-22T08:26:31.000Z",
+      "permalink": "https://www.instagram.com/p/DgCX4zPkZRJ/",
+      "thumbnail": "https://instagram.fbrs4-2.fna.fbcdn.net/v/t51.82787-15/921270490_18642003511059735_6611780896922353375_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTg4ODIxODU3MDM1NTA5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=6Wc3JNA_ZH4Q7kNvwF7m5LH&_nc_oc=AdryD2-rULQsbIlUDPgqVEhMXYgmEucsVknCD--cyrZOx_dpevUrUz6dIFNthwnqNOc&_nc_zt=23&_nc_ht=instagram.fbrs4-2.fna&_nc_gid=d9gKZh-yO5j18s0t5cMo-A&_nc_ss=70b8c&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQXUb8oTx3z0F4Fl1HnabBpIP4-ByQfGxtHXqk4nyH3Psw&oe=6B1307ED",
+      "caption": "고고 다이브 강습후기💛💛\n프리다이빙은 처음이라 걱정반,,설렘반으로 출발🤿\n많이 도와주셔서 첫강 무사 완료☺️☺️\n#고고서포터즈 #고고다이브 #인투더블루 \n\n이론교육듣고 나니 이해가 쏙쏙 잘 됐다!!! 그동안 이해가 안간 것들까지 듣게 되어서 좋았습니댜\n\n실제 수영장 입수!!! 설명해주신대로 하니 생각보다 어렵지 않던 이퀄,,, 사람마다 다르다던데 나 역시 물속성 인간,,,?🐟🐟🐠🐠🐠\n\n빨리 바다에서도 이렇게 잘 들어가보고 싶다아아🥹💕\n\n되게 잘 했다고 생각했는데 영상보고 엄청 웃은 ㅋㅋㅋㅋㅋㅋㅋㅋ 예쁘게 수영하기 어렵다🤿🤿\n\n일단 ",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "owner_username": "ur___jung",
+      "metrics": {
+        "likes": 68,
+        "comments": 16
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": null,
+          "likes": 68,
+          "comments": 16
+        }
+      ],
+      "baseline": {
+        "views_median": null,
+        "eng_median": 105,
+        "n": 5,
+        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+      },
+      "analysis": {
+        "d3": {
+          "one_liner": "평소대비 0.80x로 다소 저조하나 참여율 12.8%는 양호, 상품가액 미상으로 비용효율 판단 보류",
+          "days": 8,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "좋아요 68 · 댓글 16 · ER 12.8% · 평소대비 0.8x (D+8)"
     },
     {
       "notion_row_id": "42239eba-97ed-8135-89c6-cd3bca9fa821",
       "url": "https://www.instagram.com/reel/DfsAE11Mrt9/",
       "shortcode": "DfsAE11Mrt9",
       "media_kind": "릴스",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 6,
+      "days_since_post": 16,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
+        "er": 0.08206686930091185,
+        "vs_baseline": 0.760694514343231,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-13T16:04:23.000Z",
+      "permalink": "https://www.instagram.com/p/DfsAE11Mrt9/",
+      "thumbnail": "https://scontent-dfw5-2.cdninstagram.com/v/t51.71878-15/901959128_1120940107410511_537357037078242751_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTU5NjA5OTI2ODQ5MjE1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=ZAzQqRoTEQEQ7kNvwFJ4DNO&_nc_oc=AdrOJlm5yyllXnFQRwsSUyX1qb4uhCU1fQAouLhHfSCdYSNWkdiqxvoKXEJ2rHhVCmVwmLVA0_PlY_W6OzKmTV1h&_nc_zt=23&se=-1&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=l8lUILDNGjPEx-EwoZtAww&_nc_ss=70b8c&_nc_ct=RQosPBUIFQolAgAAAA&oh=00_AQW5XAT48J30eKLuhZGZ5vkAzmoAZDiX4vof1EQQB9spWw&oe=6B131878",
+      "caption": "고고다이브와 함께 물친자 2막 시작🐟💕\n\n고고다이브 서포터즈 활동을 시작했어요:)\n시작하기에 앞서 프리다이빙에 필요한 모든 제품들을 @gogodive 하나씩 준비해주셨는데요!! 입문자로써 어떤 것들이 필요한지 차근차근 같이 알아가봐요🦀\n\n🤿젤로 마스크 & 롤업 스노클\n💙 리버티 핀 & 메쉬백\n👕 고고 후드티 & 반팔티\n🏊🏻‍♀️ 수건 & 수모\n🍋 지비츠 & 스티커 팩 & 네임택\n\n앞으로 프리다이빙 입문과정, 바닷속세상이 궁금하다면\n고고다이브 서포터즈 활동 많관부🌟\n\n#고고다이브 #고고서포터즈 #인투더블루 #프리다이빙",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "ur___jung",
+      "metrics": {
+        "views": 3023,
+        "likes": 46,
+        "comments": 8
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": 3023,
+          "likes": 46,
+          "comments": 8
+        }
+      ],
+      "baseline": {
+        "views_median": 3974.0,
+        "eng_median": 99.5,
+        "n": 12,
+        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+      },
+      "analysis": {
+        "d14": {
+          "one_liner": "평소대비 0.76x로 다소 부진하나 조회 3천(팔로워 4.6배)·참여율 8.2%는 양호, 상품가 미확인으로 비용효율 판단 보류",
+          "days": 16,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "조회 3,023 · 좋아요 46 · 댓글 8 · ER 8.2% · 평소대비 0.8x (D+16)"
     }
   ],
   "flags": {
@@ -72,5 +125,6 @@
     "account_unavailable": false
   },
   "child_db_id": "85c39eba-97ed-8279-8a85-010871e27468",
-  "followers": null
+  "followers": 658,
+  "last_written_score": 78
 }

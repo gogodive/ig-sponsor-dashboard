@@ -71,7 +71,7 @@
       "frozen": true,
       "days_since_post": 52,
       "computed": {
-        "er": 0.010410505146101976,
+        "er": 0.010378990407296744,
         "vs_baseline": 0.9450738787657286,
         "cost_per_eng": 130.20833333333334,
         "cost_per_view": 3.798132699850837
@@ -141,7 +141,7 @@
       "frozen": true,
       "days_since_post": 50,
       "computed": {
-        "er": 0.01496510114752159,
+        "er": 0.01491979871048907,
         "vs_baseline": 0.7463126843657817,
         "cost_per_eng": 90.57971014492753,
         "cost_per_view": null
@@ -166,7 +166,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-10-20T09:45:31.000Z",
       "permalink": "https://www.instagram.com/p/DetibOwIykV/",
-      "thumbnail": "https://instagram.fjoi2-1.fna.fbcdn.net/v/t51.82787-15/858025968_2670119293425998_5074229610256282966_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjAxNDI0NzkwNDIyNTU1NzI2NzAxMTkyODY3NTkzMzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=7tCp8paWcsIQ7kNvwFcJoCK&_nc_oc=Adph7ZosFrHhybDjG1vTAp_drkNzuQr7bQ8F0qguWp2KzpUxQrsorbEIGPE_cq6yNVSrMfHvTB7B0_ZsCxg97XoI&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fjoi2-1.fna&_nc_gid=pS9tgycs_FNnyX9ulhDZjw&_nc_ss=7a20f&oh=00_AQQB2zwBBfGam0uF7qUoXHteeMs0uPfhu7YmnEipMPxeEg&oe=6AF98889",
+      "thumbnail": "https://scontent-mrs2-1.cdninstagram.com/v/t51.82787-15/858025968_2670119293425998_5074229610256282966_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjAxNDI0NzkwNDIyNTU1NzI2NzAxMTkyODY3NTkzMzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=23ov9pC6WcgQ7kNvwG2Gugr&_nc_oc=AdpDJcKZQD7spRdB4wE6KPGUcBLJPv8vgXuQQeRBoPkPsZj7v53zRc7tqx7CQO-M2pn3KdOxO0Zy4n0ePLt6aVJp&_nc_zt=23&_nc_ht=scontent-mrs2-1.cdninstagram.com&_nc_gid=dKrhvfwz9012rJzyk7_nuw&_nc_ss=70389&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQUGuwzak8QbzuVSztVnKAAZPh8HHOfqNPL6Hf3nT1jgPA&oe=6B130589",
       "caption": "주말 10번 지나면 2027년이래요👀\n2026년에 뭐했더라😄\n\n#오운완 #운동하는여자 #wellness",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -230,7 +230,7 @@
       "frozen": true,
       "days_since_post": 40,
       "computed": {
-        "er": 0.02575022674395678,
+        "er": 0.025672275515018085,
         "vs_baseline": 3.7749699785934316,
         "cost_per_eng": 52.6416539050536,
         "cost_per_view": 0.9508727282786091
@@ -270,6 +270,6 @@
     "account_unavailable": false
   },
   "child_db_id": "08239eba-97ed-823c-a295-819c2c6001d7",
-  "followers": 50718,
+  "followers": 50872,
   "last_written_score": 182
 }

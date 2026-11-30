@@ -9,60 +9,139 @@
     "서포터즈"
   ],
   "manager": "김호진",
-  "followers_notion_raw": "",
+  "followers_notion_raw": "27000",
   "product_value_krw": null,
   "delivery_date": "2026-11-01",
   "output_link_prop": null,
   "username": "sanghyukss07",
-  "followers_notion": null,
+  "followers_notion": 27000,
   "posts": [
     {
       "notion_row_id": "42839eba-97ed-8104-afce-ef23b02dd9c8",
       "url": "https://www.instagram.com/reel/DgURNvHyksO/",
       "shortcode": "DgURNvHyksO",
       "media_kind": "릴스",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 0,
+      "days_since_post": 1,
       "computed": {
-        "er": null,
+        "er": 0.0,
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-29T07:16:06.000Z",
+      "permalink": "https://www.instagram.com/p/DgURNvHyksO/",
+      "thumbnail": "https://instagram.fgrx2-1.fna.fbcdn.net/v/t51.82787-15/934139894_18039512633852054_5099879023508933154_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDkzMDQ3NjM5ODYyNzU5ODE4MDM5NTEyNjMwODUyMDU0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=AgMoe7ZsvREQ7kNvwF22zWK&_nc_oc=Adr1wW4aDtUHHPW1MM86FeJpXvl8tyOC58ulFtof-vOzsvIypVJpBc5kSmM10YMabo8&_nc_zt=23&_nc_ht=instagram.fgrx2-1.fna&_nc_gid=NCDgxpW-blsFNpPCtFO-Mg&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVJoVWj4dzyYHJW0v_kegITv7H1PKGs6SjcwH3bFeg-6g&oe=6B12FF09",
+      "caption": "프리다이빙 배우기\n#취미 #프리다이빙 #고고다이브 #고고다이브서포터즈 #인투더블루",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "sanghyukss07",
+      "metrics": {
+        "views": 2461,
+        "likes": -1,
+        "comments": 1
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": 2461,
+          "likes": -1,
+          "comments": 1
+        }
+      ],
+      "last_written_reaction": "조회 2,461 · 좋아요 -1 · 댓글 1 · ER 0.0% (D+1)"
     },
     {
       "notion_row_id": "42339eba-97ed-8131-aff9-c6a469027d4d",
       "url": "https://www.instagram.com/p/DgIvi1gEg8D/",
       "shortcode": "DgIvi1gEg8D",
       "media_kind": "피드",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-25",
       "first_seen": "2026-11-25",
       "frozen": false,
       "days_since_post": 5,
       "computed": {
-        "er": null,
+        "er": 7.392622163081245e-05,
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-24T19:48:41.000Z",
+      "permalink": "https://www.instagram.com/p/DgIvi1gEg8D/",
+      "thumbnail": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/928195749_18039026165852054_2396843876174731663_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzY4NjA5Mjc5ODQ3NzU3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTEyMi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=WBqt95zLQnUQ7kNvwEzNJGd&_nc_oc=Adp7TWNHV-qC4-d3TdXgO_cDXX7N6MHd5_dU5iQ_hsVMSz-z3n8woPsJ0sICHZ9dRVY&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=zvhP_2yqAUaWrIt8nU3s9w&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQW61cjGZ9Y7owEyDUiKciH4VHw_X1UxwQyRuPCYhUnfmw&oe=6B1320A5",
+      "caption": "남고에서의 일상 영상만 올리던 저에게도\n새로운 취미가 생겼습니다\n@gogodive @intotheblue_store \n#고고서포터즈 #고고다이브 #인투더블루 #프리다이빙",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "owner_username": "sanghyukss07",
+      "metrics": {
+        "likes": -1,
+        "comments": 3
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": null,
+          "likes": -1,
+          "comments": 3
+        }
+      ],
+      "analysis": {
+        "d3": {
+          "one_liner": "좋아요 비공개·평소대비 기준·상품가액 미상으로 댓글 3개(0.01%)만 확인돼 성과·비용효율 판단 불가, 인사이트 요청 필요",
+          "days": 5,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "좋아요 -1 · 댓글 3 · ER 0.0% (D+5)"
     },
     {
       "notion_row_id": "42239eba-97ed-818e-ab8d-d5cec730b4cb",
       "url": "https://www.instagram.com/reel/Dfkh9G3S0Nr/",
       "shortcode": "Dfkh9G3S0Nr",
       "media_kind": "릴스",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 6,
+      "days_since_post": 19,
       "computed": {
-        "er": null,
+        "er": 0.0022547497597397797,
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-10T18:19:52.000Z",
+      "permalink": "https://www.instagram.com/p/Dfkh9G3S0Nr/",
+      "thumbnail": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/899646461_18037116110852054_694245683483859266_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNzQ5MzMwMTU2OTE0MzY1OTE4MDM3MTE2MTA0ODUyMDU0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=p4LQ-rgVxnEQ7kNvwGqi2yW&_nc_oc=AdomoMj8AXUp-xWbNo8GA-yxQQMMaMZV-ERwl7cvzVKG-xCftarKhmftNqev2agQaA68foDZ_gdskVf406W9PVyQ&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_gid=hFQT41SpXWtql1viyV1uZg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQVaal0TRN8TpPIGRWZC4CnBY7TVhsl1xsTMN2vPheeKnQ&oe=6B12FE9B",
+      "caption": "새로운 취미가 생겼습니다.\n.\n.\n.\n.\n.\n.\n@gogodive 서포터즈 3기!!\n#프리다이빙 #고고서포터즈 #고고다이브 #인투더블루",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "sanghyukss07",
+      "metrics": {
+        "views": 6459,
+        "likes": 61,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": 6459,
+          "likes": 61,
+          "comments": 0
+        }
+      ],
+      "analysis": {
+        "d14": {
+          "one_liner": "조회 6,459(팔로워의 24%)·참여율 0.23%·댓글 0으로 반응 저조, 평소대비·상품가액 미확인이라 비용효율 판단은 보류",
+          "days": 19,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "조회 6,459 · 좋아요 61 · 댓글 0 · ER 0.2% (D+19)"
     }
   ],
   "flags": {
@@ -72,5 +151,5 @@
     "account_unavailable": false
   },
   "child_db_id": "e4739eba-97ed-839d-bca3-81e5bf1f0e6e",
-  "followers": null
+  "followers": 27054
 }

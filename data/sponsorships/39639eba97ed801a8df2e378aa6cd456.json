@@ -24,13 +24,47 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-28",
       "frozen": false,
-      "days_since_post": 2,
+      "days_since_post": 23,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
-        "cost_per_eng": null,
+        "er": 0.00023009222863497786,
+        "vs_baseline": 1.5,
+        "cost_per_eng": 4111.111111111111,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-06T11:05:51.000Z",
+      "permalink": "https://www.instagram.com/p/DfZdZvXmM5f/",
+      "thumbnail": "https://instagram.fpoa15-1.fna.fbcdn.net/v/t51.82787-15/889568141_18653761450000366_2037145081333802351_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDM3NjU2MTQxNTIwMzY0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMyJ9&_nc_ohc=W3nG1bMSEd8Q7kNvwG5JcTi&_nc_oc=AdrNAuBvBJTNFXvZFUHFx0N_7ptlUXENYg7wV0uThnM0bKborICtaLD7d38DoPoJj-A&_nc_zt=23&_nc_ht=instagram.fpoa15-1.fna&_nc_gid=2qTy5WvxfGQxK1hjlayppg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVG5EW-8KVimrECRRSay1C5SKNj4BxWzl4k9lpYuDhDXQ&oe=6B132CA5",
+      "caption": "역시 @mitro.freediving 🩵\n프리다이빙 수중 사진 영상은 미트로 🫧🐠\n\n수영복은 @laserin_swim 👙\n윤슬 에메랄드 더블크로스백 \n\n몸매가 좋아 보이는 라세린 수영복은 사랑 🩷",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "owner_username": "_sora_.s",
+      "metrics": {
+        "likes": -1,
+        "comments": 13
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": null,
+          "likes": -1,
+          "comments": 13
+        }
+      ],
+      "baseline": {
+        "views_median": null,
+        "eng_median": 8.0,
+        "n": 12,
+        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+      },
+      "analysis": {
+        "d14": {
+          "one_liner": "좋아요 비공개(-1)로 참여율·건당비용 4111원은 신뢰 어려움, 평소대비 1.5x로 반응은 양호한 편",
+          "days": 23,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "좋아요 -1 · 댓글 13 · ER 0.0% · 평소대비 1.5x (D+23)"
     },
     {
       "notion_row_id": "3de39eba-97ed-80ec-978d-e76c54e67d73",
@@ -229,9 +263,9 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 75,
+      "days_since_post": 76,
       "computed": {
-        "er": 0.0003049361539927578,
+        "er": 0.0003067896381799705,
         "vs_baseline": null,
         "cost_per_eng": 3083.3333333333335,
         "cost_per_view": 4.835179195661407
@@ -337,7 +371,7 @@
       "frozen": true,
       "days_since_post": 94,
       "computed": {
-        "er": 0.0005717552887364208,
+        "er": 0.0005752305715874446,
         "vs_baseline": 2.142857142857143,
         "cost_per_eng": 1644.4444444444446,
         "cost_per_view": null
@@ -361,6 +395,6 @@
     "account_unavailable": false
   },
   "child_db_id": "36439eba-97ed-82c1-9b2f-010c8b777a15",
-  "followers": 52470,
-  "last_written_score": 214
+  "followers": 52153,
+  "last_written_score": 182
 }

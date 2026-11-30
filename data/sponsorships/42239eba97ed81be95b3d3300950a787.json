@@ -9,28 +9,63 @@
     "서포터즈"
   ],
   "manager": "김호진",
-  "followers_notion_raw": "",
+  "followers_notion_raw": "142",
   "product_value_krw": null,
   "delivery_date": "2026-11-01",
   "output_link_prop": null,
   "username": "off.to_sea",
-  "followers_notion": null,
+  "followers_notion": 142,
   "posts": [
     {
       "notion_row_id": "42239eba-97ed-8108-8728-dcb57d31aebe",
       "url": "https://www.instagram.com/reel/Dfexg5tIJHD/",
       "shortcode": "Dfexg5tIJHD",
       "media_kind": "릴스",
-      "upload_date_notion": null,
+      "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 6,
+      "days_since_post": 21,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
+        "er": -0.007042253521126761,
+        "vs_baseline": 1.5644929617925882,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-08T12:39:56.000Z",
+      "permalink": "https://www.instagram.com/p/Dfexg5tIJHD/",
+      "thumbnail": "https://instagram.fqsr1-1.fna.fbcdn.net/v/t51.82787-15/886874503_18100614635425634_2369220968215534543_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTg3Mjg4MjE3ODQ5NDkxNTE4MTAwNjE0NjMyNDI1NjM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=_MuEchmj8sMQ7kNvwHpQ13G&_nc_oc=AdrbAc3VJuWx8wy70enc28bht44SWAsFlVx5a84ntdg6UGIcjvVk4mIzhMiMWbFdQ88&_nc_zt=23&_nc_ht=instagram.fqsr1-1.fna&_nc_gid=mt7tMOsGFtF6JQ8fBLAcrg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQXEF9ITuwLpMkvRNu0uDRH5GHVrhvDB3j16JlHAqmOUww&oe=6B131FF0",
+      "caption": "고고다이브 서포터즈 3기 키트 공개! 📦\n\n이대로 바로 강습 받으러 가면 되겠는데요...?🤿\n\n#고고서포터즈 #고고다이브 #인투더블루",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "off.to_sea",
+      "metrics": {
+        "views": 2723,
+        "likes": -1,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": 2723,
+          "likes": -1,
+          "comments": 0
+        }
+      ],
+      "baseline": {
+        "views_median": 1740.5,
+        "eng_median": 28.0,
+        "n": 12,
+        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+      },
+      "analysis": {
+        "d14": {
+          "one_liner": "조회 2723회로 평소의 1.56배지만 좋아요 -1은 수집 오류로 보이고 상품가가 미상이라 비용효율 판단은 보류",
+          "days": 21,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "조회 2,723 · 좋아요 -1 · 댓글 0 · ER -0.7% · 평소대비 1.6x (D+21)"
     },
     {
       "notion_row_id": "42239eba-97ed-81fd-ae70-d5e9a3b875ec",
@@ -42,11 +77,46 @@
       "frozen": false,
       "days_since_post": 22,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
+        "er": -0.007042253521126761,
+        "vs_baseline": 0.9841999425452456,
         "cost_per_eng": null,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-11-07T13:51:06.000Z",
+      "permalink": "https://www.instagram.com/p/DfcU2uOI_hK/",
+      "thumbnail": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/888558425_18100465688425634_8870113377943591233_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTE4Mzg4ODM3MzcwODg3NDE4MTAwNDY1Njg1NDI1NjM0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=TTSIi97cNUAQ7kNvwEVbVOa&_nc_oc=AdqY8C50DmuKlOpGL-39woXguWWyvKHg1EKULouTe_c_7lmMIjFeZHm88UJzG84VkCvD-waZJg9kC-8TU5lClnYh&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=n8OPzkNuEY0b-u6NVQwGgg&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVk1tjJEgAoJz_lV3sJAzEZOPKWz4p9bMHiGAhRBMLaHw&oe=6B131C7F",
+      "caption": "🩵고고다이브 서포터즈3기🩵 (feat. unboxing ASMR)\n\n서포터즈 3기 키트를 받았어요!\n과연 무엇이 있을지 궁금하신 분들은\n영상에서 확인해주세요✨\n\n열심히 활동하며 고고다이브와 함께 재미나게 프리다이빙 해보려고합니다! 기대해주세요🤿 🏊‍♀️\n\n#고고서포터즈 #고고다이브 #인투더블루",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "off.to_sea",
+      "metrics": {
+        "views": 1713,
+        "likes": -1,
+        "comments": 0
+      },
+      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "history": [
+        {
+          "d": "2026-11-30",
+          "views": 1713,
+          "likes": -1,
+          "comments": 0
+        }
+      ],
+      "baseline": {
+        "views_median": 1740.5,
+        "eng_median": 28.0,
+        "n": 12,
+        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+      },
+      "analysis": {
+        "d14": {
+          "one_liner": "조회 1,713회로 평소 수준(0.98x)·팔로워 12배 도달이나 댓글 0, 좋아요 -1 오류·가액 미상으로 비용효율 판단 보류",
+          "days": 22,
+          "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        }
+      },
+      "last_written_reaction": "조회 1,713 · 좋아요 -1 · 댓글 0 · ER -0.7% · 평소대비 1.0x (D+22)"
     }
   ],
   "flags": {
@@ -56,5 +126,6 @@
     "account_unavailable": false
   },
   "child_db_id": "aa439eba-97ed-8392-89ea-811172701f7d",
-  "followers": null
+  "followers": 142,
+  "last_written_score": 127
 }
