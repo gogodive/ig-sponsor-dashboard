@@ -17,6 +17,22 @@
   "followers_notion": null,
   "posts": [
     {
+      "notion_row_id": "42839eba-97ed-816d-8883-e3237d410572",
+      "url": "https://www.instagram.com/p/DgSDMrCE9eq/",
+      "shortcode": "DgSDMrCE9eq",
+      "media_kind": "피드",
+      "upload_date_notion": null,
+      "first_seen": "2026-11-30",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
       "notion_row_id": "42439eba-97ed-8150-b44a-d76fbaab4a4a",
       "url": "https://www.instagram.com/reel/DgKOUk-zm4k/",
       "shortcode": "DgKOUk-zm4k",
@@ -24,7 +40,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-26",
       "frozen": false,
-      "days_since_post": 3,
+      "days_since_post": 4,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -40,7 +56,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 5,
+      "days_since_post": 6,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -56,7 +72,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 5,
+      "days_since_post": 6,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -72,7 +88,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 5,
+      "days_since_post": 6,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -88,7 +104,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 5,
+      "days_since_post": 6,
       "computed": {
         "er": null,
         "vs_baseline": null,

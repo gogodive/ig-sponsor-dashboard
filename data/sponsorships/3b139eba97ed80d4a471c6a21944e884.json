@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-17",
       "frozen": false,
-      "days_since_post": 15,
+      "days_since_post": 16,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -114,7 +114,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.0008404538450763413,
         "vs_baseline": 3.0,

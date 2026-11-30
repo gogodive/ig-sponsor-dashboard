@@ -17,6 +17,54 @@
   "followers_notion": null,
   "posts": [
     {
+      "notion_row_id": "42839eba-97ed-818c-a9db-d8ffbc561017",
+      "url": "https://www.instagram.com/reel/DgRiGoBTu-d/",
+      "shortcode": "DgRiGoBTu-d",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-11-30",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42839eba-97ed-819c-b415-eaefb76ecd1d",
+      "url": "https://www.instagram.com/reel/DgPktZHSIrb/",
+      "shortcode": "DgPktZHSIrb",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-11-30",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42839eba-97ed-81f1-b3b0-e9637c147611",
+      "url": "https://www.instagram.com/p/DgWD3kdk1Gf/",
+      "shortcode": "DgWD3kdk1Gf",
+      "media_kind": "피드",
+      "upload_date_notion": null,
+      "first_seen": "2026-11-30",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
       "notion_row_id": "42239eba-97ed-8149-8966-fe9917d54be6",
       "url": "https://www.instagram.com/reel/DftcFvASCuK/",
       "shortcode": "DftcFvASCuK",
@@ -24,7 +72,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 5,
+      "days_since_post": 6,
       "computed": {
         "er": null,
         "vs_baseline": null,
