@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-24",
       "first_seen": "2026-11-25",
       "frozen": false,
-      "days_since_post": 6,
+      "days_since_post": 7,
       "computed": {
         "er": 0.05826271186440678,
         "vs_baseline": 0.7695709862892526,
@@ -65,7 +65,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 870 · 좋아요 49 · 댓글 6 · ER 5.8% · 평소대비 0.8x (D+6)"
+      "last_written_reaction": "조회 870 · 좋아요 49 · 댓글 6 · ER 5.8% · 평소대비 0.8x (D+7)"
     },
     {
       "notion_row_id": "42239eba-97ed-811a-8563-fd2d9af46aed",
@@ -75,7 +75,7 @@
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 23,
+      "days_since_post": 24,
       "computed": {
         "er": 0.057203389830508475,
         "vs_baseline": 0.9172932330827067,
@@ -116,7 +116,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 1,037 · 좋아요 48 · 댓글 6 · ER 5.7% · 평소대비 0.9x (D+23)"
+      "last_written_reaction": "조회 1,037 · 좋아요 48 · 댓글 6 · ER 5.7% · 평소대비 0.9x (D+24)"
     },
     {
       "notion_row_id": "42239eba-97ed-81a7-a1b5-c8ba4874264b",
@@ -126,7 +126,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
         "er": 0.07203389830508475,
         "vs_baseline": null,
@@ -158,9 +158,14 @@
           "one_liner": "참여율 7.2%로 나노 계정 기준 양호하나, 평소대비 배수와 상품 가액이 없어 비용 효율 판단은 보류",
           "days": 13,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        },
+        "d14": {
+          "one_liner": "참여율 7.2%(좋아요 66·댓글 2)로 소규모 계정치고 양호하나, 평소대비·상품가액 자료가 없어 비용효율 판단은 보류",
+          "days": 14,
+          "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.2% (D+13)"
+      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.2% (D+14)"
     },
     {
       "notion_row_id": "42239eba-97ed-81aa-a531-e8caf301db2c",
@@ -170,7 +175,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
         "er": 0.0625,
         "vs_baseline": 2.100840336134454,
@@ -209,9 +214,14 @@
           "one_liner": "평소 대비 2.1배·팔로워의 2.5배 도달로 소형 계정치고 양호하나, 상품가 미기재로 비용효율은 판단 불가",
           "days": 13,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        },
+        "d14": {
+          "one_liner": "평소대비 2.10x, 조회 2,375로 팔로워의 2.5배에 도달했으나 상품 가액 미상이라 비용효율 판단은 보류",
+          "days": 14,
+          "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "조회 2,375 · 좋아요 53 · 댓글 6 · ER 6.2% · 평소대비 2.1x (D+13)"
+      "last_written_reaction": "조회 2,375 · 좋아요 53 · 댓글 6 · ER 6.2% · 평소대비 2.1x (D+14)"
     },
     {
       "notion_row_id": "42239eba-97ed-81c5-94d5-d8d5fe3432a3",
@@ -221,7 +231,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
         "er": 0.06779661016949153,
         "vs_baseline": null,
@@ -253,9 +263,14 @@
           "one_liner": "D+13 참여율 6.78%(좋아요 60·댓글 4)로 소형계정 치고 양호하나, 평소대비·상품가액 미상이라 비용효율 판단 보류",
           "days": 13,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        },
+        "d14": {
+          "one_liner": "참여율 6.78%로 소형 계정 기준 양호하나, 평소대비 수치와 상품가액이 없어 비용 효율 판단은 보류",
+          "days": 14,
+          "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.8% (D+13)"
+      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.8% (D+14)"
     }
   ],
   "flags": {

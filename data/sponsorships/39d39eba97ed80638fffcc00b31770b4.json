@@ -1,7 +1,7 @@
 {
   "page_id": "39d39eba-97ed-8063-8fff-cc00b31770b4",
   "row_title_raw": "L_soo_soo",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -213,7 +213,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 74,
+      "days_since_post": 75,
       "computed": {
         "er": 0.004470672389127325,
         "vs_baseline": null,

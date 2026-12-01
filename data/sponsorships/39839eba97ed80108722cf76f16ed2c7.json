@@ -15,13 +15,59 @@
   "output_link_prop": null,
   "username": "nar_ae__",
   "followers_notion": 31000,
-  "posts": [],
+  "posts": [
+    {
+      "notion_row_id": "56039eba-97ed-835b-8360-8184b0808bdf",
+      "url": "https://www.instagram.com/reel/DgXBqt_zgJE/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+      "shortcode": "DgXBqt_zgJE",
+      "media_kind": "릴스",
+      "upload_date_notion": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "posted_at": "2026-11-30T08:58:15.000Z",
+      "permalink": "https://www.instagram.com/p/DgXBqt_zgJE/",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/937397199_18396329761224771_2479865299460049323_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwNjUyNDI0MTY5MTIwNDE4Mzk2MzI5NzU4MjI0Nzcx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=5-c3XX14MLAQ7kNvwGs9Z2D&_nc_oc=Adq_sC19CVvrbKjum5LXpI2YmO7OtLk5UwQmCLr43tVnrLScRl_XN8OrijxiTCW62J8&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=Iws7xVS2w6gSw2u2JaGWBQ&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQV8B3inj8jXNwpfPlgNRAuG9gD6wGNAS8f1RnrpGiXmZQ&oe=6B145323",
+      "caption": "않이 진짜 프리다이빙 외 않해????🦭🫧\n\n@gogodive \n\n #고고다이브 #프리다이빙 #프리다이빙강습",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "nar_ae__",
+      "metrics": {
+        "views": 16943,
+        "likes": -1,
+        "comments": 5
+      },
+      "metrics_updated_at": "2026-12-01T18:46:05.225104+09:00",
+      "history": [
+        {
+          "d": "2026-12-01",
+          "views": 16943,
+          "likes": -1,
+          "comments": 5
+        }
+      ],
+      "baseline": {
+        "views_median": 15984.5,
+        "eng_median": 14.5,
+        "n": 12,
+        "captured_at": "2026-12-01T18:46:05.225104+09:00"
+      },
+      "frozen": false,
+      "days_since_post": 1,
+      "computed": {
+        "er": 0.00011642798928862498,
+        "vs_baseline": 1.0599643404548156,
+        "cost_per_eng": 147500.0,
+        "cost_per_view": 34.82264061854453
+      },
+      "last_written_reaction": "조회 16,943 · 좋아요 -1 · 댓글 5 · ER 0.0% · 평소대비 1.1x (D+1)"
+    }
+  ],
   "flags": {
     "unresolvable_username": false,
     "non_instagram": false,
-    "overdue_no_output": true,
+    "overdue_no_output": false,
     "account_unavailable": false
   },
   "child_db_id": "f2e39eba-97ed-833d-b7d1-81faace0b949",
-  "followers": 31000
+  "followers": 34356,
+  "last_written_score": 106
 }

@@ -57,14 +57,14 @@
         }
       ],
       "frozen": false,
-      "days_since_post": 21,
+      "days_since_post": 22,
       "computed": {
         "er": -0.0001595405232929164,
         "vs_baseline": null,
         "cost_per_eng": -195000.0,
         "cost_per_view": 64.80558325024926
       },
-      "last_written_reaction": "조회 3,009 · 좋아요 -1 · 댓글 0 · ER -0.0% (D+21)",
+      "last_written_reaction": "조회 3,009 · 좋아요 -1 · 댓글 0 · ER -0.0% (D+22)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 비공개(-1)로 참여율·참여당 비용은 무효, 조회 1318회에 회당 148원으로 비용 효율 낮음(평소대비 데이터 없음)",
@@ -220,7 +220,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 38,
+      "days_since_post": 39,
       "computed": {
         "er": 0.05185067007019783,
         "vs_baseline": 0.6298449612403101,

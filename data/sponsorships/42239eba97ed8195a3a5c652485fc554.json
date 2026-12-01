@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-23",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 8,
+      "days_since_post": 9,
       "computed": {
         "er": 0.1276595744680851,
         "vs_baseline": 0.8,
@@ -64,7 +64,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 68 · 댓글 16 · ER 12.8% · 평소대비 0.8x (D+8)"
+      "last_written_reaction": "좋아요 68 · 댓글 16 · ER 12.8% · 평소대비 0.8x (D+9)"
     },
     {
       "notion_row_id": "42239eba-97ed-8135-89c6-cd3bca9fa821",
@@ -74,7 +74,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 16,
+      "days_since_post": 17,
       "computed": {
         "er": 0.08206686930091185,
         "vs_baseline": 0.760694514343231,
@@ -115,7 +115,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 3,023 · 좋아요 46 · 댓글 8 · ER 8.2% · 평소대비 0.8x (D+16)"
+      "last_written_reaction": "조회 3,023 · 좋아요 46 · 댓글 8 · ER 8.2% · 평소대비 0.8x (D+17)"
     }
   ],
   "flags": {

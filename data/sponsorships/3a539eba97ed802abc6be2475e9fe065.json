@@ -105,14 +105,14 @@
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": 0.00736,
         "vs_baseline": 1.0149769585253456,
         "cost_per_eng": 8478.260869565218,
         "cost_per_view": 110.66969353007946
       },
-      "last_written_reaction": "조회 1,762 · 좋아요 23 · 댓글 0 · ER 0.7% · 평소대비 1.0x (D+29)",
+      "last_written_reaction": "조회 1,762 · 좋아요 23 · 댓글 0 · ER 0.7% · 평소대비 1.0x (D+30)",
       "analysis": {
         "d3": {
           "one_liner": "평소대비 1.10x로 평소 수준, 댓글 0·좋아요 18에 39만원이라 비용효율 낮음(단가 지표 산식 확인 필요)",
@@ -340,7 +340,7 @@
         "captured_at": "2026-10-29T09:40:14.176573+09:00"
       },
       "frozen": true,
-      "days_since_post": 62,
+      "days_since_post": 64,
       "computed": {
         "er": 0.02432,
         "vs_baseline": 0.5757575757575758,

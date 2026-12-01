@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-15",
       "first_seen": "2026-11-17",
       "frozen": false,
-      "days_since_post": 15,
+      "days_since_post": 16,
       "computed": {
         "er": 0.001635322976287817,
         "vs_baseline": 0.6,
@@ -64,7 +64,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 7 · ER 0.2% · 평소대비 0.6x (D+15)"
+      "last_written_reaction": "좋아요 -1 · 댓글 7 · ER 0.2% · 평소대비 0.6x (D+16)"
     }
   ],
   "flags": {
