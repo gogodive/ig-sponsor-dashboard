@@ -28,7 +28,9 @@ def _run_actor(actor: str, payload: dict, timeout_s: int = RUN_TIMEOUT_S) -> lis
     token = os.environ["APIFY_TOKEN"]
     res = requests.post(f"{API}/acts/{actor}/runs", params={"token": token},
                         json=payload, timeout=60)
-    res.raise_for_status()
+    if not res.ok:
+        # 상태코드만으로는 원인(토큰·한도·입력 형식)을 구분할 수 없어 본문을 남긴다
+        raise RuntimeError(f"Apify {res.status_code} {res.text[:300]}")
     run_id = res.json()["data"]["id"]
 
     deadline = time.time() + timeout_s
