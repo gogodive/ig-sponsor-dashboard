@@ -26,11 +26,35 @@
       "frozen": true,
       "days_since_post": 41,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
-        "cost_per_eng": null,
-        "cost_per_view": null
-      }
+        "er": 0.02950353489474308,
+        "vs_baseline": 3.415870712932737,
+        "cost_per_eng": 337.34939759036143,
+        "cost_per_view": 5.946341348309304
+      },
+      "posted_at": "2026-10-22T07:21:17.000Z",
+      "permalink": "https://www.instagram.com/p/DeybcQFPy6k/",
+      "thumbnail": "https://instagram.frao1-2.fna.fbcdn.net/v/t51.71878-15/861425818_1859625135365675_6584676139065139290_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMzM5MDkwNjYwOTU3NzYzNjMxMDQ1NTQ3MDMwODI1Mzk%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=bdkB8TV7xL0Q7kNvwHlqB-n&_nc_oc=AdqRAVAK3SjSbgNcglotbJiewRAnddGVw0m1sm3v8oxN8BMAz4M2DwsLPD3UAjcyGKQ&_nc_zt=23&_nc_ht=instagram.frao1-2.fna&_nc_gid=Ync0wVVprkSrKxSOySSqrw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQWRMyTdsgNfG3c6YF-ZO5kWMm7bbDeXqkEl01aHTOkvJg&oe=6B15BADF",
+      "caption": "나 그래도 이건 꽤나 잘해.... 😌\n\n🧜 @dyconic_official \n  @sung_dae__kim \n🎥 @aqu_amin_llp \n\n🩱 @intotheblue_store\n⌚️ @suuntokr",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "yorrr_ming",
+      "metrics": {
+        "views": 42379,
+        "likes": 688,
+        "comments": 59
+      },
+      "metrics_updated_at": "2026-12-02T18:55:05.367813+09:00",
+      "baseline": {
+        "views_median": 12406.5,
+        "eng_median": 339,
+        "n": 8,
+        "captured_at": "2026-12-02T18:55:05.367813+09:00"
+      },
+      "analysis": {
+        "final_verdict": "조회 42,379회로 팔로워 수의 약 1.7배에 도달했고 평소 대비 3.42배, 참여율 2.95%를 기록해 계정 자체 기준으로는 확실히 잘 터진 게시물입니다. 다만 제공된 비용 지표는 가액의 절반 기준으로 계산된 것으로 보이며, 504,000원으로 다시 계산하면 참여 1건당 약 675원(747건), 조회 1회당 약 11.9원으로 비용 효율은 무난한 수준에 그칩니다. 상품 협찬이라 실제 원가 부담이 가액보다 낮다면 충분히 가치 있는 집행이었지만, 현금 기준으로는 '성과 우수·비용 효율 보통'으로 판단하는 것이 적절합니다.",
+        "final_at": "2026-12-02T18:55:05.367813+09:00"
+      },
+      "last_written_reaction": "조회 42,379 · 좋아요 688 · 댓글 59 · ER 3.0% · 평소대비 3.4x (확정)"
     },
     {
       "notion_row_id": "e9e39eba-97ed-826a-8997-81a485990df3",
@@ -273,5 +297,5 @@
   },
   "child_db_id": "7ef39eba-97ed-82b0-927b-811ba5862824",
   "followers": 25319,
-  "last_written_score": 109
+  "last_written_score": 225
 }

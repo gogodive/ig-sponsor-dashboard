@@ -27,10 +27,34 @@
       "days_since_post": 103,
       "computed": {
         "er": null,
-        "vs_baseline": null,
+        "vs_baseline": 0.2369811320754717,
         "cost_per_eng": null,
-        "cost_per_view": null
-      }
+        "cost_per_view": 21.97452229299363
+      },
+      "posted_at": "2026-08-21T07:14:56.000Z",
+      "permalink": "https://www.instagram.com/p/DcSxnMIzodd/",
+      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.71878-15/780482073_1078775968371881_3482531108127999357_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=Mzk2ODQ1MjQxOTAzODExOTc3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=rGHe9Vh-UtwQ7kNvwHgsd6W&_nc_oc=AdrwDTyC1zAYLZol77wXAKF4DVRsJAdQoEOLPI0rP4ZL5equanNEcqFRhFLPq3L0TRQ&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=e0wtxFEthbovJ_cAuqw1Pw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQW-zMEI8pwwivQwXGocdGHampNuc9IRAe477K3wxtSnGg&oe=6B15D691",
+      "caption": "물 밖에서는 예쁜 수영복이었다면,\n물속에서는 완전히 다른 느낌.\n햇빛을 머금은 펄감이 물결을 따라 반짝이고\n푸른 물속에서는 원단의 색이 더 깊고 선명하게 보여요.\n특히 자연광이 좋은 날,\n물 위에서 들어오는 빛과 만나면\n수영복 자체가 물결처럼 반짝이는 느낌.\n그래서 더 오래 머물고 싶었던 순간.\n\n물 밖보다 물속에서 더 아름답다. 🫧",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "roal0227",
+      "metrics": {
+        "views": 1570,
+        "likes": -1,
+        "comments": 5
+      },
+      "metrics_updated_at": "2026-12-02T18:55:05.367813+09:00",
+      "baseline": {
+        "views_median": 6625,
+        "eng_median": 215.0,
+        "n": 11,
+        "captured_at": "2026-12-02T18:55:05.367813+09:00"
+      },
+      "analysis": {
+        "final_verdict": "조회 1,570회는 팔로워(12,004명)의 약 13% 수준이고 이 계정의 평소 게시물 중앙값의 0.24배에 그쳐 노출 성과가 크게 부진했으며, 댓글도 5개뿐이고 좋아요는 비공개(-1)라 반응을 판단할 근거가 부족합니다. 조회당 비용은 22.0원으로 제시됐지만 상품 가액 69,000원 기준으로 다시 계산하면 약 44원이라 기준 금액을 확인해야 하며, 어느 기준이든 평소 도달력의 1/4에도 못 미쳐 비용 대비 가치는 낮았다고 판단됩니다.",
+        "final_at": "2026-12-02T18:55:05.367813+09:00"
+      },
+      "last_written_reaction": "조회 1,570 · 좋아요 비공개 · 댓글 5 · 평소대비 0.2x (확정)"
     },
     {
       "notion_row_id": "d2c39eba-97ed-8209-ae8c-01020b346a23",
@@ -190,5 +214,6 @@
     "account_unavailable": false
   },
   "child_db_id": "a2b39eba-97ed-8318-975e-8197875ccab4",
-  "followers": 12004
+  "followers": 12004,
+  "last_written_score": 24
 }
