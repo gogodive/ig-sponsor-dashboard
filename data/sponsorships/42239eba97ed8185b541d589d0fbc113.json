@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": false,
-      "days_since_post": 0,
+      "days_since_post": 1,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -91,7 +91,7 @@
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 3,
+      "days_since_post": 4,
       "computed": {
         "er": 0.007048617386589554,
         "vs_baseline": 1.3818770226537216,
@@ -125,7 +125,7 @@
         "n": 8,
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
-      "last_written_reaction": "조회 2,562 · 좋아요 31 · 댓글 8 · ER 0.7% · 평소대비 1.4x (D+3)",
+      "last_written_reaction": "조회 2,562 · 좋아요 31 · 댓글 8 · ER 0.7% · 평소대비 1.4x (D+4)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 평소대비 1.38배로 무난한 출발이나 참여율 0.70%로 낮고 상품가액 미상이라 비용효율 판단은 보류",
@@ -142,7 +142,7 @@
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 2,
+      "days_since_post": 3,
       "computed": {
         "er": 0.006867883607446231,
         "vs_baseline": 0.5588235294117647,
@@ -175,7 +175,14 @@
         "n": 7,
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
-      "last_written_reaction": "좋아요 31 · 댓글 7 · ER 0.7% · 평소대비 0.6x (D+2)"
+      "last_written_reaction": "좋아요 31 · 댓글 7 · ER 0.7% · 평소대비 0.6x (D+3)",
+      "analysis": {
+        "d3": {
+          "one_liner": "D+3 평소대비 0.56x·참여율 0.69%로 평소 절반 수준 부진, 상품가액 미확인이라 비용효율 판단 보류",
+          "days": 3,
+          "analyzed_at": "2026-12-03T01:37:25.746525+09:00"
+        }
+      }
     },
     {
       "notion_row_id": "42239eba-97ed-813e-bdc8-e4c83704c7d3",
@@ -185,7 +192,7 @@
       "upload_date_notion": "2026-11-17",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 14,
+      "days_since_post": 15,
       "computed": {
         "er": 0.008855955178022772,
         "vs_baseline": 0.7205882352941176,
@@ -230,7 +237,7 @@
           "analyzed_at": "2026-12-02T18:36:33.488750+09:00"
         }
       },
-      "last_written_reaction": "좋아요 45 · 댓글 4 · ER 0.9% · 평소대비 0.7x (D+14)"
+      "last_written_reaction": "좋아요 45 · 댓글 4 · ER 0.9% · 평소대비 0.7x (D+15)"
     },
     {
       "notion_row_id": "42239eba-97ed-8190-9e57-cbef3020eb65",
@@ -240,7 +247,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 17,
+      "days_since_post": 18,
       "computed": {
         "er": 0.014820169889752394,
         "vs_baseline": 3.5426105717367853,
@@ -281,7 +288,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 6,568 · 좋아요 78 · 댓글 4 · ER 1.5% · 평소대비 3.5x (D+17)"
+      "last_written_reaction": "조회 6,568 · 좋아요 78 · 댓글 4 · ER 1.5% · 평소대비 3.5x (D+18)"
     }
   ],
   "flags": {
