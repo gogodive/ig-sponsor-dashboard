@@ -119,7 +119,7 @@ def build_row_states(notion_rows: list[dict], cfg: dict, now: datetime) -> list[
     return states
 
 
-COLLECT = {"calls": 0, "fails": 0}  # Apify 호출 건전성 (실행 끝에 판정)
+COLLECT = {"calls": 0, "fails": 0, "direct_fail": False}  # Apify 호출 건전성 (실행 끝에 판정)
 
 
 def _refresh_snapshot(username: str, acc_stored: dict, cfg: dict,
@@ -229,6 +229,7 @@ def collect_accounts(states: list[dict], cfg: dict, now: datetime) -> dict[str, 
                     accounts[u]["fresh_posts"].append(p)
         except Exception as e:  # noqa: BLE001
             COLLECT["fails"] += 1
+            COLLECT["direct_fail"] = True
             log.warning("직접 조회 실패: %s", str(e).splitlines()[0])
 
     for u, acc in accounts.items():
@@ -395,6 +396,9 @@ def main() -> int:
     for name, st in (("Apify 수집", COLLECT), ("AI 분석", az.STATS)):
         if st["fails"] >= 1 and st["fails"] * 2 >= st["calls"]:
             problems.append(f"{name} 실패 {st['fails']}/{st['calls']}건")
+    # 게시물 지표 대부분이 하루 한 번의 직접 조회로 들어오므로, 이게 실패하면 그것만으로 이상
+    if COLLECT["direct_fail"] and not any(x.startswith("Apify") for x in problems):
+        problems.append("Apify 게시물 직접 조회 실패")
     (ROOT / "health.txt").write_text("\n".join(problems), encoding="utf-8")
     if problems:
         log.error("실행 건전성 이상: %s", " · ".join(problems))
