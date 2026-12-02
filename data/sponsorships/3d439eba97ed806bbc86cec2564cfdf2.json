@@ -31,7 +31,7 @@
       "product": "FEED",
       "owner_username": "swimlogzzing",
       "metrics": {
-        "likes": -1,
+        "likes": 13,
         "comments": 0
       },
       "metrics_updated_at": "2026-10-18T07:57:21.557505+09:00",
@@ -237,7 +237,6 @@
         "cost_per_eng": -12000.0,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 0 · ER -0.2% · 평소대비 -0.0x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 -1이라는 이상 데이터로 성과 측정 불가 — 데이터 오류 점검이 선행되어야 합니다.",
@@ -256,6 +255,5 @@
     "account_unavailable": false
   },
   "child_db_id": "38239eba-97ed-83d3-8859-018ebb94527e",
-  "followers": 533,
-  "last_written_score": -1
+  "followers": 533
 }

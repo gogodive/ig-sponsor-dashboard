@@ -213,7 +213,6 @@
         "cost_per_eng": 7222.222222222223,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 28 · ER 0.1% · 평소대비 0.7x (확정)",
       "analysis": {
         "d14": {
           "one_liner": "좋아요 비공개로 댓글 위주 집계라 평소대비 0.70x·참여당 7,222원은 과소추정일 수 있어 판단 보류",
@@ -440,7 +439,6 @@
         "cost_per_eng": 5571.428571428572,
         "cost_per_view": 37.60848601735776
       },
-      "last_written_reaction": "조회 5,185 · 좋아요 -1 · 댓글 36 · ER 0.1% · 평소대비 1.0x (확정)",
       "analysis": {
         "d14": {
           "one_liner": "평소대비 1.04x로 평이, 좋아요 비공개로 참여지표 불완전·조회당 39.8원 등 비용 고가라 재검증 필요",
@@ -459,6 +457,5 @@
     "account_unavailable": false
   },
   "child_db_id": "5d139eba-97ed-82ed-91ee-01c0fc708acb",
-  "followers": 50041,
-  "last_written_score": 83
+  "followers": 50041
 }

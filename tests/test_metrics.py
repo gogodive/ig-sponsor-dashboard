@@ -95,3 +95,24 @@ def test_reaction_text():
     assert reaction_text({"metrics": {}, "computed": {}}) == "지표 수집 실패"
     frozen = dict(post, frozen=True)
     assert reaction_text(frozen).endswith("(확정)")
+
+
+def test_hidden_likes_not_counted():
+    from src.metrics import engagement, likes_hidden
+    hidden = {"likes": -1, "comments": 12}
+    assert likes_hidden(hidden)
+    assert engagement(hidden) is None
+    assert engagement_rate(hidden, 10000) is None
+    assert cost_per_engagement(390000, hidden) is None
+    assert vs_baseline(_feed("x", -1, comments=12), {"eng_median": 200}) is None
+
+
+def test_baseline_skips_hidden_feed():
+    pool = [_feed("a", 100), _feed("b", 200), _feed("c", 300), _feed("h", -1, comments=5)]
+    b = compute_baseline(pool, set(), "피드")
+    assert b["n"] == 3 and b["eng_median"] == 210
+
+
+def test_reaction_text_hidden_likes():
+    post = {"metrics": {"likes": -1, "comments": 7}, "computed": {}, "days_since_post": 3}
+    assert "좋아요 비공개" in reaction_text(post)

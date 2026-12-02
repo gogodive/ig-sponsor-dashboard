@@ -15,7 +15,17 @@ def is_reel_post(post: dict) -> bool:
     return post.get("product") == "REELS" or post.get("media_type") == "VIDEO"
 
 
+def likes_hidden(metrics: dict) -> bool:
+    """게시자가 좋아요 수를 숨긴 게시물. 수집기는 이때 likes=-1 을 준다."""
+    likes = metrics.get("likes")
+    return isinstance(likes, (int, float)) and likes < 0
+
+
 def engagement(metrics: dict) -> int | None:
+    """좋아요+댓글. 좋아요가 숨겨졌으면 계산 불가(None) — 댓글만으로 세면
+    참여가 과소 집계돼 ER·참여당 비용·피드 평소대비가 크게 왜곡된다."""
+    if likes_hidden(metrics):
+        return None
     likes, comments = metrics.get("likes"), metrics.get("comments")
     if likes is None and comments is None:
         return None
@@ -118,7 +128,9 @@ def reaction_text(post: dict) -> str:
     parts = []
     if isinstance(m.get("views"), int):
         parts.append(f"조회 {m['views']:,}")
-    if m.get("likes") is not None:
+    if likes_hidden(m):
+        parts.append("좋아요 비공개")
+    elif m.get("likes") is not None:
         parts.append(f"좋아요 {m['likes']:,}")
     if m.get("comments") is not None:
         parts.append(f"댓글 {m['comments']:,}")

@@ -22,7 +22,19 @@ _SYSTEM = (
 )
 
 
+STATS = {"calls": 0, "fails": 0}  # 실행 건전성 판단용 (main 이 읽음)
+
+
 def _call(system: str, user: str, model: str, max_tokens: int) -> dict:
+    STATS["calls"] += 1
+    try:
+        return _call_once(system, user, model, max_tokens)
+    except Exception:
+        STATS["fails"] += 1
+        raise
+
+
+def _call_once(system: str, user: str, model: str, max_tokens: int) -> dict:
     res = requests.post(
         "https://api.anthropic.com/v1/messages",
         headers={

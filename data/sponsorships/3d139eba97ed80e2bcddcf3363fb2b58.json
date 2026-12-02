@@ -30,6 +30,13 @@
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
+      },
+      "baseline": {
+        "views_median": null,
+        "eng_median": 482.0,
+        "n": 10,
+        "captured_at": null,
+        "recomputed": "2026-12-02"
       }
     }
   ],

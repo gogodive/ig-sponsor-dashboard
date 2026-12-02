@@ -226,7 +226,6 @@
         "cost_per_eng": 51500.0,
         "cost_per_view": 8.164235890932149
       },
-      "last_written_reaction": "조회 6,308 · 좋아요 -1 · 댓글 2 · ER 0.0% · 평소대비 4.8x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "조회 3,254회·참여 1건으로 조회당 비용 15.8원은 수용 가능하나, 팔로워 대비 참여율 0.01%는 극히 저조해 협찬 효율이 우려됨.",
@@ -451,9 +450,10 @@
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 153,
-        "n": 7,
-        "captured_at": "2026-08-26T06:32:00.985216+09:00"
+        "eng_median": 174,
+        "n": 5,
+        "captured_at": "2026-08-26T06:32:00.985216+09:00",
+        "recomputed": "2026-12-02"
       },
       "frozen": true,
       "days_since_post": 33,
@@ -463,7 +463,6 @@
         "cost_per_eng": 302.94117647058823,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 162 · 댓글 8 · ER 2.1% · 평소대비 1.1x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 2.43배 참여로 양호한 초기 반응, 참여 1건당 324원은 합리적 수준이나 3일차 수치로 최종 판단은 유보 필요.",
@@ -487,6 +486,5 @@
     "account_unavailable": false
   },
   "child_db_id": "e9039eba-97ed-835f-b95e-01dbd72c378f",
-  "followers": 8121,
-  "last_written_score": 297
+  "followers": 8121
 }

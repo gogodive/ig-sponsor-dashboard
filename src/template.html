@@ -162,7 +162,7 @@
           {% if p.metrics_updated_at %}
           <div class="mrow">
             {% if p.metrics.views %}<span>▶ <b>{{ p.metrics.views | num }}</b></span>{% endif %}
-            <span>❤️ <b>{{ p.metrics.likes | num }}</b></span>
+            <span>❤️ <b>{% if p.metrics.likes is not none and p.metrics.likes < 0 %}비공개{% else %}{{ p.metrics.likes | num }}{% endif %}</b></span>
             <span>💬 <b>{{ p.metrics.comments | num }}</b></span>
             {% if p.computed.er is not none %}<span>ER <b>{{ p.computed.er | pct }}</b></span>{% endif %}
           </div>

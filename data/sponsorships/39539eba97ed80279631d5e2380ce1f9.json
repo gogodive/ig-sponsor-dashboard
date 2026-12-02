@@ -237,7 +237,6 @@
         "cost_per_eng": 2464.285714285714,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 15 · ER 1.4% · 평소대비 1.2x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 1.60x 참여로 소규모 계정 치고 양호하나, 참여당 비용 2,875원은 팔로워 규모 감안 시 개선 여지 있음.",
@@ -469,7 +468,6 @@
         "cost_per_eng": -34500.0,
         "cost_per_view": 14.65590484282073
       },
-      "last_written_reaction": "조회 2,354 · 좋아요 -1 · 댓글 0 · ER -0.1% · 평소대비 0.7x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.48x로 저조한 초기 반응이며, 조회당 비용 14.8원·유효 참여 부재로 협찬 효율이 매우 낮은 상태입니다.",
@@ -493,6 +491,5 @@
     "account_unavailable": false
   },
   "child_db_id": "f6639eba-97ed-82d7-9ab7-01f7d9b7cc93",
-  "followers": 978,
-  "last_written_score": 97
+  "followers": 978
 }

@@ -213,9 +213,10 @@
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 73.0,
-        "n": 6,
-        "captured_at": "2026-09-19T08:07:31.156687+09:00"
+        "eng_median": 558,
+        "n": 3,
+        "captured_at": "2026-09-19T08:07:31.156687+09:00",
+        "recomputed": "2026-12-02"
       },
       "frozen": true,
       "days_since_post": 31,
@@ -225,7 +226,6 @@
         "cost_per_eng": 192.73743016759778,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 337 · 댓글 21 · ER 6.9% · 평소대비 4.9x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 18.7배 참여 폭발, 참여당 217원으로 팔로워 5천 규모 대비 매우 효율적인 초기 성과.",
@@ -249,6 +249,5 @@
     "account_unavailable": false
   },
   "child_db_id": "7cc39eba-97ed-8308-94e3-812e8d8ee224",
-  "followers": 5181,
-  "last_written_score": 490
+  "followers": 5181
 }

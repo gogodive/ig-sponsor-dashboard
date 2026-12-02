@@ -62,3 +62,11 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Fail run if collection or AI mostly failed
+        if: always()
+        run: |
+          if [ -s health.txt ]; then
+            echo "::error::실행 건전성 이상 — $(cat health.txt | tr '\n' ' ')"
+            exit 1
+          fi

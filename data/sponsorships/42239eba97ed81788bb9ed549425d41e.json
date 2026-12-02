@@ -52,7 +52,6 @@
           "comments": 10
         }
       ],
-      "last_written_reaction": "조회 2,479 · 좋아요 -1 · 댓글 10 · ER 0.7% (D+3)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 2,479회(팔로워 1.9배)로 도달은 양호하나 좋아요 비공개, 평소대비·가액 미제공으로 효율 판단 보류",
@@ -97,7 +96,6 @@
           "comments": 4
         }
       ],
-      "last_written_reaction": "조회 2,526 · 좋아요 -1 · 댓글 4 · ER 0.2% (D+3)",
       "analysis": {
         "d3": {
           "one_liner": "조회 2.5천(팔로워의 약 2배)으로 도달은 양호하나, 좋아요 비공개에 평소대비·가액 정보가 없어 효율 판단 보류",
@@ -146,8 +144,7 @@
         "eng_median": 7.5,
         "n": 12,
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
-      },
-      "last_written_reaction": "좋아요 -1 · 댓글 6 · ER 0.4% · 평소대비 0.7x (D+1)"
+      }
     },
     {
       "notion_row_id": "42239eba-97ed-8149-8966-fe9917d54be6",
@@ -191,8 +188,7 @@
           "days": 16,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
-      },
-      "last_written_reaction": "조회 1,807 · 좋아요 -1 · 댓글 4 · ER 0.2% (D+17)"
+      }
     }
   ],
   "flags": {
@@ -202,6 +198,5 @@
     "account_unavailable": false
   },
   "child_db_id": "d1d39eba-97ed-828b-a16e-0183f8ee28b2",
-  "followers": 1292,
-  "last_written_score": 67
+  "followers": 1292
 }

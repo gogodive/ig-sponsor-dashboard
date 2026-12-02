@@ -63,8 +63,7 @@
           "days": 15,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
-      },
-      "last_written_reaction": "좋아요 -1 · 댓글 7 · ER 0.2% · 평소대비 0.6x (D+16)"
+      }
     }
   ],
   "flags": {
@@ -74,6 +73,5 @@
     "account_unavailable": false
   },
   "child_db_id": "9b539eba-97ed-831c-9d4b-8106dcd543a5",
-  "followers": 3669,
-  "last_written_score": 60
+  "followers": 3669
 }

@@ -219,9 +219,10 @@
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 333,
+        "eng_median": 405,
         "n": 9,
-        "captured_at": "2026-08-30T08:06:50.536958+09:00"
+        "captured_at": "2026-08-30T08:06:50.536958+09:00",
+        "recomputed": "2026-12-02"
       },
       "frozen": true,
       "days_since_post": 84,
@@ -231,7 +232,6 @@
         "cost_per_eng": 1137.6975169300226,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 422 · 댓글 21 · ER 1.8% · 평소대비 1.3x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.85x로 다소 저조하나, 참여 1건당 비용 1,532원은 팔로워 규모 감안 시 수용 가능한 초기 성과.",
@@ -255,6 +255,5 @@
     "account_unavailable": false
   },
   "child_db_id": "7ef39eba-97ed-82b0-927b-811ba5862824",
-  "followers": 24579,
-  "last_written_score": 133
+  "followers": 24579
 }

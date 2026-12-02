@@ -213,9 +213,10 @@
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 15,
-        "n": 5,
-        "captured_at": "2026-10-22T08:56:19.491468+09:00"
+        "eng_median": 211,
+        "n": 3,
+        "captured_at": "2026-10-22T08:56:19.491468+09:00",
+        "recomputed": "2026-12-02"
       },
       "frozen": true,
       "days_since_post": 71,
@@ -225,7 +226,6 @@
         "cost_per_eng": 6900.0,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 11 · ER 0.3% · 평소대비 0.7x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 비공개(-1)라 댓글 기준 평소대비 0.67x·참여당 6900원은 과소추정된 값이며, 판단 보류",
@@ -244,6 +244,5 @@
     "account_unavailable": false
   },
   "child_db_id": "fdd39eba-97ed-8220-be14-81b99cc3e66c",
-  "followers": 3860,
-  "last_written_score": 67
+  "followers": 3860
 }

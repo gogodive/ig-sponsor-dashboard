@@ -232,7 +232,6 @@
         "cost_per_eng": 2400.0,
         "cost_per_view": 2.2831050228310503
       },
-      "last_written_reaction": "조회 5,256 · 좋아요 -1 · 댓글 6 · ER 0.2% · 평소대비 1.3x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "조회 평소대비 1.46배, 회당 2.4원으로 효율 양호. 좋아요가 비공개(-1)라 참여율·참여단가는 판단 보류",
@@ -256,6 +255,5 @@
     "account_unavailable": false
   },
   "child_db_id": "09339eba-97ed-83cb-a17a-816f619b6007",
-  "followers": 2133,
-  "last_written_score": 128
+  "followers": 2133
 }

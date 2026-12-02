@@ -238,7 +238,6 @@
         "cost_per_eng": 390000.0,
         "cost_per_view": 76.8775872264932
       },
-      "last_written_reaction": "조회 5,073 · 좋아요 -1 · 댓글 2 · ER 0.0% · 평소대비 1.2x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.09x의 극히 저조한 초기 반응으로, 참여 1건당 비용 39만 원·조회당 297원은 투자 대비 효율이 매우 낮은 상태.",
@@ -262,6 +261,5 @@
     "account_unavailable": false
   },
   "child_db_id": "78939eba-97ed-83b6-998a-011bf45926e5",
-  "followers": 41407,
-  "last_written_score": 118
+  "followers": 41407
 }

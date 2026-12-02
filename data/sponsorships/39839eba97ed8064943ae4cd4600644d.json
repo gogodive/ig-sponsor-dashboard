@@ -226,7 +226,6 @@
         "cost_per_eng": 2861.1111111111113,
         "cost_per_view": 24.558893657606102
       },
-      "last_written_reaction": "조회 2,097 · 좋아요 -1 · 댓글 19 · ER 0.3% · 평소대비 2.1x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 1.87배 조회로 기대 이상이나, 참여율 0.10%·참여 1건당 8,583원은 비용 효율이 낮아 추이 주시 필요.",
@@ -451,7 +450,6 @@
         "cost_per_eng": 1980.7692307692307,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 27 · ER 0.5% · 평소대비 0.2x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.05x의 극히 저조한 반응과 참여 1건당 11,444원의 높은 비용으로, 3일차 현재 협찬 효율이 매우 낮은 상태입니다.",
@@ -475,6 +473,5 @@
     "account_unavailable": false
   },
   "child_db_id": "43d39eba-97ed-82fb-ae56-01146355fae8",
-  "followers": 5746,
-  "last_written_score": 111
+  "followers": 5746
 }

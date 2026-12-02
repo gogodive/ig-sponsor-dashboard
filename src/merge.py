@@ -58,6 +58,12 @@ def merge_sponsored_post(stored: dict, fresh: dict | None, baseline: dict | None
     if fresh and (not frozen or not has_stored_metrics):
         old_metrics = post.get("metrics", {})
         fresh_metrics = {k: v for k, v in fresh.get("metrics", {}).items() if v is not None}
+        # 수집 도중 좋아요가 숨겨지면 -1 이 온다. 이미 받아둔 실제 값이 있으면 유지한다.
+        # (숨김 직전 값이 3 으로 오는 경우가 많아 3 이하는 실제 값으로 보지 않음)
+        old_likes = old_metrics.get("likes")
+        if (isinstance(fresh_metrics.get("likes"), int) and fresh_metrics["likes"] < 0
+                and isinstance(old_likes, int) and old_likes > 3):
+            fresh_metrics["likes"] = old_likes
         post["metrics"] = {**old_metrics, **fresh_metrics}
         post["metrics_updated_at"] = now.isoformat()
         if not frozen:

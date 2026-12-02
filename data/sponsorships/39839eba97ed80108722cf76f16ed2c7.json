@@ -57,8 +57,7 @@
         "vs_baseline": 1.0599643404548156,
         "cost_per_eng": 147500.0,
         "cost_per_view": 34.82264061854453
-      },
-      "last_written_reaction": "조회 16,943 · 좋아요 -1 · 댓글 5 · ER 0.0% · 평소대비 1.1x (D+1)"
+      }
     }
   ],
   "flags": {
@@ -68,6 +67,5 @@
     "account_unavailable": false
   },
   "child_db_id": "f2e39eba-97ed-833d-b7d1-81faace0b949",
-  "followers": 34356,
-  "last_written_score": 106
+  "followers": 34356
 }

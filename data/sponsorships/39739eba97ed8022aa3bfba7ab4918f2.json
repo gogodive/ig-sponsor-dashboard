@@ -57,8 +57,7 @@
         "vs_baseline": 0.08043235562772759,
         "cost_per_eng": 97500.0,
         "cost_per_view": 123.02839116719242
-      },
-      "last_written_reaction": "조회 1,585 · 좋아요 -1 · 댓글 3 · ER 0.0% · 평소대비 0.1x (D+1)"
+      }
     },
     {
       "notion_row_id": "5c339eba-97ed-8325-a354-817dff83258d",
@@ -281,7 +280,6 @@
         "cost_per_eng": null,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 1 · ER 0.0% · 평소대비 0.0x (확정)",
       "analysis": {
         "d14": {
           "one_liner": "좋아요 비공개(-1)라 평소대비 0.00x는 무효, 댓글 1개뿐이라 39만원 대비 반응이 약해 보여 인사이트 요청 필요",
@@ -300,6 +298,5 @@
     "account_unavailable": false
   },
   "child_db_id": "b1e39eba-97ed-823d-9464-01af0725c2b8",
-  "followers": 45882,
-  "last_written_score": 4
+  "followers": 45882
 }

@@ -225,7 +225,6 @@
         "cost_per_eng": 3136.3636363636365,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 23 · ER 1.6% · 평소대비 2.8x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 2.62배 참여로 선전 중이나, 팔로워 1,350명 소규모 계정 특성상 참여 1건당 3,286원 비용 효율은 추가 관찰이 필요하다.",
@@ -249,6 +248,5 @@
     "account_unavailable": false
   },
   "child_db_id": "90839eba-97ed-837f-8113-01d6714404fb",
-  "followers": 1349,
-  "last_written_score": 275
+  "followers": 1349
 }

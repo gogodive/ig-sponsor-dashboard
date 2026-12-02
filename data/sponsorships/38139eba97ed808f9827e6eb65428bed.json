@@ -238,7 +238,6 @@
         "cost_per_eng": 8722.222222222223,
         "cost_per_view": 53.11231393775372
       },
-      "last_written_reaction": "조회 2,956 · 좋아요 -1 · 댓글 19 · ER 0.0% · 평소대비 0.7x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.63x로 부진한 출발—참여 1건당 9,235원·조회당 60원은 비용 효율성이 낮아 추가 모니터링 필요.",
@@ -469,7 +468,6 @@
         "cost_per_eng": 6826.086956521739,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 24 · ER 0.1% · 평소대비 0.1x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소 대비 0.02x로 극히 저조한 초기 반응, 참여 1건당 비용 7,476원은 협찬 효율 재검토가 필요한 수준입니다.",
@@ -493,6 +491,5 @@
     "account_unavailable": false
   },
   "child_db_id": "9e939eba-97ed-821a-add2-0161ef1500a8",
-  "followers": 38804,
-  "last_written_score": 36
+  "followers": 38804
 }

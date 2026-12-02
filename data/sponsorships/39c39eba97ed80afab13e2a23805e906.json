@@ -231,7 +231,6 @@
         "cost_per_eng": null,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 -1 · 댓글 1 · ER 0.0% · 평소대비 0.0x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 -1·댓글 1로 평소 대비 0.00x, 290,000원 협찬 대비 초기 반응이 사실상 전무해 즉각적인 콘텐츠 점검이 필요합니다.",
@@ -457,7 +456,6 @@
         "cost_per_eng": 145000.0,
         "cost_per_view": 89.45095619987661
       },
-      "last_written_reaction": "조회 1,621 · 좋아요 -1 · 댓글 2 · ER 0.0% (확정)",
       "analysis": {
         "d3": {
           "one_liner": "조회율 10%, 참여율 0.01%로 팔로워 대비 도달 자체가 극히 낮아 비용 효율(204.7원/조회) 회수가 어려운 초기 성과.",
@@ -481,6 +479,5 @@
     "account_unavailable": false
   },
   "child_db_id": "95a39eba-97ed-828c-9375-01948db64f62",
-  "followers": 13266,
-  "last_written_score": 0
+  "followers": 13266
 }

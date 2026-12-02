@@ -119,6 +119,9 @@ def build_row_states(notion_rows: list[dict], cfg: dict, now: datetime) -> list[
     return states
 
 
+COLLECT = {"calls": 0, "fails": 0}  # Apify 호출 건전성 (실행 끝에 판정)
+
+
 def _refresh_snapshot(username: str, acc_stored: dict, cfg: dict,
                       now: datetime) -> dict:
     """계정 스냅샷(최근 게시물+팔로워) 갱신 — 주기 실행. 실패 시 저장분 유지."""
@@ -158,6 +161,7 @@ def _refresh_snapshot(username: str, acc_stored: dict, cfg: dict,
         }
     except Exception as e:  # noqa: BLE001
         # API 오류(한도 초과 등)는 계정 상태와 무관 → empty_streak 유지, 플래그 근거 아님
+        COLLECT["fails"] += 1
         log.warning("수집 실패 @%s: %s — 저장분 유지", username, str(e).splitlines()[0])
         return {**acc_stored, "username": username,
                 "recent_posts": acc_stored.get("recent_posts", []),
@@ -192,6 +196,7 @@ def collect_accounts(states: list[dict], cfg: dict, now: datetime) -> dict[str, 
                 snap_age = None
         if (not acc_stored.get("recent_posts") or snap_age is None
                 or snap_age >= refresh_days):
+            COLLECT["calls"] += 1
             accounts[username] = _refresh_snapshot(username, acc_stored, cfg, now)
         else:
             accounts[username] = {**acc_stored, "username": username,
@@ -212,6 +217,7 @@ def collect_accounts(states: list[dict], cfg: dict, now: datetime) -> dict[str, 
     missing_urls = list(dict.fromkeys(url_by_shortcode.values()))
     if missing_urls:
         log.info("협찬 게시물 %d개 직접 조회", len(missing_urls))
+        COLLECT["calls"] += 1
         try:
             direct = fetch_posts_by_urls(missing_urls, cfg["apify"]["actor"])
             sc_to_user = {sp["shortcode"]: s2["username"] for s2 in states
@@ -222,6 +228,7 @@ def collect_accounts(states: list[dict], cfg: dict, now: datetime) -> dict[str, 
                 if u in accounts:
                     accounts[u]["fresh_posts"].append(p)
         except Exception as e:  # noqa: BLE001
+            COLLECT["fails"] += 1
             log.warning("직접 조회 실패: %s", str(e).splitlines()[0])
 
     for u, acc in accounts.items():
@@ -381,6 +388,17 @@ def main() -> int:
     (site / "index.html").write_text(
         render_html(all_rows, flags, digest, now), encoding="utf-8")
 
+    # 실행 건전성: 수집·AI 가 절반 이상 실패하면 실패로 본다. 실행 자체는 끝까지 돌려
+    # 대시보드는 갱신하되, 워크플로 마지막 단계가 health.txt 를 보고 실행을 '실패'로
+    # 표시해 GitHub 메일 알림이 가게 한다 (크레딧 소진·토큰 만료가 몇 주씩 묻혔던 문제).
+    problems = []
+    for name, st in (("Apify 수집", COLLECT), ("AI 분석", az.STATS)):
+        if st["fails"] >= 1 and st["fails"] * 2 >= st["calls"]:
+            problems.append(f"{name} 실패 {st['fails']}/{st['calls']}건")
+    (ROOT / "health.txt").write_text("\n".join(problems), encoding="utf-8")
+    if problems:
+        log.error("실행 건전성 이상: %s", " · ".join(problems))
+
     # 허브 페이지 상단 콜아웃에 실행 요약 1줄
     if not args.dry_run and cfg["notion"].get("hub_page_id"):
         tracked = [p for r in all_rows for p in r.get("posts", [])
@@ -391,7 +409,8 @@ def main() -> int:
             cfg["notion"]["hub_page_id"],
             f"마지막 자동 분석: {now.strftime('%Y-%m-%d %H:%M')} KST · "
             f"추적 협찬 {len(all_rows)}건 · 지표 수집 게시물 {len(tracked)}개"
-            f"(집계 중 {live}) · 확인 필요 {n_flags}건",
+            f"(집계 중 {live}) · 확인 필요 {n_flags}건"
+            + (f" · ⚠️ {' · '.join(problems)}" if problems else ""),
             cfg["notion"]["version"])
 
     print(f"완료: 협찬 {len(all_rows)}행 → site/index.html")

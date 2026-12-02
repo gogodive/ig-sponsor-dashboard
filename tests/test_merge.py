@@ -84,3 +84,9 @@ def test_age_fallback_to_notion_upload_date():
     assert post_age_days(stored, NOW) == 52
     assert is_frozen(stored, NOW) is True
     assert post_age_days(_stored(), NOW) is None
+
+
+def test_hidden_likes_do_not_overwrite_real_value():
+    p1 = merge_sponsored_post(_stored(), _fresh(likes=150), None, NOW)
+    p2 = merge_sponsored_post(p1, _fresh(likes=-1), None, NOW + timedelta(days=1))
+    assert p2["metrics"]["likes"] == 150

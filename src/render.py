@@ -105,7 +105,7 @@ def _agg(rows: list[dict], key_fn, kind: str) -> list[dict]:
             m = p.get("metrics", {})
             c = p.get("computed", {})
             b["total"] += (m.get("views") or 0) if want_reel else \
-                ((m.get("likes") or 0) + (m.get("comments") or 0))
+                (mx.engagement(m) or 0)
             if isinstance(c.get("vs_baseline"), (int, float)):
                 b["vs"].append(c["vs_baseline"])
             cost = c.get("cost_per_view") if want_reel else c.get("cost_per_eng")
@@ -130,12 +130,18 @@ def _ranking(rows: list[dict], kind: str, limit: int = 20) -> list[dict]:
     for r in rows:
         views = eng = n = 0
         live_days = []
+        # 피드 랭킹은 참여 기준이라 좋아요 숨김 게시물을 빼고 그 몫의 가액도 뺀다
+        def _usable(p):
+            return want_reel or not mx.likes_hidden(p.get("metrics", {}))
         typed_total = sum(1 for p in r.get("posts", [])
-                          if ((p.get("media_kind") or "피드") == "릴스") == want_reel)
+                          if ((p.get("media_kind") or "피드") == "릴스") == want_reel
+                          and _usable(p))
         for p in r.get("posts", []):
             if not p.get("metrics_updated_at"):
                 continue
             if ((p.get("media_kind") or "피드") == "릴스") != want_reel:
+                continue
+            if not _usable(p):
                 continue
             m = p.get("metrics", {})
             n += 1
@@ -143,7 +149,7 @@ def _ranking(rows: list[dict], kind: str, limit: int = 20) -> list[dict]:
                 live_days.append(p.get("days_since_post"))
             if isinstance(m.get("views"), int):
                 views += m["views"]
-            eng += (m.get("likes") or 0) + (m.get("comments") or 0)
+            eng += mx.engagement(m) or 0
         if n == 0:
             continue
         # 상품가액은 유형별 게시물 수 비율로 배분 (릴스1+피드1에 14만원 → 각 7만원)
