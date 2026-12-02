@@ -17,6 +17,70 @@
   "followers_notion": 404,
   "posts": [
     {
+      "notion_row_id": "42a39eba-97ed-8127-8dc3-ff10529ac6f0",
+      "url": "https://www.instagram.com/reel/DgWkbjoRdL2/",
+      "shortcode": "DgWkbjoRdL2",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42a39eba-97ed-81d3-9c53-ff7b6eb77ea4",
+      "url": "https://www.instagram.com/p/DgWiKTCmaHg/",
+      "shortcode": "DgWiKTCmaHg",
+      "media_kind": "피드",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42a39eba-97ed-81e0-b24c-de39d9a18a63",
+      "url": "https://www.instagram.com/p/DgWuU4bGYuQ/",
+      "shortcode": "DgWuU4bGYuQ",
+      "media_kind": "피드",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42a39eba-97ed-81e3-8499-c0376de1293f",
+      "url": "https://www.instagram.com/reel/DgWoky_BOmj/",
+      "shortcode": "DgWoky_BOmj",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
       "notion_row_id": "42239eba-97ed-81bd-ae65-fbf35cb4f973",
       "url": "https://www.instagram.com/reel/DfmI2T1hM79/",
       "shortcode": "DfmI2T1hM79",
@@ -24,7 +88,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 20,
+      "days_since_post": 21,
       "computed": {
         "er": 0.11793611793611794,
         "vs_baseline": null,
@@ -59,7 +123,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 3,550 · 좋아요 44 · 댓글 4 · ER 11.8% (D+20)"
+      "last_written_reaction": "조회 3,550 · 좋아요 44 · 댓글 4 · ER 11.8% (D+21)"
     }
   ],
   "flags": {

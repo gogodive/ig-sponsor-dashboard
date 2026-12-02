@@ -50,14 +50,14 @@
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
       "frozen": false,
-      "days_since_post": 1,
+      "days_since_post": 2,
       "computed": {
         "er": 0.035779481562614096,
         "vs_baseline": 0.5552407932011332,
         "cost_per_eng": 3979.591836734694,
         "cost_per_view": null
       },
-      "last_written_reaction": "좋아요 96 · 댓글 2 · ER 3.6% · 평소대비 0.6x (D+1)"
+      "last_written_reaction": "좋아요 96 · 댓글 2 · ER 3.6% · 평소대비 0.6x (D+2)"
     }
   ],
   "flags": {

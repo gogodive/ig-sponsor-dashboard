@@ -213,7 +213,7 @@
         "captured_at": "2026-08-06T07:14:38.900393+09:00"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 135,
       "computed": {
         "er": 0.05128205128205128,
         "vs_baseline": 1.1405158767110533,
@@ -423,10 +423,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 33,
+      "days_since_post": 137,
       "computed": {
         "er": 0.04053860478441484,
-        "vs_baseline": 1.0699432892249527,
+        "vs_baseline": 1.0366300366300367,
         "cost_per_eng": 113.07420494699646,
         "cost_per_view": null
       },
@@ -445,7 +445,8 @@
         },
         "final_verdict": "팔로워 대비 참여율 4.05%는 소규모 계정 기준으로 양호한 수준이며, 참여 1건당 비용 113원은 인플루언서 마케팅 평균 대비 매우 효율적인 수치다. 다만 평소 대비 1.07배의 성과는 협찬 게시물이 유기적 관심을 추가로 이끌어내지는 못했음을 의미하며, 브랜드 노출 확장 효과는 제한적이었다. 6만 4천 원의 제품 가액을 고려하면 절대 비용 효율은 합격선이나, 신규 도달 극대화보다는 기존 팔로워 내 브랜드 친밀도 유지 수준의 성과로 평가된다.",
         "final_at": "2026-08-18T06:28:59.912384+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 274 · 댓글 9 · ER 4.1% · 평소대비 1.0x (확정)"
     }
   ],
   "flags": {
@@ -455,5 +456,6 @@
     "account_unavailable": false
   },
   "child_db_id": "09339eba-97ed-82c3-8a58-010d736888f3",
-  "followers": 6981
+  "followers": 6981,
+  "last_written_score": 109
 }

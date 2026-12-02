@@ -176,11 +176,11 @@
         "captured_at": "2026-08-13T06:51:01.340461+09:00"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 142,
       "computed": {
-        "er": 0.0006608511763150939,
-        "vs_baseline": 0.2857142857142857,
-        "cost_per_eng": 12400.0,
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
         "cost_per_view": null
       },
       "analysis": {
@@ -198,7 +198,8 @@
         },
         "final_verdict": "평소 대비 0.29배에 불과한 참여 성과와 팔로워 대비 0.07%의 극히 낮은 참여율은 이 게시물이 해당 계정 내에서도 유의미한 반응을 끌어내지 못했음을 보여준다. 참여 1건당 비용이 12,400원에 달해 7,566명 규모의 마이크로 인플루언서임을 감안해도 비용 효율이 매우 낮으며, 좋아요가 집계 불가(−1) 상태인 점도 신뢰할 수 있는 성과 측정을 어렵게 한다. 124,000원의 상품 가액 대비 브랜드 노출·구매 유도 가치가 충분히 실현되지 않은 것으로 판단되며, 동일 인플루언서의 재협찬은 재고가 필요하다.",
         "final_at": "2026-08-14T06:50:43.027547+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 6 (확정)"
     },
     {
       "notion_row_id": "33d39eba-97ed-8311-8ad2-8172b8044b61",
@@ -337,11 +338,11 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 34,
+      "days_since_post": 145,
       "computed": {
-        "er": 0.003832936822627544,
+        "er": null,
         "vs_baseline": 0.05377332475411343,
-        "cost_per_eng": 2137.9310344827586,
+        "cost_per_eng": null,
         "cost_per_view": 35.32763532763533
       },
       "analysis": {
@@ -365,7 +366,8 @@
         "eng_median": 3,
         "n": 4,
         "captured_at": "2026-08-10T06:36:10.950262+09:00"
-      }
+      },
+      "last_written_reaction": "조회 1,755 · 좋아요 비공개 · 댓글 30 · 평소대비 0.1x (확정)"
     }
   ],
   "flags": {
@@ -375,5 +377,6 @@
     "account_unavailable": false
   },
   "child_db_id": "03e39eba-97ed-8257-bc07-01d6b220e2f0",
-  "followers": 7566
+  "followers": 7566,
+  "last_written_score": 5
 }

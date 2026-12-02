@@ -219,11 +219,11 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 126,
       "computed": {
-        "er": 0.00012313754463735992,
+        "er": null,
         "vs_baseline": 4.837423312883436,
-        "cost_per_eng": 51500.0,
+        "cost_per_eng": null,
         "cost_per_view": 8.164235890932149
       },
       "analysis": {
@@ -245,7 +245,8 @@
         "eng_median": 4,
         "n": 3,
         "captured_at": "2026-08-11T06:45:30.657122+09:00"
-      }
+      },
+      "last_written_reaction": "조회 6,308 · 좋아요 비공개 · 댓글 2 · 평소대비 4.8x (확정)"
     },
     {
       "notion_row_id": "3a339eba-97ed-83aa-b10a-814b11057131",
@@ -456,10 +457,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 33,
+      "days_since_post": 129,
       "computed": {
         "er": 0.020933382588351188,
-        "vs_baseline": 1.1111111111111112,
+        "vs_baseline": 0.9770114942528736,
         "cost_per_eng": 302.94117647058823,
         "cost_per_view": null
       },
@@ -476,7 +477,8 @@
         },
         "final_verdict": "팔로워 대비 참여율 2.09%는 소규모 인플루언서(나노~마이크로) 평균 수준을 충족하며, 평소 게시물 대비 1.11배의 참여를 기록해 콘텐츠가 팔로워에게 거부감 없이 수용된 것으로 보인다. 참여 1건당 비용 303원, 총 170건의 참여(좋아요+댓글)에 103,000원이 투입된 구조는 다이빙·수영이라는 니치 타깃에 특화된 소규모 계정임을 감안하면 비용 효율이 나쁘지 않다. 다만 피드 게시물 특성상 도달 범위가 기존 팔로워에 한정되고 신규 유입 측정이 불가한 점을 고려하면, 브랜드 인지 확산보다는 기존 팬층 내 브랜드 친밀도 강화 측면에서 적정 수준의 가치를 인정할 수 있다.",
         "final_at": "2026-08-27T09:33:46.172753+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 162 · 댓글 8 · ER 2.1% · 평소대비 1.0x (확정)"
     }
   ],
   "flags": {
@@ -486,5 +488,6 @@
     "account_unavailable": false
   },
   "child_db_id": "e9039eba-97ed-835f-b95e-01dbd72c378f",
-  "followers": 8121
+  "followers": 8121,
+  "last_written_score": 291
 }

@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-07-17",
       "first_seen": "2026-07-24",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 141,
       "computed": {
         "er": 0.04297037964121819,
         "vs_baseline": 0.722943335422075,
@@ -343,10 +343,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 142,
       "computed": {
         "er": 0.06299541093032958,
-        "vs_baseline": 1.444976076555024,
+        "vs_baseline": 1.143939393939394,
         "cost_per_eng": 228.47682119205297,
         "cost_per_view": null
       },
@@ -365,7 +365,8 @@
         },
         "final_verdict": "팔로워 2,397명 규모에서 좋아요 121·댓글 30으로 참여율 6.30%를 기록했으며, 이는 평소 게시물 대비 1.44배 높은 수준으로 협찬 콘텐츠가 팔로워 반응을 실질적으로 끌어올린 것으로 평가된다. 참여 1건당 비용 228원, 총 예상 참여 151건에 69,000원 투입은 소규모 니치 계정 기준으로 효율적인 단가이며, 다이빙·수영 특화 오디언스에 대한 브랜드 노출 측면에서 비용 대비 가치 있는 협찬으로 판단된다.",
         "final_at": "2026-08-14T06:50:43.027547+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 121 · 댓글 30 · ER 6.3% · 평소대비 1.1x (확정)"
     }
   ],
   "flags": {
@@ -375,5 +376,6 @@
     "account_unavailable": false
   },
   "child_db_id": "d4939eba-97ed-831f-93a4-015faacf8a4b",
-  "followers": 2397
+  "followers": 2397,
+  "last_written_score": 93
 }

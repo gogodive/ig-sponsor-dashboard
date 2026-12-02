@@ -51,13 +51,14 @@
         "captured_at": "2026-12-01T18:46:05.225104+09:00"
       },
       "frozen": false,
-      "days_since_post": 1,
+      "days_since_post": 2,
       "computed": {
-        "er": 0.00011642798928862498,
+        "er": null,
         "vs_baseline": 1.0599643404548156,
-        "cost_per_eng": 147500.0,
+        "cost_per_eng": null,
         "cost_per_view": 34.82264061854453
-      }
+      },
+      "last_written_reaction": "조회 16,943 · 좋아요 비공개 · 댓글 5 · 평소대비 1.1x (D+2)"
     }
   ],
   "flags": {
@@ -67,5 +68,6 @@
     "account_unavailable": false
   },
   "child_db_id": "f2e39eba-97ed-833d-b7d1-81faace0b949",
-  "followers": 34356
+  "followers": 34356,
+  "last_written_score": 106
 }

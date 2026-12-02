@@ -171,7 +171,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 46,
+      "days_since_post": 84,
       "computed": {
         "er": 1.0613903099608788,
         "vs_baseline": null,
@@ -361,10 +361,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 68,
+      "days_since_post": 106,
       "computed": {
-        "er": 0.0,
-        "vs_baseline": 0.0,
+        "er": null,
+        "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
       },
@@ -381,7 +381,8 @@
         },
         "final_verdict": "좋아요 -1(삭제·오류 추정)·댓글 1건으로 실질적인 참여 지표가 전무하며, 평소 대비 0.00x로 팔로워 3,122명 규모에서도 아무런 노출 효과를 내지 못했다. 협찬 상품 가액 69,000원을 투입했으나 측정 가능한 브랜드 노출·트래픽·참여가 전혀 확인되지 않아 비용 대비 가치는 없었던 것으로 판단된다. 향후 해당 인플루언서와의 재협찬은 지양하고, 계약 시 게시물 유지 기간 및 최소 성과 기준을 명문화할 필요가 있다.",
         "final_at": "2026-09-18T08:26:44.975577+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 1 (확정)"
     }
   ],
   "flags": {

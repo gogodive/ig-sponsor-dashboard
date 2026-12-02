@@ -17,6 +17,54 @@
   "followers_notion": 142,
   "posts": [
     {
+      "notion_row_id": "42a39eba-97ed-8102-b159-ef2cbd3d421d",
+      "url": "https://www.instagram.com/reel/DgXNwLjoMZY/",
+      "shortcode": "DgXNwLjoMZY",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42a39eba-97ed-814b-a23c-f1ff05ff9074",
+      "url": "https://www.instagram.com/p/DgXrNGSHZ0G/",
+      "shortcode": "DgXrNGSHZ0G",
+      "media_kind": "피드",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
+      "notion_row_id": "42a39eba-97ed-81ba-be2e-e34744b79a2c",
+      "url": "https://www.instagram.com/reel/DgXD29CIUNA/",
+      "shortcode": "DgXD29CIUNA",
+      "media_kind": "릴스",
+      "upload_date_notion": null,
+      "first_seen": "2026-12-02",
+      "frozen": false,
+      "days_since_post": 0,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      }
+    },
+    {
       "notion_row_id": "42239eba-97ed-8108-8728-dcb57d31aebe",
       "url": "https://www.instagram.com/reel/Dfexg5tIJHD/",
       "shortcode": "Dfexg5tIJHD",
@@ -24,9 +72,9 @@
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 22,
+      "days_since_post": 23,
       "computed": {
-        "er": -0.007042253521126761,
+        "er": null,
         "vs_baseline": 1.5644929617925882,
         "cost_per_eng": null,
         "cost_per_view": null
@@ -64,7 +112,8 @@
           "days": 21,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
-      }
+      },
+      "last_written_reaction": "조회 2,723 · 좋아요 비공개 · 댓글 0 · 평소대비 1.6x (D+23)"
     },
     {
       "notion_row_id": "42239eba-97ed-81fd-ae70-d5e9a3b875ec",
@@ -74,9 +123,9 @@
       "upload_date_notion": "2026-11-08",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 23,
+      "days_since_post": 24,
       "computed": {
-        "er": -0.007042253521126761,
+        "er": null,
         "vs_baseline": 0.9841999425452456,
         "cost_per_eng": null,
         "cost_per_view": null
@@ -114,7 +163,8 @@
           "days": 22,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
-      }
+      },
+      "last_written_reaction": "조회 1,713 · 좋아요 비공개 · 댓글 0 · 평소대비 1.0x (D+24)"
     }
   ],
   "flags": {
@@ -124,5 +174,6 @@
     "account_unavailable": false
   },
   "child_db_id": "aa439eba-97ed-8392-89ea-811172701f7d",
-  "followers": 142
+  "followers": 142,
+  "last_written_score": 127
 }

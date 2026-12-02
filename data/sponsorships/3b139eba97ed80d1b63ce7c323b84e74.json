@@ -1,7 +1,7 @@
 {
   "page_id": "3b139eba-97ed-80d1-b63c-e7c323b84e74",
   "row_title_raw": "_seung.e_",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -25,17 +25,17 @@
       "first_seen": "2026-11-03",
       "posted_at": "2026-10-27T00:49:13.000Z",
       "permalink": "https://www.instagram.com/p/De-mD7tT4PD/",
-      "thumbnail": "https://scontent-waw2-2.cdninstagram.com/v/t51.82787-15/859987344_18120440581997008_8544344299910260592_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=NDAxNjgxNTMxMzY5Nzg2NjY5MTE4MTIwNDQwNTc4OTk3MDA4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=Vc63UXImJ-wQ7kNvwHYIwFk&_nc_oc=Adr-azNC1VtKbE74upQgxqbwJdfaryLnVxAvOcRvrUPmZ8dUINO6JC4oNaZVbpRwMAM&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-waw2-2.cdninstagram.com&_nc_gid=wnlUgEyBPHMOIOAOGNLXaw&_nc_ss=7a20f&oh=00_AQRsibQ3a6fHNAkAoGAoPevnSwnlHKIWKCQiTlejiyd9Tw&oe=6AF999FD",
+      "thumbnail": "https://instagram.ffrc5-1.fna.fbcdn.net/v/t51.82787-15/859987344_18120440581997008_8544344299910260592_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjgxNTMxMzY5Nzg2NjY5MTE4MTIwNDQwNTc4OTk3MDA4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=jaB0pXT56CIQ7kNvwEyYiI3&_nc_oc=AdoEHv5Ao52Evj7hkPywsBevprdhufUMf5C9RQ-APASiv_kWEscUPQwXzbHURQuw77U&_nc_zt=23&_nc_ht=instagram.ffrc5-1.fna&_nc_gid=PqWHHA12crCWvEvmPIfLHQ&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQWniwOs1k_THCX7lr0h-31tZlVMly_fmhARvn36ozupkQ&oe=6B15B9FD",
       "caption": "러닝하는 사람들도 프리다이빙 하는 사람들도 \n대단하다 생각 했는데 이제는 그걸 다 제가 하고 있어요!ㅋㅋㅋㅋ\n\n처음이라 긴장 했는데\n고고다이브에서 장비도 편하게 대여하고,\n강사님께 코칭을 받으면서 하나씩 따라가다 보니\n조금씩 물속에서 움직이는 게 익숙해지는 느낌!\n\n특히 처음보다 나아진 게 영상으로 보이니까\n괜히 뿌듯하기도 하고?ㅋㅋㅋ\n\n조용한 물속에서 내 호흡과 움직임에만 집중하는 시간이\n생각보다 너무 좋아서 새로운 취미를  찾은 것 같아 행복!! :)\n\n@ gogodive\n\n#고고다이브 #프리다이빙 #프리다이빙강습\n#프리다이빙강",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "_seung.e_",
       "metrics": {
-        "views": 4595,
+        "views": 4710,
         "likes": -1,
         "comments": 0
       },
-      "metrics_updated_at": null,
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
       "history": [
         {
           "d": "2026-11-03",
@@ -99,12 +99,12 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 34,
+      "days_since_post": 36,
       "computed": {
-        "er": -0.0002055076037813399,
-        "vs_baseline": 0.4284781797836628,
-        "cost_per_eng": -195000.0,
-        "cost_per_view": 42.437431991294886
+        "er": null,
+        "vs_baseline": 0.4392017903767251,
+        "cost_per_eng": null,
+        "cost_per_view": 41.40127388535032
       },
       "analysis": {
         "d3": {
@@ -117,8 +117,10 @@
           "days": 14,
           "analyzed_at": "2026-11-10T12:18:00.244308+09:00"
         },
-        "final_at": "2026-11-27T12:32:53.750527+09:00"
-      }
+        "final_at": "2026-12-02T18:36:33.488750+09:00",
+        "final_verdict": "조회 4,710회로 이 계정 평소 릴스 중앙값의 0.44배에 그쳤고 댓글도 0개여서, 팔로워 4,824명 규모 대비 도달과 반응 모두 기대에 못 미쳤습니다(좋아요 -1은 좋아요 수 숨김 등으로 수집되지 않았다는 뜻으로 보이며 평가에서 제외했습니다). 비용 면에서는 상품 가액 390,000원 기준 조회 1회당 약 82.8원으로, 제시된 41.4원은 가액의 절반(원가 등)을 기준으로 계산한 값으로 보이니 산정 기준을 확인해야 합니다. 어느 기준으로 보든 평소보다 낮은 노출에 참여 신호까지 없어, 이 협찬은 비용 대비 가치가 낮았다고 판단합니다."
+      },
+      "last_written_reaction": "조회 4,710 · 좋아요 비공개 · 댓글 0 · 평소대비 0.4x (확정)"
     },
     {
       "notion_row_id": "73639eba-97ed-8392-9bc8-0129f1df90c1",
@@ -129,7 +131,7 @@
       "first_seen": "2026-10-24",
       "posted_at": "2026-10-21T08:46:57.000Z",
       "permalink": "https://www.instagram.com/p/DewAyctE5ic/",
-      "thumbnail": "https://scontent-syd2-1.cdninstagram.com/v/t51.82787-15/858088484_18119750965997008_8551147632877736813_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjcwODM1MDQyNDUyMDU5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuODE2LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=v4u8PGy3OeIQ7kNvwHKJhYu&_nc_oc=Adp3A3c5-5DMyW42MKXXG86yBD6OQSAzyxLEON_Yos5nbA4wz2rOIuQC_Wuzog2astg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-syd2-1.cdninstagram.com&_nc_gid=S3qW0mUcLqAS0McZwfznSg&_nc_ss=7a20f&oh=00_AQRltTMhMQXHB2frD998QOndMJgNzulgviVVwtS-0b0UmQ&oe=6AF99F94",
+      "thumbnail": "https://instagram.fadl6-1.fna.fbcdn.net/v/t51.82787-15/858088484_18119750965997008_8551147632877736813_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjcwODM1MDQyNDUyMDU5NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuODE2LnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=198aQevRnQAQ7kNvwG9u-li&_nc_oc=Adq1sDOZvhK67kDfZ4SV57aqK7g0iMCxo5GJTmVzi9ZHyhc56eoELEHS6WA0X3dHAag&_nc_zt=23&_nc_ht=instagram.fadl6-1.fna&_nc_gid=sxxn5Rh_GTiGtbNwsoPW7g&_nc_ss=70789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXCSCS6Xxg1lOQZFEBNggaMQXEVlMfOadZd2msytTXBkw&oe=6B15BF94",
       "caption": "평소에 물을 워낙 좋아해서 꼭 도전해보고 싶었던 프리다이빙!\n보홀 여행에서 멋지게 수중 라이프를 즐기고 싶어서 시작한 프다 ..🌊✈️\n\n사실 처음엔 생각보다 어렵고 물속에서 균형 잡는 게 쉽지 않았는데,\n강사님께서 기초부터 이퀄라이징, 호흡법까지 하나하나 너무 친절하게 알려주셔서 부담 없이 너무 재미있게 배우고 왔어요 🤍\n\n직접 배워보니 새로운 취미가 하나 생긴 것 같아서 행복하고,\n벌써부터 다가올 내년 여름이 설레고 기다려진다 !!!☀️\n여름이 너무 좋아질 것 같아요!!!!\n\n프리다이빙 입문 고민 중이시라면 고고다이브 강습 강력 ",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -138,7 +140,7 @@
         "likes": 83,
         "comments": 6
       },
-      "metrics_updated_at": null,
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
       "history": [
         {
           "d": "2026-10-24",
@@ -262,11 +264,11 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 39,
+      "days_since_post": 42,
       "computed": {
-        "er": 0.0010275380189066995,
-        "vs_baseline": 0.01937984496124031,
-        "cost_per_eng": 39000.0,
+        "er": 0.018449419568822553,
+        "vs_baseline": 0.3449612403100775,
+        "cost_per_eng": 2191.0112359550562,
         "cost_per_view": null
       },
       "analysis": {
@@ -280,8 +282,10 @@
           "days": 14,
           "analyzed_at": "2026-11-05T10:22:31.912030+09:00"
         },
-        "final_at": "2026-11-22T10:03:15.724542+09:00"
-      }
+        "final_at": "2026-12-02T18:36:33.488750+09:00",
+        "final_verdict": "평소대비 0.34x로 이 계정의 일반 게시물 중앙값(베이스라인 n=12)의 3분의 1 수준에 그쳤고, 팔로워 4,824명 대비 참여율 1.84%(좋아요 83·댓글 6)로 협찬 노출 효과는 미미했다. 상품 가액 390,000원을 총 참여 89건으로 나누면 참여 1건당 약 4,382원이며, 제공된 2,191원은 이 값의 절반이라 산식 확인이 필요하다. 어느 값을 기준으로 하든 평소보다 크게 저조한 성과를 감안하면 비용 대비 가치는 낮았다고 판단된다."
+      },
+      "last_written_reaction": "좋아요 83 · 댓글 6 · ER 1.8% · 평소대비 0.3x (확정)"
     }
   ],
   "flags": {
@@ -291,5 +295,6 @@
     "account_unavailable": false
   },
   "child_db_id": "a1139eba-97ed-82fc-9e4f-01f95f7235ba",
-  "followers": 4866
+  "followers": 4824,
+  "last_written_score": 39
 }

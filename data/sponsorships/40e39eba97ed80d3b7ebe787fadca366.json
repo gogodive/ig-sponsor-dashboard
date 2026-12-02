@@ -139,7 +139,7 @@
         "captured_at": "2026-11-08T09:17:15.040344+09:00"
       },
       "frozen": true,
-      "days_since_post": 52,
+      "days_since_post": 53,
       "computed": {
         "er": 0.01491979871048907,
         "vs_baseline": 0.7463126843657817,
@@ -252,7 +252,7 @@
       "upload_date_notion": "2026-10-19",
       "first_seen": "2026-11-05",
       "frozen": true,
-      "days_since_post": 43,
+      "days_since_post": 44,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -268,5 +268,6 @@
     "account_unavailable": false
   },
   "child_db_id": "08239eba-97ed-823c-a295-819c2c6001d7",
-  "followers": 50872
+  "followers": 50872,
+  "last_written_score": 182
 }

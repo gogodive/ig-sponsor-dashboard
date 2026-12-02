@@ -25,7 +25,7 @@
       "first_seen": "2026-10-22",
       "posted_at": "2026-10-20T07:43:11.000Z",
       "permalink": "https://www.instagram.com/p/DetUskRE_zV/",
-      "thumbnail": "https://scontent-lhr6-1.cdninstagram.com/v/t51.82787-15/858088657_17916305214469496_4533247278047000554_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=NDAxMTk1MzQ2NTI5NTA0NDA4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTM2NS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=80n3UXV-74EQ7kNvwHJgTqt&_nc_oc=AdpNllj1tB5MzSYYYsWjPZbIb8gpg_7-qxJo7o2S2LWOREeaguPOOJNuCCScv1ngLzC4gW_LktatCpn2nmZCGUYS&_nc_zt=23&_nc_ht=scontent-lhr6-1.cdninstagram.com&_nc_gid=QteqMcTx4jn1MOLlyOtpcg&_nc_ss=70289&oh=00_AQRfRmGRJHq8oneQ2m4lJ0iSCCT4yX4oq-O_Azit82451w&oe=6AF99CA0",
+      "thumbnail": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/858088657_17916305214469496_4533247278047000554_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTk1MzQ2NTI5NTA0NDA4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTM2NS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=O6iCU46tSjsQ7kNvwEO_IBx&_nc_oc=Adq8GSIYcIN46kPzsjJWMdXos_By7lXyTZ8nt_9eZiPlJOmWWo762scE6Qf4i7NYU7A&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=9tIpmLPkxHx7NFJr4nOp4g&_nc_ss=7c70f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWGQxzMqRhRvGzPQ9S9h-sPDe2wJ0XdCzRejHiPDerOyA&oe=6B15BCA0",
       "caption": "새로운 취미, 프리다이빙 🐠🩵\n\n첫 수업부터 매력에 퐁당... \n프리이멀전 / 덕다이빙 / 다이나믹 전문적으로 배워보고\n연습해볼수 있던 시간. 강습 중 담아주신 사진보니\n얼른 또 하고싶다 ! 🤍\n\n#고고다이브 #프리다이빙 #프리다이빙강습\n#프리다이빙입문 #프리다이빙후기 @gogodive",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -34,7 +34,7 @@
         "likes": -1,
         "comments": 17
       },
-      "metrics_updated_at": null,
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
       "history": [
         {
           "d": "2026-10-22",
@@ -171,11 +171,11 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 43,
       "computed": {
-        "er": 0.00046652670865407047,
-        "vs_baseline": 0.02545743834526651,
-        "cost_per_eng": 12187.5,
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
         "cost_per_view": null
       },
       "analysis": {
@@ -189,8 +189,10 @@
           "days": 14,
           "analyzed_at": "2026-11-04T10:07:23.491246+09:00"
         },
-        "final_at": "2026-11-21T11:01:33.444892+09:00"
-      }
+        "final_at": "2026-12-02T18:36:33.488750+09:00",
+        "final_verdict": "좋아요 수가 -1로 집계되어(좋아요 숨김 설정으로 추정) 핵심 반응 지표를 확인할 수 없고, 피드 게시물이라 조회수도 없으며 평소대비 기준값도 제공되지 않아 성과를 확정적으로 판단하기 어렵다. 확인 가능한 지표는 댓글 17개뿐인데, 이는 팔로워 33,908명 대비 약 0.05%로 낮은 편이고 상품 가액 390,000원 기준 댓글당 약 22,900원이 들어 비용 대비 가치가 있었다고 보기 어렵다. 최종 판단 전에 인플루언서에게 인사이트(도달·노출·저장·좋아요) 화면 캡처를 요청해 재평가하기를 권장한다."
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 17 (확정)"
     },
     {
       "notion_row_id": "b2a39eba-97ed-827d-b8b9-815e7bec50d5",
@@ -353,9 +355,9 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 32,
+      "days_since_post": 44,
       "computed": {
-        "er": 0.016736645672964776,
+        "er": 0.016928158546655657,
         "vs_baseline": 0.7802248166730992,
         "cost_per_eng": 339.7212543554007,
         "cost_per_view": 6.028752511980214
@@ -382,5 +384,6 @@
     "account_unavailable": false
   },
   "child_db_id": "ba839eba-97ed-8392-9751-81b7373e6285",
-  "followers": 34296
+  "followers": 33908,
+  "last_written_score": 78
 }

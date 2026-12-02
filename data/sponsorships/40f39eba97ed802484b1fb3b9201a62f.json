@@ -24,11 +24,11 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-26",
       "frozen": false,
-      "days_since_post": 17,
+      "days_since_post": 18,
       "computed": {
-        "er": 0.0004482562830589009,
-        "vs_baseline": 0.05555555555555555,
-        "cost_per_eng": 17500.0,
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-14T05:30:31.000Z",
@@ -63,7 +63,8 @@
           "days": 16,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
-      }
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 16 (D+18)"
     }
   ],
   "flags": {

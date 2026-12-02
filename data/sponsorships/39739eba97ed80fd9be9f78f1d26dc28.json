@@ -57,11 +57,11 @@
         }
       ],
       "frozen": false,
-      "days_since_post": 22,
+      "days_since_post": 23,
       "computed": {
-        "er": -0.0001595405232929164,
+        "er": null,
         "vs_baseline": null,
-        "cost_per_eng": -195000.0,
+        "cost_per_eng": null,
         "cost_per_view": 64.80558325024926
       },
       "analysis": {
@@ -75,7 +75,8 @@
           "days": 14,
           "analyzed_at": "2026-11-24T14:10:43.127393+09:00"
         }
-      }
+      },
+      "last_written_reaction": "조회 3,009 · 좋아요 비공개 · 댓글 0 (D+23)"
     },
     {
       "notion_row_id": "ba639eba-97ed-83f7-90e8-819e66fcdd74",
@@ -220,10 +221,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 39,
+      "days_since_post": 40,
       "computed": {
         "er": 0.05185067007019783,
-        "vs_baseline": 0.6298449612403101,
+        "vs_baseline": 0.5686789151356081,
         "cost_per_eng": 600.0,
         "cost_per_view": null
       },
@@ -249,5 +250,6 @@
     "account_unavailable": false
   },
   "child_db_id": "38639eba-97ed-8348-990b-019503692206",
-  "followers": 6268
+  "followers": 6268,
+  "last_written_score": 57
 }

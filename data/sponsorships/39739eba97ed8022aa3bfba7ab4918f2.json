@@ -51,13 +51,14 @@
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
       "frozen": false,
-      "days_since_post": 1,
+      "days_since_post": 2,
       "computed": {
-        "er": 4.3590078898042804e-05,
+        "er": null,
         "vs_baseline": 0.08043235562772759,
-        "cost_per_eng": 97500.0,
+        "cost_per_eng": null,
         "cost_per_view": 123.02839116719242
-      }
+      },
+      "last_written_reaction": "조회 1,585 · 좋아요 비공개 · 댓글 3 · 평소대비 0.1x (D+2)"
     },
     {
       "notion_row_id": "5c339eba-97ed-8325-a354-817dff83258d",
@@ -273,10 +274,10 @@
         "captured_at": "2026-11-07T09:43:34.076363+09:00"
       },
       "frozen": true,
-      "days_since_post": 55,
+      "days_since_post": 56,
       "computed": {
-        "er": 0.0,
-        "vs_baseline": 0.0,
+        "er": null,
+        "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
       },
@@ -288,7 +289,8 @@
         },
         "final_verdict": "좋아요가 -1로 집계된 것은 좋아요 수 숨김 설정 때문으로 보이며, 피드 게시물이라 조회수도 없어 평소대비 0.00x와 참여율 0.00%는 실제 성과가 아니라 수집 불가로 생긴 값이므로 이 수치로 판정할 수는 없다. 확인 가능한 지표는 팔로워 43,114명 대비 30일간 댓글 1개뿐이어서 반응은 매우 미미했던 것으로 추정되고, 39만 원 상품 가액 대비 비용 효율은 낮았을 가능성이 크다. 인플루언서에게 인사이트(도달·좋아요·저장) 캡처를 요청해 확정 판정하고, 향후 계약 시 좋아요 공개나 인사이트 공유를 조건으로 넣는 것을 권장한다.",
         "final_at": "2026-11-08T09:17:15.040344+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 1 (확정)"
     }
   ],
   "flags": {
@@ -298,5 +300,6 @@
     "account_unavailable": false
   },
   "child_db_id": "b1e39eba-97ed-823d-9464-01af0725c2b8",
-  "followers": 45882
+  "followers": 45882,
+  "last_written_score": 8
 }

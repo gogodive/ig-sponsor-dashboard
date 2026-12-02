@@ -1,7 +1,7 @@
 {
   "page_id": "39839eba-97ed-803b-b3b1-f2c788034723",
   "row_title_raw": "lian_lovelyan",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -17,6 +17,45 @@
   "followers_notion": 4483,
   "posts": [
     {
+      "notion_row_id": "3d039eba-97ed-8066-bf79-f9503b7f9123",
+      "url": "https://www.instagram.com/p/Db41l3hH5bH/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
+      "shortcode": "Db41l3hH5bH",
+      "media_kind": "피드",
+      "upload_date_notion": "2026-08-11",
+      "first_seen": "2026-12-02",
+      "posted_at": "2026-08-11T05:28:06.000Z",
+      "permalink": "https://www.instagram.com/p/Db41l3hH5bH/",
+      "thumbnail": "https://scontent-mxp2-1.cdninstagram.com/v/t51.82787-15/771678078_18160501216486713_5956120116125235324_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=Mzk2MTE0NjEzNDgzOTU0NDMxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzQxNS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=1Q-M2TXjPokQ7kNvwEx1N32&_nc_oc=AdpTU6cPhKFkXw6oPoFel0HVVbPW7jIzGOnMnNcHCCP580VI_tGzpGGxu3ykYWCQUYA&_nc_zt=23&_nc_ht=scontent-mxp2-1.cdninstagram.com&_nc_gid=fC4tF0WzPTBAUaHFetD2Sg&_nc_ss=70789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXBqudjjjcdqZrA74-5Y4xHj5iOVnYxhcMApPlubN6TPw&oe=6B15BFF1",
+      "caption": "날씨가 흐렸던 날 야외수영장 오픈런하기\n\n반짝반짝 영롱한 오로라핀 너무 예쁘지 않나요?!✨\n카멜레온처럼 여러 가지 영롱한 색을 뿜뿜 내어주는\n빛에 따라 핑크빛 블루빛 옐로빛 등등 많은 색을 내어주네요\n마치 핀 부자가 된 것 같은..💖\n\n오로라핀 @deepvibe_official \n\n제품제공 @intotheblue_store \n\n#프리다이빙 #인투더블루 #딥바이브 #딥바이브롱핀 #오로라핀",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "owner_username": "lian_lovelyan",
+      "metrics": {
+        "likes": -1,
+        "comments": 3
+      },
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
+      "baseline": {
+        "views_median": null,
+        "eng_median": 120.5,
+        "n": 4,
+        "captured_at": "2026-12-02T18:36:33.488750+09:00"
+      },
+      "frozen": true,
+      "days_since_post": 113,
+      "computed": {
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
+        "cost_per_view": null
+      },
+      "analysis": {
+        "final_verdict": "좋아요가 비공개(-1)이고 피드 게시물이라 조회수도 없어, 확인 가능한 지표는 댓글 3개뿐이며 평소대비 기준값도 제공되지 않았다. 팔로워 4,397명 계정에 상품 가액 290,000원을 투입해 댓글 1개당 약 96,700원이 든 셈이라, 공개 지표 기준으로는 비용 대비 가치가 낮다고 판단된다. 다만 좋아요가 숨겨져 있어 성과가 과소평가됐을 수 있으니, 인플루언서에게 인사이트(도달·저장·공유) 캡처를 요청해 확인한 뒤 재협찬 여부를 정하는 것이 바람직하다.",
+        "final_at": "2026-12-02T18:36:33.488750+09:00"
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 3 (확정)"
+    },
+    {
       "notion_row_id": "f4a39eba-97ed-83a5-a1e7-814a0773c433",
       "url": "https://www.instagram.com/reel/Da1ZcjSt9Bo/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
       "shortcode": "Da1ZcjSt9Bo",
@@ -24,16 +63,16 @@
       "upload_date_notion": "2026-07-16",
       "first_seen": "2026-07-25",
       "frozen": true,
-      "days_since_post": 32,
+      "days_since_post": 139,
       "computed": {
-        "er": 0.001567398119122257,
+        "er": null,
         "vs_baseline": 0.20480914746931225,
-        "cost_per_eng": 41428.57142857143,
-        "cost_per_view": 238.0952380952381
+        "cost_per_eng": null,
+        "cost_per_view": 119.04761904761905
       },
       "posted_at": "2026-07-16T01:38:13.000Z",
       "permalink": "https://www.instagram.com/p/Da1ZcjSt9Bo/",
-      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/747561639_18157757845486713_4367564663005879999_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gHcChZFvzwWcOXVqsLDcVz3pEghiX6XTm0j19MvNcNXgJT1JxySyyeQ8Rej36wrr-RNudOaw0OyJKTuFV_xgw8V&_nc_ohc=TX-VbaGW9W4Q7kNvwGZRPMS&_nc_gid=kGQwhswAVPOk5aXpYND_Kg&edm=ADp7STQBAAAA&ccb=7-5&oh=00_AQFIrQncorfk2vVp5X14VIo1kqfx77JHyieD2DJb_0e-hQ&oe=6A87EA18&_nc_sid=c6f216",
+      "thumbnail": "https://scontent-poa1-1.cdninstagram.com/v/t51.82787-15/747561639_18157757845486713_4367564663005879999_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk0MjE2ODk2MjAzNTg2MzY1NjE4MTU3NzU3ODQyNDg2NzEz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMDYuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=R5Y3RL_v6MQQ7kNvwEkfweZ&_nc_oc=AdpKRxjyE7x3EaUaHVj4RVQem9s4xJiYx9HaXTOR2HJBdfk14Fi6aTcEsklNcGO_Kog&_nc_zt=23&_nc_ht=scontent-poa1-1.cdninstagram.com&_nc_gid=lccLc8dWQ1AksYVHWhFr7Q&_nc_ss=70b8c&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQVjqvdQ7NRY7rxh2UD53j2iL4XWV6U6LlRA9H6550uzmw&oe=6B15A358",
       "caption": "세상 영롱한 새신발 신고 물 속에서 재롱부리기 🐠🫧\n\n오늘은 링을 만들어서 통과하기 전에 턴을 돌아보았어요\n여기서 중요한 점은 링이 깨지지 않도록 링을 불고 잠시 기다려준 뒤\n아주 조심히 그르고 천천히 돌아야 해요!! 요 포인트만 참고하면 턴돌고 링통과 예쁘게 완성할 수 있답니다\n\n제가 신고 있는 영롱한 롱핀은 딥바이브 오로라 롱핀 레드컬러예요\n빛의 각도에 따라 핑크 옐로 블루 그린 등등 다양한 색을 품고 있어요 볼수록 영롱한 ✨\n비가 오는 날이어서 실물만큼 예쁘게 못 담아 아쉽지만 채광 좋은 날 얼마나 자체발광일지 벌써 기대가 되",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -203,7 +242,8 @@
         },
         "final_verdict": "조회수 1,218회, 팔로워 대비 참여율 0.16%로 평소 게시물 대비 0.20배에 불과해 협찬 콘텐츠가 계정 내에서도 현저히 저조한 반응을 기록했다. 참여 1건당 비용 41,429원, 조회 1회당 비용 238원은 팔로워 4,466명 규모의 나노 인플루언서 기준으로도 효율이 낮으며, 290,000원의 상품 가액 대비 도달과 전환 기여 모두 기대치를 크게 밑돈다. 재협찬 시에는 콘텐츠 포맷·업로드 조건 재검토 또는 협찬 대상 교체를 권장한다.",
         "final_at": "2026-08-17T06:23:14.585902+09:00"
-      }
+      },
+      "last_written_reaction": "조회 1,218 · 좋아요 비공개 · 댓글 8 · 평소대비 0.2x (확정)"
     }
   ],
   "flags": {
@@ -213,5 +253,6 @@
     "account_unavailable": false
   },
   "child_db_id": "b8739eba-97ed-837a-943e-01b0e9fa4fe5",
-  "followers": 4466
+  "followers": 4397,
+  "last_written_score": 20
 }

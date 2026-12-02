@@ -117,7 +117,7 @@
         "captured_at": "2026-08-03T06:58:43.658866+09:00"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 152,
       "computed": {
         "er": 0.04350952894642215,
         "vs_baseline": 3.2932493603621333,
@@ -178,10 +178,10 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 41,
+      "days_since_post": 161,
       "computed": {
         "er": 0.04890327220424308,
-        "vs_baseline": 0.6476190476190476,
+        "vs_baseline": 0.576271186440678,
         "cost_per_eng": 290.44117647058823,
         "cost_per_view": null
       },
@@ -195,7 +195,8 @@
         },
         "final_verdict": "팔로워 대비 참여율 4.89%는 소규모 계정 기준으로 양호한 수준이나, 평소 대비 0.65x로 협찬 게시물이 오히려 평균 이하의 반응을 얻어 콘텐츠 설득력이 다소 부족했다고 볼 수 있다. 참여 1건당 비용 581원은 마이크로 인플루언서 시장에서 중간 수준으로, 절대적으로 비효율적이진 않지만 평소 대비 성과 저하를 감안하면 79,000원 상품가 대비 브랜드 노출 효과가 충분히 극대화되지 못한 아쉬운 협찬이었다.",
         "final_at": "2026-07-25T01:32:46.981901+09:00"
-      }
+      },
+      "last_written_reaction": "좋아요 114 · 댓글 22 · ER 4.9% · 평소대비 0.6x (확정)"
     }
   ],
   "flags": {
@@ -205,5 +206,6 @@
     "account_unavailable": false
   },
   "child_db_id": "bb539eba-97ed-82e8-99db-81e58fa5664a",
-  "followers": 2781
+  "followers": 2781,
+  "last_written_score": 193
 }

@@ -25,7 +25,7 @@
       "first_seen": "2026-10-21",
       "posted_at": "2026-10-19T23:39:33.000Z",
       "permalink": "https://www.instagram.com/p/DesdWUKD_fU/",
-      "thumbnail": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/857757424_18642724150045412_4606587810652580449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&ig_cache_key=NDAxMTcwNzgxMDcyMTg4MTc0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTEzNy5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=1In1naARzZ8Q7kNvwGISjt4&_nc_oc=AdpiSs1P5UGHreehdXV3M0HtM07Lul6F6C1Q2jf0TzJMFw7FUR4tHUeYk2dwQH7Yrrc&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=dcpLL2qhGJue5nxZnhV0hQ&_nc_ss=7a20f&oh=00_AQRjqsaAytPTS-1VsYtz1DHClDVHJl11wT3-eZ_k2DCkbQ&oe=6AF99E8F",
+      "thumbnail": "https://scontent-waw2-2.cdninstagram.com/v/t51.82787-15/857757424_18642724150045412_4606587810652580449_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMTcwNzgxMDcyMTg4MTc0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTEzNy5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=slybWeNyJAMQ7kNvwFLfTiP&_nc_oc=AdpjwcRcj2Xm46lgx3kT6Cc4VXu8iEr_ODoJH_j68G8cfZMQFPgFySN8kMEB9GkuaKw&_nc_zt=23&_nc_ht=scontent-waw2-2.cdninstagram.com&_nc_gid=hreUdug5mD_VKsgdK9OsWQ&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXh9Y_IRY-mIPNMlTJ3Ks2J5A3lSQ8xYgO1XtDddhpo8w&oe=6B15BE8F",
       "caption": "느리고 잘 못해도 \n나 선수될꺼 아니니까~\n그냥 편하게 꾸준히 하면\n뭐든 되겠지 ✨\n\n내 꿈은 바다수영하다\n거북이 만나기 🐢 !\n\n📍#프리다이빙 장소\n: 시흥 #파라다이브 & 수원 스포츠아일랜드\n📸 #프리다이빙강습\n : #고고다이브 @gogodive",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -34,7 +34,7 @@
         "likes": -1,
         "comments": 16
       },
-      "metrics_updated_at": null,
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
       "history": [
         {
           "d": "2026-10-21",
@@ -176,11 +176,11 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 43,
       "computed": {
-        "er": 0.00020930719319053932,
-        "vs_baseline": 0.6,
-        "cost_per_eng": 13000.0,
+        "er": null,
+        "vs_baseline": null,
+        "cost_per_eng": null,
         "cost_per_view": null
       },
       "analysis": {
@@ -194,8 +194,10 @@
           "days": 14,
           "analyzed_at": "2026-11-03T11:48:42.700442+09:00"
         },
-        "final_at": "2026-11-20T11:07:34.913575+09:00"
-      }
+        "final_at": "2026-12-02T18:36:33.488750+09:00",
+        "final_verdict": "좋아요가 비공개(-1)이고 피드 게시물이라 조회수도 없어서, 확정된 공개 지표는 댓글 16개뿐이며 평소대비 수치도 없어 성과를 온전히 평가할 수 없습니다. 팔로워 7.2만 명 대비 댓글 16개(약 0.02%)는 낮은 편이라 상품 가액 39만 원에 걸맞은 반응을 얻었다고 보기는 어렵습니다. 비용 대비 가치를 확정하려면 인플루언서에게 도달·노출·저장 등 인사이트 캡처를 받아 다시 판단하시길 권합니다."
+      },
+      "last_written_reaction": "좋아요 비공개 · 댓글 16 (확정)"
     },
     {
       "notion_row_id": "28339eba-97ed-8233-be93-8114c9bb12ff",
@@ -206,17 +208,17 @@
       "first_seen": "2026-10-16",
       "posted_at": "2026-10-14T13:23:00.000Z",
       "permalink": "https://www.instagram.com/p/DeedkFUPqIh/",
-      "thumbnail": "https://scontent-fco2-1.cdninstagram.com/v/t51.82787-15/846165362_18641266843045412_8433554392607381584_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&ig_cache_key=NDAwNzc3MDc0MTM2NDY2MjgxNzE4NjQxMjY2ODQwMDQ1NDEy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNTAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=VZZAAqSptm4Q7kNvwHfeD-U&_nc_oc=AdrdfN0nXvEDBreEQ5Bcs9coURz8BTmVx5sHkRpiFLXIqFHf6htHBXLeu01fenm4j_Y&_nc_zt=23&_nc_ht=scontent-fco2-1.cdninstagram.com&_nc_gid=fPs3jZx-IBbVJ5XPEYGs3g&_nc_ss=73a8c&oh=00_AQStxgaetlhxKnwWLqglhzSWUALFE8KYVvMN-YEJaQ1lLA&oe=6AF9A309",
+      "thumbnail": "https://scontent-man2-1.cdninstagram.com/v/t51.82787-15/846165362_18641266843045412_8433554392607381584_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAwNzc3MDc0MTM2NDY2MjgxNzE4NjQxMjY2ODQwMDQ1NDEy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNTAuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=h_Ck3PKdPhsQ7kNvwGR18Gj&_nc_oc=AdoMHeUKrllVdyasiOb-y0VEKi8On1NgWYx2IEUXwkexAs6NYQWx1940bA-Pd8HKPxw&_nc_zt=23&_nc_ht=scontent-man2-1.cdninstagram.com&_nc_gid=KmhRM5GtJBFVlUWT90cFtw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQUmF5JfK5zIyF3uB3RnY5Jcg57PU_CFTpZWX4582Jy4RQ&oe=6B15C309",
       "caption": "마지막에 중요한 사실 등장 ;\n\n#프리다이빙 절망편🙂‍↔️\n: 나도 내가 이렇게까지 물을 무서워 하는지 몰랐어..\n\n수영 못해도, 물 무서워도\n다들 첨부터 잘 하시던데...\n\n깊은 물 보면 끝없는 어둠 같고,\n발 안닿으면 그냥 꼬로록 빠질 것 같은...\n그런 기분이에요.\n\n실제론 너무 둥둥 떠서 물에 내려가지도 못하는데\n저런 기분때매 멘탈만 바사삭됬어요🤣🤣\n\n아무튼..\n저는 강제로 장기 프로젝트가 될 것 같아요.\n응원해주세요🥹\n\n-\n\n📍수영장 : 수원 스포츠아일랜드\n🌊 #프리다이빙강습 : #고고다이브 @gogodive",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "hello___lea",
       "metrics": {
-        "views": 5809,
+        "views": 6228,
         "likes": -1,
         "comments": 11
       },
-      "metrics_updated_at": null,
+      "metrics_updated_at": "2026-12-02T18:36:33.488750+09:00",
       "history": [
         {
           "d": "2026-10-16",
@@ -388,12 +390,12 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 36,
+      "days_since_post": 48,
       "computed": {
-        "er": 0.00013953812879369286,
-        "vs_baseline": 0.6449786265474935,
-        "cost_per_eng": 19500.0,
-        "cost_per_view": 33.56860044758134
+        "er": null,
+        "vs_baseline": 0.6915005829123411,
+        "cost_per_eng": null,
+        "cost_per_view": 31.310211946050096
       },
       "analysis": {
         "d3": {
@@ -406,8 +408,10 @@
           "days": 14,
           "analyzed_at": "2026-10-29T09:40:14.176573+09:00"
         },
-        "final_at": "2026-11-15T09:52:57.595653+09:00"
-      }
+        "final_at": "2026-12-02T18:36:33.488750+09:00",
+        "final_verdict": "조회 6,228회는 팔로워 72,018명의 약 8.6%이고 평소 대비 0.69배에 그쳤으며, 댓글도 11개로 반응이 약했습니다(좋아요는 비공개로 -1 표기되어 평가에서 제외). 비용은 상품가 390,000원 기준 조회 1회당 약 62.6원으로, 제시된 31.3원은 정확히 절반이라 산식 확인이 필요하고, 어느 값이든 평소보다 낮은 도달을 고려하면 비용 대비 효율이 낮습니다. 따라서 이 협찬은 비용 대비 가치가 부족했다고 판단되며, 재협찬 시에는 상품 가액을 낮추거나 성과 연동 조건을 붙이는 것이 좋습니다."
+      },
+      "last_written_reaction": "조회 6,228 · 좋아요 비공개 · 댓글 11 · 평소대비 0.7x (확정)"
     }
   ],
   "flags": {
@@ -417,5 +421,6 @@
     "account_unavailable": false
   },
   "child_db_id": "a9a39eba-97ed-8396-9536-011bdad24748",
-  "followers": 71665
+  "followers": 72018,
+  "last_written_score": 69
 }
