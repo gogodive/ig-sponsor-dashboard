@@ -171,7 +171,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 85,
+      "days_since_post": 86,
       "computed": {
         "er": 1.0613903099608788,
         "vs_baseline": null,
@@ -361,7 +361,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 107,
+      "days_since_post": 108,
       "computed": {
         "er": null,
         "vs_baseline": null,

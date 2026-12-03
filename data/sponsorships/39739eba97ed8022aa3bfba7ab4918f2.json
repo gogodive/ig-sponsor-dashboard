@@ -25,17 +25,17 @@
       "first_seen": "2026-11-30",
       "posted_at": "2026-11-29T20:15:59.000Z",
       "permalink": "https://www.instagram.com/p/DgVpztCzbbC/",
-      "thumbnail": "https://instagram.fbrs4-1.fna.fbcdn.net/v/t51.82787-15/936959701_1861178398411928_5583231041749709457_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTMyMDExMzYwMDU3NTE3MDE4NjExNzgzOTUwNzg1OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=VA3cfwgep4cQ7kNvwG6X3IJ&_nc_oc=AdrinR4OMG48J76lLnORoYYUBtFLp-HoZn_cvy-JGi53MJJrPwViGZhfxW8qLSU40swKSW2J0k_9VwOxB0mcetLd&_nc_zt=23&_nc_ht=instagram.fbrs4-1.fna&_nc_gid=oFh-Oy9AxKfnacr67hswQw&_nc_ss=70789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQWSvx5NoLk7GgoFzZcZCIcbmQI11M1YnYLQYLpEs-AJDw&oe=6B173CD1",
+      "thumbnail": "https://instagram.fcps4-2.fna.fbcdn.net/v/t51.82787-15/936959701_1861178398411928_5583231041749709457_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTMyMDExMzYwMDU3NTE3MDE4NjExNzgzOTUwNzg1OTU%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMTYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=VA3cfwgep4cQ7kNvwH2jPWx&_nc_oc=AdqGkKM5YriVyvJCbZpq-Cos8sdqLnwHSteEE4vGcvbO-pjWwgTNfyfGCBECmO1t3s3-z2yq0VY_V-FrNjQEmMIj&_nc_zt=23&_nc_ht=instagram.fcps4-2.fna&_nc_gid=wzmDDpLZEo46hxqIkXAimA&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQXAYk_Szx11nGMJrRkaoqi_s9QBo3TxiUAZ8nAIJKFNMA&oe=6B17AD51",
       "caption": "고고다이브에서 첫 번째 프리다이빙 강습을 받고,\n자율연습을 하다가 이퀄라이징에 성공했어요! 🤿\n\n그리고 두 번째 강습을 받으러 갔는데,\n제가 하고 있던 이퀄라이징 방식이 발살바라고 하시더라구요?\n\n그래서 프렌젤 이퀄라이징을 새로 배웠는데\n아무리 연습해도 잘 안 되는거에요ㅠㅠ\n\n그러다 강사님이\n운동을 해서 배에 힘주는 게 습관이냐고 물어보시는데,\n갑자기 😲??? 유레카!!!!🐣\n바닥에 팔을 짚고 온몸에 힘을 뺀 채 이퀄라이징을 연습해 봤더니 콧볼을 부풀리라는게 무슨 말인지 알 것 같은거에요!!!\n\n그리고 물속에 들어가서 시도해 봤더니",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "limbody270",
       "metrics": {
-        "views": 2494,
+        "views": 2545,
         "likes": -1,
         "comments": 4
       },
-      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
+      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -48,23 +48,29 @@
           "views": 2494,
           "likes": -1,
           "comments": 4
+        },
+        {
+          "d": "2026-12-04",
+          "views": 2545,
+          "likes": -1,
+          "comments": 4
         }
       ],
       "baseline": {
         "views_median": 19706,
         "eng_median": null,
         "n": 3,
-        "captured_at": "2026-12-03T21:07:33.606822+09:00"
+        "captured_at": "2026-12-04T05:55:16.316329+09:00"
       },
       "frozen": false,
-      "days_since_post": 3,
+      "days_since_post": 4,
       "computed": {
         "er": null,
-        "vs_baseline": 0.1265604384451436,
+        "vs_baseline": 0.1291484826956257,
         "cost_per_eng": null,
-        "cost_per_view": 78.18765036086607
+        "cost_per_view": 76.62082514734774
       },
-      "last_written_reaction": "조회 2,494 · 좋아요 비공개 · 댓글 4 · 평소대비 0.1x (D+3)",
+      "last_written_reaction": "조회 2,545 · 좋아요 비공개 · 댓글 4 · 평소대비 0.1x (D+4)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 2,494회로 평소 대비 0.13배(표본 3개)에 그치고, 조회당 약 156원(제시값 78.2원과 불일치)으로 효율 저조",
