@@ -24,40 +24,46 @@
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 4,
+      "days_since_post": 5,
       "computed": {
-        "er": 0.009954986149584488,
-        "vs_baseline": 0.2747909199522103,
+        "er": 0.012119113573407203,
+        "vs_baseline": 0.32710280373831774,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-28T10:33:35.000Z",
       "permalink": "https://www.instagram.com/p/DgSDMrCE9eq/",
-      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/933408504_18484811914114855_8307500135096477144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMwNDMzODk2MjIxNzUwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTE3OS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=_O3Qd0i9JZwQ7kNvwEQD8eb&_nc_oc=AdpcScrWNmCvzhaaeassoYeIXvr9AzknwvQUGIIuBD2PkABaLsDnnbf_ZIybdVU-WEQ-rYEPbRL89spZyET9_I1k&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=Uepw_c5pynrljcJSl3qDkg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQXu678vqRQWTMC5RE7F4_AbGkLAIOUnh59u6FllIY4TAQ&oe=6B130EDB",
+      "thumbnail": "https://instagram.fmel3-1.fna.fbcdn.net/v/t51.82787-15/933408504_18484811914114855_8307500135096477144_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDMwNDMzODk2MjIxNzUwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTE3OS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=6IrDddlTSYgQ7kNvwHi4awO&_nc_oc=AdqAARLB3ulN6VWxaHc_Rm9v-157flSAnZHbtYEqL-uqCq2c1kpZ1TNGcn3ct5KaD24&_nc_zt=23&_nc_ht=instagram.fmel3-1.fna&_nc_gid=5-zSg2oif34zcDlhuJyuOg&_nc_ss=70789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWvtBpwrtY4qGkFyzXhOovJPXpfAMffQgHXiVDjIlpERA&oe=6B173B9B",
       "caption": "🎙️ 득근씨에게 물어봤습니다.\n[고고서포터즈 3기 | 강습 후기]\n\n쇠속성 득근씨의 물속성 강화기 DAY 13 🤿 INTERVIEW\n\n고고서포터즈 3기 첫 단체 강습!\n득근씨의 고고다이브 초급 1강 후기를\n인터뷰 형식으로 담아봤습니다.\n\n조금씩 성장하는 득근씨,\n물속성 올려서 미야코지마 투어도 gayaji! 🐢🩵\n\n📋 초급 1강 득근씨의 GEAR INFO\n\n🫧 물속템\n• Mask | 고고 젤로 오로라 마스크\n• Snorkel | 고고 롤업 스노클\n• Long Fins | 고고 리버티 프리다이빙 핀\n\n🫧 육지템\n• Hoodie | 고",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "jeon.ey",
       "metrics": {
-        "likes": 85,
-        "comments": 30
+        "likes": 109,
+        "comments": 31
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": null,
           "likes": 85,
           "comments": 30
+        },
+        {
+          "d": "2026-12-03",
+          "views": null,
+          "likes": 109,
+          "comments": 31
         }
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 418.5,
-        "n": 10,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "eng_median": 428,
+        "n": 9,
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
-      "last_written_reaction": "좋아요 85 · 댓글 30 · ER 1.0% · 평소대비 0.3x (D+4)",
+      "last_written_reaction": "좋아요 109 · 댓글 31 · ER 1.2% · 평소대비 0.3x (D+5)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 좋아요 85로 평소대비 0.27x 부진, 상품가액 미상이라 비용효율 판단 보류·추이 관찰 필요",
@@ -74,31 +80,37 @@
       "upload_date_notion": "2026-11-26",
       "first_seen": "2026-11-26",
       "frozen": false,
-      "days_since_post": 7,
+      "days_since_post": 8,
       "computed": {
-        "er": 0.014802631578947368,
-        "vs_baseline": 0.5634484275346382,
+        "er": 0.015495152354570637,
+        "vs_baseline": 0.6142511546074335,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-25T09:42:57.000Z",
       "permalink": "https://www.instagram.com/p/DgKOUk-zm4k/",
-      "thumbnail": "https://instagram.fbne5-1.fna.fbcdn.net/v/t51.82787-15/931146347_18484336549114855_3629656235080803157_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODEwMzAwMjY0MDE4MjgyMDE4NDg0MzM2NTQ2MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjExNzkuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=vlx6BtLTVssQ7kNvwGx1CeO&_nc_oc=AdrHhnXSAHnNpXKPIWa1u9nn2uqZqBWFyt7KgF5DJlsU5mn7dqSXSRcfuUazZVHnUszo7EayFjwE6MdZohtRRmj9&_nc_zt=23&_nc_ht=instagram.fbne5-1.fna&_nc_gid=NyyU-C59sJvipVLpPWh-Zw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQWCmIk7ZYg36WKJxN7qM02H02yhQ4AFYkcY2CQ9iGRImA&oe=6B12FC4B",
+      "thumbnail": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/931146347_18484336549114855_3629656235080803157_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODEwMzAwMjY0MDE4MjgyMDE4NDg0MzM2NTQ2MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=qv_Xp6YbVSYQ7kNvwGdTlJn&_nc_oc=Adqtyl905Wo56FrG8egtYMJnhywLOuNKIyjsR5yf5wr_yWytJ-uOTIY2QF2QBGmOZJ7rZlpRlLsm1Y5nPRAP7Icf&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_gid=kjVhQ_9ky8LCSCfc6oBMkg&_nc_ss=70789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQWJbSq8ffhsQqti40qO0VlRXRcYM9NtxN_ypEZ64cF8QQ&oe=6B17290B",
       "caption": "🎬 득근극장 DAY 13. 외전\n[고고서포터즈 3기 | 장비 후기]\n장비충 득근씨의 프리다이빙 입문템 추천🤿\n\n마음에 드는 아이템이 있다면 저장해 두고\n나중에 장비 구매할 때 참고하기☺🩷\n\n🩵 물속템\n▫️ 고고 젤로 오로라 마스크\n▫️ 고고 롤업 스노클\n▫️ 고고 리버티 프리다이빙 핀\n\n🩵 육지템\n▫️ 고고 기모 후드티\n▫️ 고고 오버핏 반팔티\n▫️ 고고 프리다이빙 메쉬백\n\n영상 속 제품들은 인투더블루에서 만나보실 수 있어요!\n\n다이빙 입문은 고고다이브 \ngayaji💙\n\n@gogodive @intotheblue_store\n\n#제품제",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "jeon.ey",
       "metrics": {
-        "views": 2562,
-        "likes": 118,
+        "views": 2793,
+        "likes": 126,
         "comments": 53
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": 2562,
           "likes": 118,
+          "comments": 53
+        },
+        {
+          "d": "2026-12-03",
+          "views": 2793,
+          "likes": 126,
           "comments": 53
         }
       ],
@@ -106,7 +118,7 @@
         "views_median": 4547.0,
         "eng_median": 235.5,
         "n": 4,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
       "analysis": {
         "d3": {
@@ -115,7 +127,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 2,562 · 좋아요 118 · 댓글 53 · ER 1.5% · 평소대비 0.6x (D+7)"
+      "last_written_reaction": "조회 2,793 · 좋아요 126 · 댓글 53 · ER 1.5% · 평소대비 0.6x (D+8)"
     },
     {
       "notion_row_id": "42239eba-97ed-8112-88d8-f97c7c61ecb2",
@@ -125,31 +137,37 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 16,
+      "days_since_post": 17,
       "computed": {
-        "er": 0.019736842105263157,
-        "vs_baseline": 0.7565427754563449,
+        "er": 0.02025623268698061,
+        "vs_baseline": 0.7772157466461403,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-16T08:43:33.000Z",
       "permalink": "https://www.instagram.com/p/Dfy8Y01zd1Q/",
-      "thumbnail": "https://instagram.fein1-2.fna.fbcdn.net/v/t51.82787-15/912405707_18483028405114855_3590789738622623694_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTU1MDIwNTI0NTM4MTk2ODE4NDgzMDI4NDAyMTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=Tlesycosz0wQ7kNvwEV6MMk&_nc_oc=AdrA_tyV1nQ4R0tie31Cauh-KAdaewmoxEFjPyUAypZyk7T2GxrXYGIsQ5-89FY3n-g&_nc_zt=23&_nc_ht=instagram.fein1-2.fna&_nc_gid=b3v1eYiJsh6fzq_ueqJrpQ&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQVMJd1ucxpdXMhzvOLwBXQbF-6Slx-VCZC5r45tMQGTFQ&oe=6B130947",
+      "thumbnail": "https://scontent-waw2-2.cdninstagram.com/v/t51.82787-15/912405707_18483028405114855_3590789738622623694_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTU1MDIwNTI0NTM4MTk2ODE4NDgzMDI4NDAyMTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=b_rntCm_MNYQ7kNvwEyc2YF&_nc_oc=Adr62mqgb9vNnOxc8Foca2DqzzExHT8TzfJc704e_WXMLXw9UNDuHdxR0gHqmM-3Ivc&_nc_zt=23&_nc_ht=scontent-waw2-2.cdninstagram.com&_nc_gid=MSAVMsRWFHGlTJ8p5Npzjw&_nc_ss=70789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQVNeLyibb483uHDB3LE_1UsYZu9VEYoZLl0zcPNsc6LzQ&oe=6B173607",
       "caption": "[고고서포터즈 3기 | 강습 후기] 🤿💙\n\n이퀄라이징 때문에 프리이멀전만 하던 득근씨,\n드디어 첫 덕다이빙에 성공! 🎉\n\n그동안 이퀄이 잘 안돼서 덕다이빙은 엄두도 못 냈는데, 이번 고고다이브 서포터즈 첫 강습에서 기초부터 다시 배웠더니…\n\n이게 왜 되나요..? 🫢\n고고다이브 매직인가요? 🪄\n\n예전에 초급 1강에서 만났던 박주희 강사님과 다시 함께했는데, 다시한 번 이론부터 차근차근 알려주시고 하나씩 실습하니 이해도 훨씬 잘됐어요☺️\n💙고고다이브 박주희 강사님 @leex_jay \n\n함께한 서포터즈들과 서로 영상도 찍어주고 인스타 맞",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "jeon.ey",
       "metrics": {
-        "views": 3440,
-        "likes": 159,
+        "views": 3534,
+        "likes": 165,
         "comments": 69
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": 3440,
           "likes": 159,
+          "comments": 69
+        },
+        {
+          "d": "2026-12-03",
+          "views": 3534,
+          "likes": 165,
           "comments": 69
         }
       ],
@@ -157,7 +175,7 @@
         "views_median": 4547.0,
         "eng_median": 235.5,
         "n": 4,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
       "analysis": {
         "d3": {
@@ -171,7 +189,7 @@
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "조회 3,440 · 좋아요 159 · 댓글 69 · ER 2.0% · 평소대비 0.8x (D+16)"
+      "last_written_reaction": "조회 3,534 · 좋아요 165 · 댓글 69 · ER 2.0% · 평소대비 0.8x (D+17)"
     },
     {
       "notion_row_id": "42239eba-97ed-8103-a92c-ef88e14c1150",
@@ -183,29 +201,35 @@
       "frozen": false,
       "days_since_post": 12,
       "computed": {
-        "er": 0.017572714681440442,
-        "vs_baseline": 0.61271167802947,
+        "er": 0.01826523545706371,
+        "vs_baseline": 0.6437211348141632,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-20T14:41:45.000Z",
       "permalink": "https://www.instagram.com/p/Df94kUtzS4d/",
-      "thumbnail": "https://scontent-ham3-1.cdninstagram.com/v/t51.82787-15/918422870_18483506389114855_9088467452092081338_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDYyOTYyNzk0Mjg3NDY1MzE4NDgzNTA2Mzg2MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=k4_7qWqr5ocQ7kNvwGgS5Mq&_nc_oc=AdrzexzjI32w3Bi_1OAkTKTjfAd333W-rd9Wh4kWrLcV5S8-P2X5rUYUJE_AkznFCGg&_nc_zt=23&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_gid=TpFn6d2H1Vuf6Q4xNVz-nw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQUNepGeLY41AcB4svA7EZ3BoKcJXsWA70hkaDiEvS2Fpw&oe=6B13077E",
+      "thumbnail": "https://instagram.fpet1-1.fna.fbcdn.net/v/t51.82787-15/918422870_18483506389114855_9088467452092081338_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDYyOTYyNzk0Mjg3NDY1MzE4NDgzNTA2Mzg2MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=bOJrhQkBZ9wQ7kNvwEdWq1a&_nc_oc=Adrr1srWZ9rk4NjFVcSmjAPWgHoEEgJ0ACDeZU9_Vfg6x0XQbpkUrdIpul_gaVCpvKE&_nc_zt=23&_nc_ht=instagram.fpet1-1.fna&_nc_gid=oDBxfZAdrW9TQlXP9EKyRQ&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQVgPO5-aNNlIcAXd5j-dbl88I_KFfd-jT5h9qZDwQYKPw&oe=6B17343E",
       "caption": "[득근극장 DAY 13 | 고고서포터즈 3기 강습후기] 🤿💙\n득근극장. 고고서포터즈버전으로 돌아왔습니다. \n\n📋 초급 1강 강습 내용\n▪️ 프리다이빙 이론수업\n▪️ Static | 정적 숨참기\n▪️ Dynamic | 다이나믹\n▪️ Free Immersion | 프리이멀전\n▪️ Duck Dive | 덕다이빙\n\n이론부터 실습까지 차근차근 다시 배우고, \n실습 중에도 박주희 강사님(@leex_jay )께 피드백을 받아서\n앞으로 핀킥을 더 신경 써서 연습해보려고 해요☺\n\n특히 이퀄라이징 때문에 프리이멀전만 고집하던 득근씨가 \n드디어 덕다이",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "jeon.ey",
       "metrics": {
-        "views": 2786,
-        "likes": 148,
+        "views": 2927,
+        "likes": 156,
         "comments": 55
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": 2786,
           "likes": 148,
+          "comments": 55
+        },
+        {
+          "d": "2026-12-03",
+          "views": 2927,
+          "likes": 156,
           "comments": 55
         }
       ],
@@ -213,7 +237,7 @@
         "views_median": 4547.0,
         "eng_median": 235.5,
         "n": 4,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
       "analysis": {
         "d3": {
@@ -222,7 +246,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 2,786 · 좋아요 148 · 댓글 55 · ER 1.8% · 평소대비 0.6x (D+12)"
+      "last_written_reaction": "조회 2,927 · 좋아요 156 · 댓글 55 · ER 1.8% · 평소대비 0.6x (D+12)"
     },
     {
       "notion_row_id": "42239eba-97ed-8145-9f59-c0f1a3cdef01",
@@ -234,29 +258,35 @@
       "frozen": false,
       "days_since_post": 21,
       "computed": {
-        "er": 0.016360803324099723,
-        "vs_baseline": 0.8374752584121399,
+        "er": 0.016880193905817173,
+        "vs_baseline": 0.864086210688366,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-11T15:40:24.000Z",
       "permalink": "https://www.instagram.com/p/Dfm0UlZTgT2/",
-      "thumbnail": "https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/893580693_18481804501114855_9090930232240505171_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODEzNzAyOTY5MDU5MDQ1NDE4NDgxODA0NDk4MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=Ks4EZxJoUocQ7kNvwFc0Xsn&_nc_oc=AdrfJ-fNdmPPkuYR5lQx-k4Gz_7tUXZtUchF6mpcYxVvX6y0-PEnEK9xvcy3bs01lIlfpZckX-r4wJyMWMk9rErr&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_gid=vFsC0XwlXk8ApkmRsQGKVg&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQUCxA31hyAfIbtK5KCx8xMO_9JTLt0ePUH2zsXmQz03Hg&oe=6B13139D",
+      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/893580693_18481804501114855_9090930232240505171_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODEzNzAyOTY5MDU5MDQ1NDE4NDgxODA0NDk4MTE0ODU1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TV-rLml8jzkQ7kNvwE4TYQp&_nc_oc=Adp4edf1saH_CGXKzhpbNTqvuNNHc2gyLYbfCuWeb4x0dzbpnyo41o9crEEXVx6XED0&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=9nNcUE8vMlBxn7WbTgxnDg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQX-NiObvt1VBlexjFEzZR7AtoqC4uinG3dbNNnyh-fJmw&oe=6B17405D",
       "caption": "고고다이브 서포터즈 입문 gayaji 🤿💙\n\n수영에 이어 프리다이빙까지 발을 들인 득근씨.\n이번엔 장비까지 풀세트로 장착했습니다😎\n\n고고다이브에서 보내주신 서포터즈 키트 언박싱✨\n\n박스를 열자마자 생각보다 알찬 구성에 깜짝!\n물속에서 필요한 장비부터 일상에서도 활용할 수 있는 의류까지, 실용적인 아이템들이 가득해서 마음에 들었어요☺️\n\n이제 장비는 준비됐으니\n실력만 따라오면 되겠어요…🙂‍↕️\n\n앞으로 고고다이브 서포터즈로 활동하면서\n물속에서의 성장기도 보여드릴게요💙\n\n@gogodive @intotheblue_store \n#고고서포터",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "jeon.ey",
       "metrics": {
-        "views": 3808,
-        "likes": 154,
+        "views": 3929,
+        "likes": 160,
         "comments": 35
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": 3808,
           "likes": 154,
+          "comments": 35
+        },
+        {
+          "d": "2026-12-03",
+          "views": 3929,
+          "likes": 160,
           "comments": 35
         }
       ],
@@ -264,7 +294,7 @@
         "views_median": 4547.0,
         "eng_median": 235.5,
         "n": 4,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
       "analysis": {
         "d14": {
@@ -273,7 +303,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 3,808 · 좋아요 154 · 댓글 35 · ER 1.6% · 평소대비 0.8x (D+21)"
+      "last_written_reaction": "조회 3,929 · 좋아요 160 · 댓글 35 · ER 1.7% · 평소대비 0.9x (D+21)"
     },
     {
       "notion_row_id": "42239eba-97ed-81fa-a53c-f652f2ff9b1a",
@@ -285,36 +315,42 @@
       "frozen": false,
       "days_since_post": 10,
       "computed": {
-        "er": 0.02631578947368421,
-        "vs_baseline": 0.7264038231780168,
+        "er": 0.027441135734072024,
+        "vs_baseline": 0.7406542056074766,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-22T12:58:38.000Z",
       "permalink": "https://www.instagram.com/p/DgC3B3eEzWI/",
-      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/918288676_18483829834114855_3081196422236193895_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjAyMDAxMjM1NTE3NTgzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTE3OS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=bfmBGNYGLI0Q7kNvwGIurAS&_nc_oc=Adrc8fWF1q4clee-gFiGj60uFFLDi4pGpxqidLbEEccdD6PfcqaXGLug68t6KGBpdO8&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=bmI6GzY-8biryGENOxMP-A&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUJeod6UynbRquJcEr4fsi8eSq1OXEz9nhCLWLrbxbhWQ&oe=6B131557",
+      "thumbnail": "https://instagram.flhr11-1.fna.fbcdn.net/v/t51.82787-15/918288676_18483829834114855_3081196422236193895_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjAyMDAxMjM1NTE3NTgzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTE3OS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=2RiBe_14MqIQ7kNvwEg7Tdn&_nc_oc=AdoUwq8qymjQPl3FH7kLUKvYBqLxgFBePbyrZQeQKIYxmQXlP9opD3JtLR5Ei_HNVTDc4lR7k6GM-h1TsDxBFFu7&_nc_zt=23&_nc_ht=instagram.flhr11-1.fna&_nc_gid=mK1OcTeox9iPYs4j9pFtzQ&_nc_ss=70789&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUIl-IHDu-UCHtQz7gZaTsPiJvO6O3Mnt2b1JcSbIk3tw&oe=6B174217",
       "caption": "[고고서포터즈 3기 | 장비 리뷰] 🤿💙\n\n수영에 이어 프리다이빙까지!\n점점 늘어나는 득근씨의 장비들😎\n\n이번 고고서포터즈 활동을 함께할 수중장비들을 소개해 보려고 해요☺️\n\n장비별 사용 후기는 사진마다 남겨두었으니 넘겨보면서 확인해 주세요!\n\n🩵 고고 젤로 오로라 마스크\n🩵 고고 롤업 스노클\n🩵 고고 리버티 프리다이빙 핀\n\n@gogodive @intotheblue_store ←장비구매는 여기서!\n#고고서포터즈 #고고다이브 #인투더블루\n#제품제공\n\n🩵 고고 젤로 오로라 마스크 🩵\n\n빛에 따라 달라지는 영롱한 오로라 컬러✨\n(어떤 색",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "jeon.ey",
       "metrics": {
-        "likes": 257,
+        "likes": 270,
         "comments": 47
       },
-      "metrics_updated_at": "2026-11-30T17:42:24.627100+09:00",
+      "metrics_updated_at": "2026-12-03T21:07:33.606822+09:00",
       "history": [
         {
           "d": "2026-11-30",
           "views": null,
           "likes": 257,
           "comments": 47
+        },
+        {
+          "d": "2026-12-03",
+          "views": null,
+          "likes": 270,
+          "comments": 47
         }
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 418.5,
-        "n": 10,
-        "captured_at": "2026-11-30T17:42:24.627100+09:00"
+        "eng_median": 428,
+        "n": 9,
+        "captured_at": "2026-12-03T21:07:33.606822+09:00"
       },
       "analysis": {
         "d3": {
@@ -323,7 +359,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 257 · 댓글 47 · ER 2.6% · 평소대비 0.7x (D+10)"
+      "last_written_reaction": "좋아요 270 · 댓글 47 · ER 2.7% · 평소대비 0.7x (D+10)"
     }
   ],
   "flags": {
@@ -334,5 +370,5 @@
   },
   "child_db_id": "e7739eba-97ed-8265-8fbf-0109aee98f58",
   "followers": 11552,
-  "last_written_score": 63
+  "last_written_score": 66
 }
