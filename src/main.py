@@ -230,7 +230,7 @@ def collect_accounts(states: list[dict], cfg: dict, now: datetime) -> dict[str, 
         except Exception as e:  # noqa: BLE001
             COLLECT["fails"] += 1
             COLLECT["direct_fail"] = True
-            log.warning("직접 조회 실패: %s", str(e).splitlines()[0])
+            log.warning("직접 조회 실패: %s", " ".join(str(e).split())[:400])
 
     for u, acc in accounts.items():
         _save_json(ACC_DIR / f"{u}.json",

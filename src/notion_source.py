@@ -112,7 +112,8 @@ def fetch_output_rows(output_db_id: str, version: str) -> list[dict]:
         rows.append({
             "notion_row_id": page["id"],
             "title": _plain_text(p.get("제품", {})),
-            "url": (p.get("URL") or {}).get("url"),
+            # 앞뒤 공백이 섞인 URL 하나가 Apify 배치 조회 전체를 400으로 실패시킨다
+            "url": ((p.get("URL") or {}).get("url") or "").strip() or None,
             "media_kind": _select(p.get("선택", {})),
             "upload_date_notion": _date_start(p.get("업로드일", {})),
             "reaction_existing": _plain_text(p.get("반응도", {})),
