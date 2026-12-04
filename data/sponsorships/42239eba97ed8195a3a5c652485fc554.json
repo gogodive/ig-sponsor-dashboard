@@ -24,26 +24,26 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": false,
-      "days_since_post": 3,
+      "days_since_post": 4,
       "computed": {
         "er": 0.08662613981762918,
-        "vs_baseline": 0.17986241400875547,
+        "vs_baseline": 0.18061288305190745,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-30T05:14:21.000Z",
       "permalink": "https://www.instagram.com/p/DgWoGQhSSQM/",
-      "thumbnail": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/938499786_18644315527059735_5131196636090803677_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU5NDA2NzUyNzIxNDA5MjE4NjQ0MzE1NTI0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=j4jQVsNoQc4Q7kNvwGRe-ng&_nc_oc=AdowoDVRXuBT75WsyjcDIAbrIC1OmkV7fkfGkdHWKgYupQFMqsIPDUVigmWCtyG3847_AOzGV2hlpjjlDd4zR0gt&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&_nc_gid=agGP7wQP4bRlh6_XrVxs7g&_nc_ss=70789&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQVydQPtgsRWDJ-ex3coj9Io3LuEE-5DpBje0f2vVaPZcA&oe=6B17ABF9",
+      "thumbnail": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/938499786_18644315527059735_5131196636090803677_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU5NDA2NzUyNzIxNDA5MjE4NjQ0MzE1NTI0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=j4jQVsNoQc4Q7kNvwG6u0fw&_nc_oc=AdpYdexwOw5_ZQB77HdLFU825-R3WBRC0-EmtcDSoIdVOl_F4RCAhOOfbeCPaxQvtsg&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=RJudCqGXMNttqlaLqjpMMg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQXDi4F9vw8u-0xMpKWhBbapU8__6YHQ-aP_Izuyc4uJ7Q&oe=6B1854B9",
       "caption": "고고다이브 강습vlog💗\n\n다음 코칭은 언제 받지?!🐠🐟🐠\n프리다이빙도 너무너무 재미쏘🧜‍♀️🧜‍♀️\n물 속 세상 알아가기 두번째 챕터도 즐겁다🤿\n\n----------------------------------------\n#고고서포터즈 #고고다이브 #인투더블루 #프리다이빙 #프린이\n\n다이빙을 배워보고 싶다면?! @gogodive \n다이빙제품은 @intotheblue_store",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "ur___jung",
       "metrics": {
-        "views": 719,
+        "views": 722,
         "likes": 39,
         "comments": 18
       },
-      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
+      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -53,7 +53,7 @@
         },
         {
           "d": "2026-12-04",
-          "views": 719,
+          "views": 722,
           "likes": 39,
           "comments": 18
         }
@@ -62,7 +62,7 @@
         "views_median": 3997.5,
         "eng_median": 110,
         "n": 12,
-        "captured_at": "2026-12-04T05:55:16.316329+09:00"
+        "captured_at": "2026-12-04T19:33:25.404142+09:00"
       },
       "analysis": {
         "d3": {
@@ -71,7 +71,7 @@
           "analyzed_at": "2026-12-03T21:07:33.606822+09:00"
         }
       },
-      "last_written_reaction": "조회 719 · 좋아요 39 · 댓글 18 · ER 8.7% · 평소대비 0.2x (D+3)"
+      "last_written_reaction": "조회 722 · 좋아요 39 · 댓글 18 · ER 8.7% · 평소대비 0.2x (D+4)"
     },
     {
       "notion_row_id": "42a39eba-97ed-8149-a3c1-e1a617e6e5c9",
@@ -84,23 +84,23 @@
       "days_since_post": 2,
       "computed": {
         "er": 0.09574468085106383,
-        "vs_baseline": 1.0556597873671045,
+        "vs_baseline": 1.0694183864915572,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-12-01T12:00:27.000Z",
       "permalink": "https://www.instagram.com/p/DgZ7FXAyTmt/",
-      "thumbnail": "https://scontent-cdg4-3.cdninstagram.com/v/t51.82787-15/936371696_18644647387059735_1719466605252530112_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjUyMTk5MzU5MjUxOTA4NTE4NjQ0NjQ3Mzg0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=m1vA1coFrXwQ7kNvwFnvJ4B&_nc_oc=AdpGYkJ7oWKauKZsclKQYs4QaPwo_O_n39qrR_xb38pq0cAjb1P9YGXGvNuq6KYNs8k0Vs3wmU7FC3Nxl9zuR5IV&_nc_zt=23&_nc_ht=scontent-cdg4-3.cdninstagram.com&_nc_gid=5iJgSeyPxUliEtFO6XMiaw&_nc_ss=70789&_nc_ct=RQosPBUIFQ4lBAAAAA&oh=00_AQWxJ8zpXgLBDdoq35UVaYd_Db0Kf5UoGGiW-MR6jGghHw&oe=6B17B477",
+      "thumbnail": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/936371696_18644647387059735_1719466605252530112_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjUyMTk5MzU5MjUxOTA4NTE4NjQ0NjQ3Mzg0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=m1vA1coFrXwQ7kNvwHCy8LS&_nc_oc=AdpNLvXlPW3Onj2XGsDwdl-p11STJxDWMQXmRNa1CMWyHpiGSPuy64ZmcaAavJ9aW5w&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=2WvjHQCGGBqTs_B99_Kq1Q&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQUeApbS4tE3LE5HSLXndOgYYc7o_l_mSd8Rty1on1fl9w&oe=6B185D37",
       "caption": "고고다이브 장비 자랑 TIME💗🤿\n\n예뻐서 해외여행에도 델꼬 갔다왔지요🫧\n\n🤿 고고 젤로 마스크\n🐬 고고 롤업 스노클\n🧜‍♀️ 고고 리버티 핀\n\n디자인부터 컬러 조합 내 스타일,,,💘\n물 속에서 더 빛나는 내 장비✨\n프린이가 추천하는 필수템 소개해드려요!! ദ്ദി\n\n고고다이브와 함께하는 물속 세상 탐험은 계속됩니다🩵\n\n⸻\n\n#고고서포터즈 #고고다이브 #인투더블루 #프리다이빙 #프리다이버\n\n다이빙을 배워보고 싶다면?! @gogodive\n다이빙제품은 @intotheblue_store",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "ur___jung",
       "metrics": {
-        "views": 4220,
+        "views": 4275,
         "likes": 55,
         "comments": 8
       },
-      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
+      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -110,7 +110,7 @@
         },
         {
           "d": "2026-12-04",
-          "views": 4220,
+          "views": 4275,
           "likes": 55,
           "comments": 8
         }
@@ -119,9 +119,9 @@
         "views_median": 3997.5,
         "eng_median": 110,
         "n": 12,
-        "captured_at": "2026-12-04T05:55:16.316329+09:00"
+        "captured_at": "2026-12-04T19:33:25.404142+09:00"
       },
-      "last_written_reaction": "조회 4,220 · 좋아요 55 · 댓글 8 · ER 9.6% · 평소대비 1.1x (D+2)"
+      "last_written_reaction": "조회 4,275 · 좋아요 55 · 댓글 8 · ER 9.6% · 평소대비 1.1x (D+2)"
     },
     {
       "notion_row_id": "42a39eba-97ed-81b0-bb0b-c49703559cc7",
@@ -140,7 +140,7 @@
       },
       "posted_at": "2026-11-30T14:56:21.000Z",
       "permalink": "https://www.instagram.com/p/DgXq28mklt_/",
-      "thumbnail": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/939374663_18644402299059735_8724986696512635716_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MjM3MjE3MzE0NTkzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5oZHIucmVndWxhcl9waG90by5DMy5DRCJ9&_nc_ohc=l2_WhTH8jQ0Q7kNvwHSn7hh&_nc_oc=AdrxDL2TAhsAqiAKkNW9mbV_tZwK8Z5uubG1lDDzj9Odia72i86NxWKRry_6hVdQNA6qpALsgjPTd-LvI0V9tk52&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=ItMUFrD9eC_6ZxdlUDrJTg&_nc_ss=70389&_nc_ct=RQosPBUIFQIlAgAAAA&oh=00_AQVdYSPMRjP_VD-j3FzOWOsCnJrtZysRz1KgOSq_h5_zLg&oe=6B17A167",
+      "thumbnail": "https://instagram.fnap7-2.fna.fbcdn.net/v/t51.82787-15/939374663_18644402299059735_8724986696512635716_n.jpg?stp=dst-jpegr_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MjM3MjE3MzE0NTkzNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5oZHIucmVndWxhcl9waG90by5DMy5DVCJ9&_nc_ohc=_u8Ra93b51MQ7kNvwFYv0T-&_nc_oc=Adr4ipujtYVqUyx0aTez6ItKqNE-fXsBWlW34eAifPxREQv3VOF25EO8vCp5OFKZeAc&_nc_zt=23&se=-1&_nc_ht=instagram.fnap7-2.fna&_nc_gid=f1eqO28cKAK_ipDgGoy7sQ&_nc_ss=7cb02&_nc_ct=FQQ1Ciw8FQgVAiUCAAAA&oh=00_AQWffdL3_uflIMvUrjfXorLplcKkOiPXbq0PEmEVhHhjNA&oe=6B188267",
       "caption": "프리다이빙 장비자랑 시간🫧🫧🤿\n기깔나게 넘 예쁜 것들로만 준비했지모야,,,\n\n프리다이빙 배우고 싶다면? @gogodive \n다이빙장비구매는? @intotheblue_store \n\n-------------------------------------------\n\n#고고다이브 #고고서포터즈 #인투더블루 #프리다이빙 #프다장비추천 \n\n먼저,,,고고 젤로 마스크🤿\n마스크 색 조합 먼데...! 🥹 화이트+핑크오로라 넘 맘에들고,,\n귀욤 한스푼 아니 두스푼 💖 해외여행에서 수영하고 노라따🧜‍♀️🧜‍♀️\n\n롤업스노클까지 콤팩트하게 들고다니니까 짱",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -149,7 +149,7 @@
         "likes": 64,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
+      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -168,7 +168,7 @@
         "views_median": null,
         "eng_median": 105,
         "n": 5,
-        "captured_at": "2026-12-04T05:55:16.316329+09:00"
+        "captured_at": "2026-12-04T19:33:25.404142+09:00"
       },
       "last_written_reaction": "좋아요 64 · 댓글 6 · ER 10.6% · 평소대비 0.7x (D+3)",
       "analysis": {
@@ -187,7 +187,7 @@
       "upload_date_notion": "2026-11-23",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 11,
+      "days_since_post": 12,
       "computed": {
         "er": 0.13069908814589665,
         "vs_baseline": 0.819047619047619,
@@ -196,7 +196,7 @@
       },
       "posted_at": "2026-11-22T08:26:31.000Z",
       "permalink": "https://www.instagram.com/p/DgCX4zPkZRJ/",
-      "thumbnail": "https://scontent-dus1-1.cdninstagram.com/v/t51.82787-15/921270490_18642003511059735_6611780896922353375_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTg4ODIxODU3MDM1NTA5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=wEjlvYzWALcQ7kNvwHscOn2&_nc_oc=AdprUHLnuuSxbbzGuJ9xybEdB-J4DZd94zMx8GFUsgm77saYXLZqylQCPIXRPyzQ4zATh950qfjjiGRIBIZpAVO4&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_gid=ximFx5V80hLIbJiuJi9a7w&_nc_ss=70789&_nc_ct=RQosPBUIFQolBAAAAA&oh=00_AQUFsi3NpbyUxHidlc5MdxEQnrIb0yqT0dvzKnMsX76Hvw&oe=6B17A52D",
+      "thumbnail": "https://scontent-lhr11-1.cdninstagram.com/v/t51.82787-15/921270490_18642003511059735_6611780896922353375_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTg4ODIxODU3MDM1NTA5NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=wEjlvYzWALcQ7kNvwEBfR_R&_nc_oc=Adr2qjKtGCCAO5lbdqd_p5P7nz9pFLPYCDg-vsUeeOg3rPkuo4_NxWAU2PU8yGEO9JCRLoDZ-7iMVhrqICTjhSoX&_nc_zt=23&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_gid=krXcwKzz8UyOGTns1zhKqQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQUVCt8Tk83oPL3dSyOQraMfhUts_LWMP4Q0_GTva0XDaw&oe=6B18862D",
       "caption": "고고 다이브 강습후기💛💛\n프리다이빙은 처음이라 걱정반,,설렘반으로 출발🤿\n많이 도와주셔서 첫강 무사 완료☺️☺️\n#고고서포터즈 #고고다이브 #인투더블루 \n\n이론교육듣고 나니 이해가 쏙쏙 잘 됐다!!! 그동안 이해가 안간 것들까지 듣게 되어서 좋았습니댜\n\n실제 수영장 입수!!! 설명해주신대로 하니 생각보다 어렵지 않던 이퀄,,, 사람마다 다르다던데 나 역시 물속성 인간,,,?🐟🐟🐠🐠🐠\n\n빨리 바다에서도 이렇게 잘 들어가보고 싶다아아🥹💕\n\n되게 잘 했다고 생각했는데 영상보고 엄청 웃은 ㅋㅋㅋㅋㅋㅋㅋㅋ 예쁘게 수영하기 어렵다🤿🤿\n\n일단 ",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -205,7 +205,7 @@
         "likes": 70,
         "comments": 16
       },
-      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
+      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -230,7 +230,7 @@
         "views_median": null,
         "eng_median": 105,
         "n": 5,
-        "captured_at": "2026-12-04T05:55:16.316329+09:00"
+        "captured_at": "2026-12-04T19:33:25.404142+09:00"
       },
       "analysis": {
         "d3": {
@@ -239,7 +239,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 70 · 댓글 16 · ER 13.1% · 평소대비 0.8x (D+11)"
+      "last_written_reaction": "좋아요 70 · 댓글 16 · ER 13.1% · 평소대비 0.8x (D+12)"
     },
     {
       "notion_row_id": "42239eba-97ed-8135-89c6-cd3bca9fa821",
@@ -258,7 +258,7 @@
       },
       "posted_at": "2026-11-13T16:04:23.000Z",
       "permalink": "https://www.instagram.com/p/DfsAE11Mrt9/",
-      "thumbnail": "https://instagram.fktw6-1.fna.fbcdn.net/v/t51.71878-15/901959128_1120940107410511_537357037078242751_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTU5NjA5OTI2ODQ5MjE1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=Qo-48Ns-x48Q7kNvwEAc4AV&_nc_oc=AdqCxPNthDcUZfxR-RLYjEJTkv9hpKX9cIUIT34uZq_gM3SVPtv_3zgipGHgVYlzCypzBGMq2Vz2dx7HzLx3aF-x&_nc_zt=23&se=-1&_nc_ht=instagram.fktw6-1.fna&_nc_gid=2oByBf2ds8cORpDzBaT3JQ&_nc_ss=70789&_nc_ct=RQosPBUIFQolAgAAAA&oh=00_AQX1f4stOuT8kQKzqAF2duOClb1eR_ZAY2vUgGwgZMjYug&oe=6B17B5B8",
+      "thumbnail": "https://scontent-nrt6-1.cdninstagram.com/v/t51.71878-15/901959128_1120940107410511_537357037078242751_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTU5NjA5OTI2ODQ5MjE1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLl9zIn0%3D&_nc_ohc=Qo-48Ns-x48Q7kNvwEqOLVk&_nc_oc=Adoe3jOwExDlK-fup6X9UC3npEfEQzdI43gq5_YK1RjDSXmOlquCF2ENwfyrwVRjRSwyrEPpfcXcIWQFGrE2HIq3&_nc_zt=23&se=-1&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_gid=6tig33GteaKYQiV4YlCkDg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVCiUCAAAA&oh=00_AQXs-k0DhzPJwz6c9h6r8sQF3ToqF7BjveJ13xq4F1rmpg&oe=6B185E78",
       "caption": "고고다이브와 함께 물친자 2막 시작🐟💕\n\n고고다이브 서포터즈 활동을 시작했어요:)\n시작하기에 앞서 프리다이빙에 필요한 모든 제품들을 @gogodive 하나씩 준비해주셨는데요!! 입문자로써 어떤 것들이 필요한지 차근차근 같이 알아가봐요🦀\n\n🤿젤로 마스크 & 롤업 스노클\n💙 리버티 핀 & 메쉬백\n👕 고고 후드티 & 반팔티\n🏊🏻‍♀️ 수건 & 수모\n🍋 지비츠 & 스티커 팩 & 네임택\n\n앞으로 프리다이빙 입문과정, 바닷속세상이 궁금하다면\n고고다이브 서포터즈 활동 많관부🌟\n\n#고고다이브 #고고서포터즈 #인투더블루 #프리다이빙",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -268,7 +268,7 @@
         "likes": 48,
         "comments": 8
       },
-      "metrics_updated_at": "2026-12-04T05:55:16.316329+09:00",
+      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -293,7 +293,7 @@
         "views_median": 3997.5,
         "eng_median": 110,
         "n": 12,
-        "captured_at": "2026-12-04T05:55:16.316329+09:00"
+        "captured_at": "2026-12-04T19:33:25.404142+09:00"
       },
       "analysis": {
         "d14": {

@@ -45,7 +45,7 @@
       "frozen": true,
       "days_since_post": 223,
       "computed": {
-        "er": 0.08193384223918575,
+        "er": 0.08197556008146639,
         "vs_baseline": 3.3641449120937668,
         "cost_per_eng": null,
         "cost_per_view": null
@@ -82,6 +82,6 @@
     "account_unavailable": false
   },
   "child_db_id": "34839eba-97ed-8008-ba07-c2695ed64b9f",
-  "followers": 1965,
+  "followers": 1964,
   "last_written_score": 336
 }

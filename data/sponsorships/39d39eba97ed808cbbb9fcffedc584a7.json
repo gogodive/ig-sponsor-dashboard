@@ -1,7 +1,7 @@
 {
   "page_id": "39d39eba-97ed-808c-bbb9-fcffedc584a7",
   "row_title_raw": "rosyfit__ / 부상으로 인한 중도 조기 종료",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -19,7 +19,7 @@
   "flags": {
     "unresolvable_username": false,
     "non_instagram": false,
-    "overdue_no_output": true,
+    "overdue_no_output": false,
     "account_unavailable": false
   },
   "child_db_id": "d4a39eba-97ed-83c8-bee5-812044eafb69",
