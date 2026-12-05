@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-28",
       "frozen": false,
-      "days_since_post": 27,
+      "days_since_post": 28,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-06T11:05:51.000Z",
       "permalink": "https://www.instagram.com/p/DfZdZvXmM5f/",
-      "thumbnail": "https://instagram.ffco2-1.fna.fbcdn.net/v/t51.82787-15/889568141_18653761450000366_2037145081333802351_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDM3NjU2MTQxNTIwMzY0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMy5fRyJ9&_nc_ohc=9dOpdjJJ_wYQ7kNvwFCLgMg&_nc_oc=AdpuwfEgRw6LDT9zEfapdUmw1cM3oqis2yh3YMvrpmvBWEB9vvzOtj9_W1bZSRy8AZQcfWISSWlhAF23Hqjpoc2D&_nc_zt=23&_nc_ht=instagram.ffco2-1.fna&_nc_gid=MbHBpQxeP1XUbtwHa0Pubg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQUx6XdTZoGIgXfmRHWDsIOAuNvl8eb9r27iIlxVh6gLDA&oe=6B1872A5",
+      "thumbnail": "https://instagram.ffsz1-2.fna.fbcdn.net/v/t51.82787-15/889568141_18653761450000366_2037145081333802351_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDM3NjU2MTQxNTIwMzY0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMy5fRyJ9&_nc_ohc=9dOpdjJJ_wYQ7kNvwEFotrr&_nc_oc=Adqs3xS7XcCtt1QEl8oi_cDvoIm9wI-wNWC_d9kCjgG5eq_Rfolz6vq28CDSt8gK9IE&_nc_zt=23&_nc_ht=instagram.ffsz1-2.fna&_nc_gid=oIIQMbrNKzh43jIp77kFFg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQV1WrnJyB_u3BF6Tfkm8DPBqIr7Cj0ORv0C4N8q8Vwgyg&oe=6B1953A5",
       "caption": "역시 @mitro.freediving 🩵\n프리다이빙 수중 사진 영상은 미트로 🫧🐠\n\n수영복은 @laserin_swim 👙\n윤슬 에메랄드 더블크로스백 \n\n몸매가 좋아 보이는 라세린 수영복은 사랑 🩷",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -42,7 +42,7 @@
         "likes": -1,
         "comments": 13
       },
-      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
+      "metrics_updated_at": "2026-12-05T11:48:42.813464+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -61,6 +61,12 @@
           "views": null,
           "likes": -1,
           "comments": 13
+        },
+        {
+          "d": "2026-12-05",
+          "views": null,
+          "likes": -1,
+          "comments": 13
         }
       ],
       "baseline": {
@@ -76,7 +82,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 13 (D+27)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 13 (D+28)"
     },
     {
       "notion_row_id": "3de39eba-97ed-80ec-978d-e76c54e67d73",
@@ -381,7 +387,7 @@
         "captured_at": "2026-09-27T08:25:49.590448+09:00"
       },
       "frozen": true,
-      "days_since_post": 98,
+      "days_since_post": 99,
       "computed": {
         "er": null,
         "vs_baseline": null,

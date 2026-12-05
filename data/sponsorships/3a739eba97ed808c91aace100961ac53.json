@@ -25,21 +25,27 @@
       "first_seen": "2026-12-04",
       "posted_at": "2026-12-01T06:49:21.000Z",
       "permalink": "https://www.instagram.com/p/DgZX7ABkgrr/",
-      "thumbnail": "https://scontent-waw2-2.cdninstagram.com/v/t51.82787-15/940977307_18124192448064969_7238314566495861641_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM2NjI3NDY2MzY1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=1xfzfA3q8DEQ7kNvwGceo66&_nc_oc=AdoWjZQAIICsi2uh-pDkYtdoMXUQeEygI71yaIUI1qwVR7XC9tR0YFuPo-9N9whB1Xscu5lTD-JbMHTmoMhfL6jT&_nc_zt=23&_nc_ht=scontent-waw2-2.cdninstagram.com&_nc_gid=HU16TMZXDU_Zi8870Q-tZg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUwfFKLaR6VyZx81lLU37PlUCG4zgKEUyLAJuPxO_Losw&oe=6B18800D",
+      "thumbnail": "https://scontent-gru1-2.cdninstagram.com/v/t51.82787-15/940977307_18124192448064969_7238314566495861641_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM2NjI3NDY2MzY1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=1xfzfA3q8DEQ7kNvwEvfNwu&_nc_oc=AdoYI6pYlJEZCSk5YD1NM0EcsJQomPXUNDvIYz4ik_XfCvZNQ3ev_8yPCL2zOTC2sFk&_nc_zt=23&_nc_ht=scontent-gru1-2.cdninstagram.com&_nc_gid=YF-4AnfUGsFTh8s88KxYxQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXLZHeau6rzNMbKyJwWvspi3Bm6_ONj6uAQ9HkB_dG3Yg&oe=6B19610D",
       "caption": "프리다이빙 연습하는 날🤿🫧\n새 수영복이랑 수모 사서 호기롭게 입장했는데 ..!!!\n잠수풀 추워서 결국 수트입었어요ㅠ ㅎㅎ\n\n확실히 수영복보다는 몸을 잡아주고 안정적인 느낌이 있었지만 약간 답답한 느낌도 들더라구용? 그런거보면 여전히 잠수의 세계에 익숙해지는 중!!!그래도 이퀄은 잘돼서 그나마 다행이랄까🥹\n\n갈때마다 항상 잘챙겨주시는 @gogodive 고고다이브 강사님도 짱 👍🏻내년에는 진짜 자격증 따서 바다투어 가보자 ...!🌊 \n\n.\n.\n#프리다이빙 #프리다이빙강습 #고고다이브 #잠수풀 #프다",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "i_myme97",
       "metrics": {
-        "likes": 310,
+        "likes": 322,
         "comments": 31
       },
-      "metrics_updated_at": "2026-12-04T19:33:25.404142+09:00",
+      "metrics_updated_at": "2026-12-05T11:48:42.813464+09:00",
       "history": [
         {
           "d": "2026-12-04",
           "views": null,
           "likes": 310,
+          "comments": 31
+        },
+        {
+          "d": "2026-12-05",
+          "views": null,
+          "likes": 322,
           "comments": 31
         }
       ],
@@ -47,14 +53,14 @@
         "views_median": null,
         "eng_median": 745.0,
         "n": 12,
-        "captured_at": "2026-12-04T19:33:25.404142+09:00"
+        "captured_at": "2026-12-05T11:48:42.813464+09:00"
       },
       "frozen": false,
       "days_since_post": 3,
       "computed": {
-        "er": 0.012716763005780347,
-        "vs_baseline": 0.4577181208053691,
-        "cost_per_eng": 762.4633431085044,
+        "er": 0.013164273727391386,
+        "vs_baseline": 0.4738255033557047,
+        "cost_per_eng": 736.543909348442,
         "cost_per_view": null
       },
       "analysis": {
@@ -64,7 +70,7 @@
           "analyzed_at": "2026-12-04T19:33:25.404142+09:00"
         }
       },
-      "last_written_reaction": "좋아요 310 · 댓글 31 · ER 1.3% · 평소대비 0.5x (D+3)"
+      "last_written_reaction": "좋아요 322 · 댓글 31 · ER 1.3% · 평소대비 0.5x (D+3)"
     },
     {
       "notion_row_id": "40239eba-97ed-80d3-9a8b-c7c6c46cd763",
@@ -428,7 +434,7 @@
         "captured_at": "2026-11-06T10:25:50.159721+09:00"
       },
       "frozen": true,
-      "days_since_post": 58,
+      "days_since_post": 59,
       "computed": {
         "er": 0.010814842438933433,
         "vs_baseline": 0.38385175380542685,
@@ -455,5 +461,5 @@
   },
   "child_db_id": "59a39eba-97ed-82c9-b929-81702493a41b",
   "followers": 26815,
-  "last_written_score": 42
+  "last_written_score": 43
 }
