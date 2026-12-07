@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-26",
       "frozen": false,
-      "days_since_post": 21,
+      "days_since_post": 22,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-14T05:30:31.000Z",
       "permalink": "https://www.instagram.com/p/DftdYqyAf6i/",
-      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/901258917_18641185663035913_870454490740835749_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDAwNTgxNzY3OTA5NTUxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=tHYzAv1tNHsQ7kNvwErFH2N&_nc_oc=AdoS09YQzr0Aosp40f4Wk4cPpPP3UOVP-RgHZM_9meVxvJs4A1dOlv36X8I51cZRmi4&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=h-IYJ4KiHJtk4Ql2oYcyyw&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUWsXQHU3cNM9zIqQxLTl_iutYfiq9drLdfV4M2Fw1urw&oe=6B1A7B1F",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/901258917_18641185663035913_870454490740835749_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDAwNTgxNzY3OTA5NTUxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=kUwUUQGSiSoQ7kNvwFKqrWB&_nc_oc=Adp7kFU3IFcFGSrmml7SWkYQTUIYthcRKPVOhSVHkC_VCriezxrJpEjUvFgJlt80eRWtcBSOtzxN1VHZlHh-h9BW&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=9EJ0dbKYaF2lNc6zgKGrZQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWbcgRjcz1a8U4u8wtFgP68r7rEBXuOnq3PQlMBm0jSLA&oe=6B1C04DF",
       "caption": "11년 차 강사는 수업할 때 뭘 입을까요? 👀🤍\n\n동작은 잘 보여야 하는데 레깅스는 답답하고, 잠깐 외출할 때도 부담 없는 옷이 꼭 필요했거든요.\n\n시크릿스 신상, 딱 제가 찾던 디자인과 재질.\n요즘 수업할 때도, 제 개인 운동할 때도 매일 입는 중🫶🏻\n\n@secrets__fit #시크릿스",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -42,7 +42,7 @@
         "likes": -1,
         "comments": 16
       },
-      "metrics_updated_at": "2026-12-06T11:09:42.947514+09:00",
+      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -73,13 +73,19 @@
           "views": null,
           "likes": -1,
           "comments": 16
+        },
+        {
+          "d": "2026-12-07",
+          "views": null,
+          "likes": -1,
+          "comments": 16
         }
       ],
       "baseline": {
         "views_median": null,
         "eng_median": 445,
         "n": 7,
-        "captured_at": "2026-12-06T11:09:42.947514+09:00"
+        "captured_at": "2026-12-07T11:20:41.947129+09:00"
       },
       "analysis": {
         "d14": {
@@ -88,7 +94,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 16 (D+21)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 16 (D+22)"
     }
   ],
   "flags": {

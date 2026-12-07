@@ -24,25 +24,25 @@
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-25",
       "frozen": false,
-      "days_since_post": 28,
+      "days_since_post": 29,
       "computed": {
-        "er": 0.1391304347826087,
-        "vs_baseline": 0.7724137931034483,
-        "cost_per_eng": 571.4285714285714,
+        "er": 0.14037267080745341,
+        "vs_baseline": 0.7793103448275862,
+        "cost_per_eng": 566.3716814159292,
         "cost_per_view": null
       },
       "posted_at": "2026-11-07T02:55:02.000Z",
       "permalink": "https://www.instagram.com/p/DfbKETVEyJE/",
-      "thumbnail": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/892796354_17948338101355279_5197919361845603426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQ5NjUyODM0OTY4NDUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=2yRNo35wvBwQ7kNvwFmzNXQ&_nc_oc=Adqve0WnaBYcs7QXVRZWliXqq9bEtA8I_0K-dGTiLFcJX9oTEdxTOT4uP9CPYLnK8M4ZA5rk77l07LhJ2uojuskE&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_gid=Ws6Amoexgwcc0kHpHavzwA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXNZEPxC6HqyJHwH5NJtnkWPZOKaT-6SLyPV8RExri57A&oe=6B1AB19F",
+      "thumbnail": "https://scontent-muc2-1.cdninstagram.com/v/t51.82787-15/892796354_17948338101355279_5197919361845603426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQ5NjUyODM0OTY4NDUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=X235mJEHtx0Q7kNvwEC-Ifz&_nc_oc=Adoy1nmCIHJbmcpI27zBkfhoQO8pFfFk1d_p7Gus6JybVmV8e4RW2MNifop_ydsd3nk&_nc_zt=23&_nc_ht=scontent-muc2-1.cdninstagram.com&_nc_gid=qzD6j6YH8Md0IH0JC12gVQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUjjSbu2obujkP-6mlAM2M2Gbnn8WbwRz4VQ-30b9S2TQ&oe=6B1C031F",
       "caption": "#제품제공 @laserin_swim \n\n밤 하늘 ,, 우주,, 별 🛸 느낌 10000%\n이제 날씨가 추워지니까 이런 어두운계열의 수영복 찾게 되는 것 같아요\n실물깡패 프린팅에 쪼임은 없지만 튼튼하고 꽉 잡아주는 느낌의 편안함!! 이런 느낌은 또 처음이라 손이 자주 갈 것 같은 너낌 💙\n#밤하늘의펄〰️〰️〰️ \n\n🔖 159/49/141 [XS착용]\n#라세린#수영복",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "jollyl0_",
       "metrics": {
-        "likes": 108,
+        "likes": 109,
         "comments": 4
       },
-      "metrics_updated_at": "2026-12-06T11:09:42.947514+09:00",
+      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -73,13 +73,19 @@
           "views": null,
           "likes": 108,
           "comments": 4
+        },
+        {
+          "d": "2026-12-07",
+          "views": null,
+          "likes": 109,
+          "comments": 4
         }
       ],
       "baseline": {
         "views_median": null,
         "eng_median": 145,
         "n": 11,
-        "captured_at": "2026-12-06T11:09:42.947514+09:00"
+        "captured_at": "2026-12-07T11:20:41.947129+09:00"
       },
       "analysis": {
         "d14": {
@@ -88,7 +94,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 108 · 댓글 4 · ER 13.9% · 평소대비 0.8x (D+28)"
+      "last_written_reaction": "좋아요 109 · 댓글 4 · ER 14.0% · 평소대비 0.8x (D+29)"
     }
   ],
   "flags": {
@@ -99,5 +105,5 @@
   },
   "child_db_id": "1e439eba-97ed-83fc-93b8-818a003e4988",
   "followers": 805,
-  "last_written_score": 77
+  "last_written_score": 78
 }
