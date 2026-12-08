@@ -24,16 +24,16 @@
       "upload_date_notion": "2026-11-24",
       "first_seen": "2026-11-25",
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
-        "er": 0.0635593220338983,
-        "vs_baseline": 0.8093763821318001,
+        "er": 0.06362672322375397,
+        "vs_baseline": 0.7393939393939394,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-23T12:27:26.000Z",
       "permalink": "https://www.instagram.com/p/DgFYBlPzNgU/",
-      "thumbnail": "https://scontent-bcn1-1.cdninstagram.com/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=TMFaYmpPUroQ7kNvwEn-krt&_nc_oc=Adpx4MDE5jCrtjPTU5u1vSCXAtZ-qvvg8JTMmJU93PhoelzoofQ0qkNFAVXIB6q8QMA&_nc_zt=23&_nc_ht=scontent-bcn1-1.cdninstagram.com&_nc_gid=Zkl9EwByociHNFSkn4WKow&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQUD-1XsEXsBp1SkQO-f6Zp80DORUSehNGi8I5j0m74qgA&oe=6B1BD9BE",
+      "thumbnail": "https://instagram.fper14-1.fna.fbcdn.net/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuS35VIn0%3D&_nc_ohc=UKnSdFenqNkQ7kNvwEOA-v8&_nc_oc=Adpas7JLNpsEALVYIyWEBvEDVYt2f5iW-GMGyxHatZmo3w_b7ozPjeuDCJ9y0YGZZ1c&_nc_zt=23&_nc_ht=instagram.fper14-1.fna&_nc_gid=-45DM-yHlyX83BN30FxCfw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQXCxp49zVGMBCaDzJNRQJyzo1a12qqGQy7zFexGX0Fngw&oe=6B1D637E",
       "caption": "🤿 고고다이브 서포터즈 3기 | 장비 체험 릴스 🌊\n\n이번에는 고고다이브에서 다양한 프리다이빙 장비를 직접 착용하고 체험했던 순간들을 영상으로 담아봤습니다! 😊\n\n🤍 고고 리버티 프리다이빙 롱핀\n일반 숏핀과는 또 다른 추진력을 느낄 수 있었던 롱핀!\n\n🥽 고고 젤로 오로라 마스크\n잠수풀에서 직접 착용하며 시야와 착용감을 경험해 봤습니다.\n\n🤿 고고 롤업 스노클\n휴대하기 편리한 롤업 형태로 수면에서 직접 사용해 봤습니다.\n\n🎒 고고다이브 메쉬백\n장비를 수납하고 이동할 때 활용하기 좋은 아이템!\n\n🖤 고고다이브 블랙 후드티\n깔끔한 디자",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -43,7 +43,7 @@
         "likes": 54,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
+      "metrics_updated_at": "2026-12-08T16:00:56.783344+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -80,22 +80,33 @@
           "views": 915,
           "likes": 54,
           "comments": 6
+        },
+        {
+          "d": "2026-12-08",
+          "views": 915,
+          "likes": 54,
+          "comments": 6
         }
       ],
       "baseline": {
-        "views_median": 1130.5,
-        "eng_median": 93.0,
+        "views_median": 1237.5,
+        "eng_median": 90.0,
         "n": 12,
-        "captured_at": "2026-12-07T11:20:41.947129+09:00"
+        "captured_at": "2026-12-08T16:00:56.783344+09:00"
       },
       "analysis": {
         "d3": {
           "one_liner": "조회 870으로 평소의 0.77배에 그쳐 다소 부진하나 참여율 5.83%는 양호, 상품 가액 미기재로 비용 효율은 판단 보류",
           "days": 6,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
+        },
+        "d14": {
+          "one_liner": "평소대비 0.74x로 기대에 못 미치나 참여율 6.36%는 양호, 상품가액 미기재로 비용효율 판단 보류",
+          "days": 14,
+          "analyzed_at": "2026-12-08T16:00:56.783344+09:00"
         }
       },
-      "last_written_reaction": "조회 915 · 좋아요 54 · 댓글 6 · ER 6.4% · 평소대비 0.8x (D+13)"
+      "last_written_reaction": "조회 915 · 좋아요 54 · 댓글 6 · ER 6.4% · 평소대비 0.7x (D+14)"
     },
     {
       "notion_row_id": "42239eba-97ed-811a-8563-fd2d9af46aed",
@@ -104,17 +115,17 @@
       "media_kind": "릴스",
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
-        "er": 0.05614406779661017,
+        "er": 0.05620360551431601,
         "vs_baseline": 0.9226006191950464,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-06T12:04:14.000Z",
       "permalink": "https://www.instagram.com/p/DfZj1JRz-ze/",
-      "thumbnail": "https://instagram.fmxp7-2.fna.fbcdn.net/v/t51.82787-15/886876361_18130632979888693_4123879101898034671_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQwNTMyNTc1NDkyMDE1ODE4MTMwNjMyOTczODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=sx2Pfx-Y4wsQ7kNvwEYIcls&_nc_oc=AdoJ4ovpsK1D3aprgR3TAivQ5zpYFyNQkCdkFMXC-vysmBS4rDpRi3TMxgC40JxxhJs&_nc_zt=23&_nc_ht=instagram.fmxp7-2.fna&_nc_gid=M9JpO4DUO8npuXl4c0ONkA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQUaHRmAhc4biMLcFEmvAoFhBvyrrbfjyk4jC7aUIJprLA&oe=6B1BD244",
+      "thumbnail": "https://instagram.fsyd8-1.fna.fbcdn.net/v/t51.82787-15/886876361_18130632979888693_4123879101898034671_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQwNTMyNTc1NDkyMDE1ODE4MTMwNjMyOTczODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuS35VIn0%3D&_nc_ohc=sx2Pfx-Y4wsQ7kNvwFoHpMP&_nc_oc=Adq9KdbvgkSxUs4DDfunSE-MaeAr1GjAmEzsjb2k48cJzQjRtmGz7JRI3k_Imzafi0HlN1Vg99Lpcn6Iidu_6k3e&_nc_zt=23&_nc_ht=instagram.fsyd8-1.fna&_nc_gid=x_hApjwiJNUiy9tXj1Rkzw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQXUFtv-mWx0UatgHQslj1T553ZB4wniGhaipWF7YrHZEQ&oe=6B1D9444",
       "caption": "#제품제공\n고고다이브 서포터즈 3기, 수영하는 듀공이입니다 🦭\n커다란 택배 상자에 가득 담겨 온 키트! 하나씩 소개해 볼게요 ㅎㅎ\n\n1. 🌊 고고 리버티 프리다이빙 핀\n  화이트 블레이드와 블랙 풋포켓 조합이 깔끔해서 마음에 들었어요.\n 얼른 물속에서 신어보고 싶네요! 착용감과 발차기 느낌은 직접 사용해 보고 남겨볼게요.\n\n2. 🤿 고고 젤로 오로라 마스크\n  빛을 받는 각도에 따라 달라 보이는 프레임 색감이 예뻐요.\n 고고 마스크 케이스도 함께! 물속에서의 밀착감과 시야도 궁금하네요.\n\n3. 🌀 고고 롤업 스노클\n  실리콘 소재라",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -174,9 +185,11 @@
           "one_liner": "평소대비 0.92x로 평소 수준(참여율 5.72%)이며, 상품 가액 미확인이라 비용효율 판단은 보류",
           "days": 23,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
-        }
+        },
+        "final_verdict": "30일 확정 기준 조회 1,043회, 팔로워 대비 참여율 5.62%로 소규모 계정치고 참여도는 양호하지만, 평소 대비 0.92배로 평소 수준에 약간 못 미쳐 협찬 콘텐츠가 추가 도달을 만들지 못했고 노출도 사실상 기존 팔로워 규모(943명)에 머물렀다. 상품 가액이 기록되지 않아 비용 대비 가치를 확정할 수는 없으며, 저가 제품 1회 제공 수준이라면 약 1천 회 노출과 53건의 반응으로 수용할 만하지만 그 이상의 비용이었다면 효율이 낮은 협찬으로 본다.",
+        "final_at": "2026-12-08T16:00:56.783344+09:00"
       },
-      "last_written_reaction": "조회 1,043 · 좋아요 47 · 댓글 6 · ER 5.6% · 평소대비 0.9x (D+30)"
+      "last_written_reaction": "조회 1,043 · 좋아요 47 · 댓글 6 · ER 5.6% · 평소대비 0.9x (확정)"
     },
     {
       "notion_row_id": "42239eba-97ed-81a7-a1b5-c8ba4874264b",
@@ -186,16 +199,16 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 20,
+      "days_since_post": 21,
       "computed": {
-        "er": 0.07203389830508475,
+        "er": 0.07211028632025451,
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-16T10:41:32.000Z",
       "permalink": "https://www.instagram.com/p/DfzKkYCE5JL/",
-      "thumbnail": "https://scontent-cdg6-1.cdninstagram.com/v/t51.82787-15/907267307_18131636125888693_4845846284015230894_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTYxMjIyNzU5MzExODg3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI5MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=U8tzilh8mhYQ7kNvwFgI7Dl&_nc_oc=AdoLvv8PWS2BaL4wyeEwOPOeVNwvNoDqxA67_Jn9NBV-sooQ7YKjM5ZNedzzaqXO-jk&_nc_zt=23&_nc_ht=scontent-cdg6-1.cdninstagram.com&_nc_gid=ZCa0A5QWlkm3Vw-S3Dgilg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXYU79n7jtm0GerKVgjJrNAdyVz3Pd_Jm-uMI2vF_KqLA&oe=6B1BE5F9",
+      "thumbnail": "https://instagram.flas1-1.fna.fbcdn.net/v/t51.82787-15/907267307_18131636125888693_4845846284015230894_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTYxMjIyNzU5MzExODg3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI5MC5zZHIucmVndWxhcl9waG90by5DMy5CTX5VIn0%3D&_nc_ohc=U8tzilh8mhYQ7kNvwFccGEW&_nc_oc=AdrGBt_sUcv4kZLpn13rLZAy4i6St6JkDvPSD8nXSj8hoaAZNZhkgGQwlb7tTOd4BXU&_nc_zt=23&_nc_ht=instagram.flas1-1.fna&_nc_gid=c65pjfKZ4s_UZZNdBcbtpA&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVRUfaTnEINmRj5s-ySE-ykOF4jaMPpNxxqFmOoS8710A&oe=6B1D6FB9",
       "caption": "🤿 고고다이브 서포터즈 3기 | 첫 강습 후기 💙\n\n11월 15일 성남종합스포츠센터 잠수풀에서 고고다이브 서포터즈 첫 강습을 다녀왔습니다.\n\n평소 수영은 꾸준히 해왔지만 프리다이빙은 또 다른 매력이 있더라고요.\n\n먼저 다이빙 이론 수업을 듣고, 장비를 직접 착용한 뒤 잠수풀에서 실습까지 진행했습니다.\n\n마스크와 스노클, 롱핀을 사용하면서 평소 수영할 때와는 다른 느낌을 경험할 수 있었고, 장비에 대해서도 조금 더 알아가는 시간이었습니다.\n\n무엇보다 세 분의 강사님이 친절하게 설명해 주셔서 즐겁게 참여할 수 있었습니다. 감사합니다!\n",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -204,7 +217,7 @@
         "likes": 66,
         "comments": 2
       },
-      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
+      "metrics_updated_at": "2026-12-08T16:00:56.783344+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -241,6 +254,12 @@
           "views": null,
           "likes": 66,
           "comments": 2
+        },
+        {
+          "d": "2026-12-08",
+          "views": null,
+          "likes": 66,
+          "comments": 2
         }
       ],
       "analysis": {
@@ -255,7 +274,7 @@
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.2% (D+20)"
+      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.2% (D+21)"
     },
     {
       "notion_row_id": "42239eba-97ed-81aa-a531-e8caf301db2c",
@@ -265,26 +284,26 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 20,
+      "days_since_post": 21,
       "computed": {
-        "er": 0.0625,
-        "vs_baseline": 2.111455108359133,
+        "er": 0.06256627783669141,
+        "vs_baseline": 1.9296969696969697,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-16T12:21:33.000Z",
       "permalink": "https://www.instagram.com/p/DfzViLQzHB2/",
-      "thumbnail": "https://instagram.fcgh28-1.fna.fbcdn.net/v/t51.82787-15/912035703_18131645038888693_1644742483607666216_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY2MDc5ODk1ODY2MTc1MDE4MTMxNjQ1MDM1ODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=tp-qZJmIfRcQ7kNvwF4gyvz&_nc_oc=AdrQ4wfk3iR4ytd9kKiuH8eiL_QSNhc8HEtWj6v1U7HeIv8WePOtiovrSZHKjBeZRYN8f2rl8WZeCMNk93VcaHN2&_nc_zt=23&_nc_ht=instagram.fcgh28-1.fna&_nc_gid=kCIcYSBD2KeKM6Zsvx5MKA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQWVEtetJsB61sBm6IXxJ0MHZ6c7iapWiYu23YIuC4FzQw&oe=6B1BE521",
+      "thumbnail": "https://instagram.fudi2-1.fna.fbcdn.net/v/t51.82787-15/912035703_18131645038888693_1644742483607666216_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY2MDc5ODk1ODY2MTc1MDE4MTMxNjQ1MDM1ODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuS35VIn0%3D&_nc_ohc=tp-qZJmIfRcQ7kNvwFhrDts&_nc_oc=Adr2g99Oz1aQfdl7ATRo_IgzvTJaRLWjTWb_9DFdnZZpfdNojrTrsktj0mOu6zk1OdyyBNYJMvpJl1WUQES6Ayx6&_nc_zt=23&_nc_ht=instagram.fudi2-1.fna&_nc_gid=foKxRPf1yi6FExSPHL3dxg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQXrOMmfSa_1wLi4x2z603HA9vraDwVqYY5uZAJBUtUbfQ&oe=6B1D6EE1",
       "caption": "🤿 GOGODIVE 서포터즈 3기 | 첫 프리다이빙 강습 후기🩵\n\n11월 15일 성남종합스포츠센터 잠수풀 🌊\n\n평소 수영은 꾸준히 해왔지만 프리다이빙은 또 다른 느낌!\n\n이론으로 배웠던 호흡법과 이퀄라이징, 덕다이빙을 직접 연습해 보니 생각보다 쉽지 않더라고요.\n\n특히 한쪽 귀 이퀄라이징이 잘 안 돼서 아쉬웠지만, 강사님들께 배운 팁을 활용하면서 조금씩 감을 잡아가는 시간이었습니다.\n\n아직 부족한 부분도 많지만 앞으로 더 연습해 봐야겠어요! 🏊‍♂️\n\n@gogodive @intotheblue_store \n\n#고고서포터즈 #고고다이브",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "swim_dugong__",
       "metrics": {
-        "views": 2387,
+        "views": 2388,
         "likes": 53,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
+      "metrics_updated_at": "2026-12-08T16:00:56.783344+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -321,13 +340,19 @@
           "views": 2387,
           "likes": 53,
           "comments": 6
+        },
+        {
+          "d": "2026-12-08",
+          "views": 2388,
+          "likes": 53,
+          "comments": 6
         }
       ],
       "baseline": {
-        "views_median": 1130.5,
-        "eng_median": 93.0,
+        "views_median": 1237.5,
+        "eng_median": 90.0,
         "n": 12,
-        "captured_at": "2026-12-07T11:20:41.947129+09:00"
+        "captured_at": "2026-12-08T16:00:56.783344+09:00"
       },
       "analysis": {
         "d3": {
@@ -341,7 +366,7 @@
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "조회 2,387 · 좋아요 53 · 댓글 6 · ER 6.2% · 평소대비 2.1x (D+20)"
+      "last_written_reaction": "조회 2,388 · 좋아요 53 · 댓글 6 · ER 6.3% · 평소대비 1.9x (D+21)"
     },
     {
       "notion_row_id": "42239eba-97ed-81c5-94d5-d8d5fe3432a3",
@@ -351,16 +376,16 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 20,
+      "days_since_post": 21,
       "computed": {
-        "er": 0.06779661016949153,
+        "er": 0.06786850477200425,
         "vs_baseline": null,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-16T12:43:55.000Z",
       "permalink": "https://www.instagram.com/p/DfzYk0rE9QU/",
-      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/910276120_18131647807888693_5393513357024909456_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY3MzgwMzI0NzQ1MDM2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTM2NS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=PrkmEGQ5gkQQ7kNvwH0iaOm&_nc_oc=AdqvuLex0MufWyAXRi7q5gbQh02Tn3bPLzrCNm3-pwtRVS7t5m-3lyY30UyLv8CKu1s&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=cju7m2qdgwozrSenNGFc3A&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXgX8eIhz78rEeXBeBgrgD61KfjC2mW_tNFY9V6h2c2AQ&oe=6B1BFFE1",
+      "thumbnail": "https://instagram.fltn3-2.fna.fbcdn.net/v/t51.82787-15/910276120_18131647807888693_5393513357024909456_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY3MzgwMzI0NzQ1MDM2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTM2NS5zZHIucmVndWxhcl9waG90by5DMy5BU35VIn0%3D&_nc_ohc=PrkmEGQ5gkQQ7kNvwGgsd8O&_nc_oc=AdqFnbYY9kRnxskY6jtYGmpvTEnbXkeXF-IR9yFGm4LO0WUwgjI8UUJSyzt7vgQLeTkbGZC9yXFXtRyqGziOzX35&_nc_zt=23&_nc_ht=instagram.fltn3-2.fna&_nc_gid=TAMkYcJnLfS8Upg05ADp0w&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXPda5wmMbjTEEBfKGVymmq9_lXAFWIx46cVFu88zOrnQ&oe=6B1D89A1",
       "caption": "🤿 고고다이브 서포터즈 3기 | 장비 체험 후기 💙\n\n이번 고고다이브 강습에서 다양한 프리다이빙 장비들을 직접 착용하고 체험해 봤습니다! 🌊\n\n🤍 고고 리버티 프리다이빙 롱핀\n깔끔한 화이트 디자인이 마음에 들었고, 물속에서 사용해 보니 일반 숏핀과는 또 다른 추진력을 느낄 수 있었습니다.\n\n🥽 고고 젤로 오로라 마스크\n잠수풀에서 직접 착용하고 사용하면서 착용감과 시야를 경험해 볼 수 있었습니다.\n\n🤿 고고 롤업 스노클\n휴대하기 편리한 롤업 형태로, 마스크와 함께 착용하고 수면에서 사용해 봤습니다.\n\n🎒 고고다이브 메쉬백\n다양한 장비",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -369,7 +394,7 @@
         "likes": 60,
         "comments": 4
       },
-      "metrics_updated_at": "2026-12-07T11:20:41.947129+09:00",
+      "metrics_updated_at": "2026-12-08T16:00:56.783344+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -406,6 +431,12 @@
           "views": null,
           "likes": 60,
           "comments": 4
+        },
+        {
+          "d": "2026-12-08",
+          "views": null,
+          "likes": 60,
+          "comments": 4
         }
       ],
       "analysis": {
@@ -420,7 +451,7 @@
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
         }
       },
-      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.8% (D+20)"
+      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.8% (D+21)"
     }
   ],
   "flags": {
@@ -430,6 +461,6 @@
     "account_unavailable": false
   },
   "child_db_id": "ada39eba-97ed-82f1-89da-01b9f312f209",
-  "followers": 944,
-  "last_written_score": 128
+  "followers": 943,
+  "last_written_score": 120
 }

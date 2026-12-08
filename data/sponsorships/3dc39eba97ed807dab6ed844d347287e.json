@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-09-20",
       "first_seen": "2026-09-24",
       "frozen": true,
-      "days_since_post": 79,
+      "days_since_post": 80,
       "computed": {
         "er": 0.3367662203913491,
         "vs_baseline": 0.9969512195121951,
@@ -186,7 +186,7 @@
       "upload_date_notion": "2026-09-22",
       "first_seen": "2026-09-24",
       "frozen": true,
-      "days_since_post": 76,
+      "days_since_post": 77,
       "computed": {
         "er": null,
         "vs_baseline": null,

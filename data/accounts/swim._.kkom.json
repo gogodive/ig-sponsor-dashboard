@@ -325,6 +325,6 @@
     }
   ],
   "fetched_at": "2026-11-30T17:42:24.627100+09:00",
-  "empty_streak": 0,
-  "ok": true
+  "empty_streak": 1,
+  "ok": false
 }

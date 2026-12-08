@@ -23,8 +23,8 @@
       "media_kind": "피드",
       "upload_date_notion": null,
       "first_seen": "2026-11-28",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-06T11:05:51.000Z",
       "permalink": "https://www.instagram.com/p/DfZdZvXmM5f/",
-      "thumbnail": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/889568141_18653761450000366_2037145081333802351_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDM3NjU2MTQxNTIwMzY0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMi5fRyJ9&_nc_ohc=9dOpdjJJ_wYQ7kNvwFAf2kS&_nc_oc=AdqvzSsiLziHKy4nJIy0bI6Awev7b8A8OYBCKd-jGkR4DbIS4nl2lo9i08pPmr7c_ns&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=90AgfO7TykQ49wH_2ASOdg&_nc_ss=70789&_nc_ct=FQQ1CCw8FQgVDiUEAAAA&oh=00_AQVd9_7HHJB4rwhIBTLtrtGabS2D3fjPAMhKNWciWbFwmg&oe=6B1BF6A5",
+      "thumbnail": "https://instagram.fcpq17-1.fna.fbcdn.net/v/t51.82787-15/889568141_18653761450000366_2037145081333802351_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDM3NjU2MTQxNTIwMzY0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&_nc_aid=0&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb191c2VyX3NlbGVjdGVkX3RodW1ibmFpbC5DMy5fR35VIn0%3D&_nc_ohc=OhZ_YGUJRs4Q7kNvwFlYCZG&_nc_oc=Adoo-ZoWKp11JZbRK9Soppz0mvMZ0uUZSQRYTx3oZTfQVzk-ko3CixSisbp9St4WIbg&_nc_zt=23&_nc_ht=instagram.fcpq17-1.fna&_nc_gid=16sNwC585AxCzWwpbtr8yA&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVDiUEAAAA&oh=00_AQV8axyUM6wm7do17ryenHiBy6_n6R9-VO_kmvIJgtzDHA&oe=6B1D8065",
       "caption": "역시 @mitro.freediving 🩵\n프리다이빙 수중 사진 영상은 미트로 🫧🐠\n\n수영복은 @laserin_swim 👙\n윤슬 에메랄드 더블크로스백 \n\n몸매가 좋아 보이는 라세린 수영복은 사랑 🩷",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -92,9 +92,11 @@
           "one_liner": "좋아요 비공개(-1)로 참여율·건당비용 4111원은 신뢰 어려움, 평소대비 1.5x로 반응은 양호한 편",
           "days": 23,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
-        }
+        },
+        "final_verdict": "좋아요가 숨김 처리(-1)되어 있고 피드 게시물이라 조회수도 없어, 확인 가능한 공개 지표는 댓글 13개뿐이며 평소 대비 비교 기준도 제공되지 않았다. 팔로워 52,133명 대비 댓글 13개(약 0.02%)는 낮은 반응이고, 상품 가액 148,000원 기준 댓글 1개당 약 11,400원이 든 셈이라 비용 대비 효율은 낮아 보인다. 다만 좋아요와 도달 데이터가 없어 확정 판단은 어려우므로, 인플루언서에게 인사이트(도달·저장·공유)를 요청해 재평가하는 것을 권한다.",
+        "final_at": "2026-12-08T16:00:56.783344+09:00"
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 13 (D+30)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 13 (확정)"
     },
     {
       "notion_row_id": "3de39eba-97ed-80ec-978d-e76c54e67d73",
@@ -293,7 +295,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 82,
+      "days_since_post": 84,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -399,7 +401,7 @@
         "captured_at": "2026-09-27T08:25:49.590448+09:00"
       },
       "frozen": true,
-      "days_since_post": 101,
+      "days_since_post": 102,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -425,5 +427,5 @@
     "account_unavailable": false
   },
   "child_db_id": "36439eba-97ed-82c1-9b2f-010c8b777a15",
-  "followers": 52153
+  "followers": 52133
 }

@@ -23,17 +23,17 @@
       "media_kind": "피드",
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-25",
-      "frozen": false,
-      "days_since_post": 29,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
-        "er": 0.14037267080745341,
+        "er": 0.14002478314745972,
         "vs_baseline": 0.7793103448275862,
         "cost_per_eng": 566.3716814159292,
         "cost_per_view": null
       },
       "posted_at": "2026-11-07T02:55:02.000Z",
       "permalink": "https://www.instagram.com/p/DfbKETVEyJE/",
-      "thumbnail": "https://scontent-muc2-1.cdninstagram.com/v/t51.82787-15/892796354_17948338101355279_5197919361845603426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQ5NjUyODM0OTY4NDUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=X235mJEHtx0Q7kNvwEC-Ifz&_nc_oc=Adoy1nmCIHJbmcpI27zBkfhoQO8pFfFk1d_p7Gus6JybVmV8e4RW2MNifop_ydsd3nk&_nc_zt=23&_nc_ht=scontent-muc2-1.cdninstagram.com&_nc_gid=qzD6j6YH8Md0IH0JC12gVQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUjjSbu2obujkP-6mlAM2M2Gbnn8WbwRz4VQ-30b9S2TQ&oe=6B1C031F",
+      "thumbnail": "https://instagram.fmty6-1.fna.fbcdn.net/v/t51.82787-15/892796354_17948338101355279_5197919361845603426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDQ5NjUyODM0OTY4NDUxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy5BU35VIn0%3D&_nc_ohc=X235mJEHtx0Q7kNvwGzQr93&_nc_oc=AdoLjh4kGoJstxRcUl03ATOUMb5mWyRUZa51nh-DmELfh8V8183O_UI1CFjWmtOcCBt54TvfnFtadab3yzvgiEdb&_nc_zt=23&_nc_ht=instagram.fmty6-1.fna&_nc_gid=ldbkdA0BJTEzYUmVgwH8oQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXC6dfnsrLVR0-hjcOc3IziQH-lE69uIewrmUncu51dKg&oe=6B1D8CDF",
       "caption": "#제품제공 @laserin_swim \n\n밤 하늘 ,, 우주,, 별 🛸 느낌 10000%\n이제 날씨가 추워지니까 이런 어두운계열의 수영복 찾게 되는 것 같아요\n실물깡패 프린팅에 쪼임은 없지만 튼튼하고 꽉 잡아주는 느낌의 편안함!! 이런 느낌은 또 처음이라 손이 자주 갈 것 같은 너낌 💙\n#밤하늘의펄〰️〰️〰️ \n\n🔖 159/49/141 [XS착용]\n#라세린#수영복",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -92,9 +92,11 @@
           "one_liner": "평소대비 0.79x로 평소보다 낮고, 참여 1건당 582원도 비용 효율이 아쉬움. D+23이라 추가 반등은 크지 않을 전망",
           "days": 23,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
-        }
+        },
+        "final_verdict": "팔로워 807명 계정에서 좋아요 109·댓글 4로 팔로워 대비 참여율 14.00%는 수치상 높습니다. 다만 이 계정의 평소 게시물 중앙값의 0.78배에 그쳐, 협찬 콘텐츠가 오히려 평소보다 덜 반응을 얻었습니다. 상품 가액 64,000원에 참여 113건이면 1건당 566원으로, 모수가 작아 도달 규모가 제한적인 점까지 고려하면 비용 대비 가치는 낮은 편으로 판단되며, 재협찬보다는 다른 후보를 우선 검토하는 것이 합리적입니다.",
+        "final_at": "2026-12-08T16:00:56.783344+09:00"
       },
-      "last_written_reaction": "좋아요 109 · 댓글 4 · ER 14.0% · 평소대비 0.8x (D+29)"
+      "last_written_reaction": "좋아요 109 · 댓글 4 · ER 14.0% · 평소대비 0.8x (확정)"
     }
   ],
   "flags": {
@@ -104,6 +106,6 @@
     "account_unavailable": false
   },
   "child_db_id": "1e439eba-97ed-83fc-93b8-818a003e4988",
-  "followers": 805,
+  "followers": 807,
   "last_written_score": 78
 }
