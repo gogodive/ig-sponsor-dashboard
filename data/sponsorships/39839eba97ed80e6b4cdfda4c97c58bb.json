@@ -206,7 +206,7 @@
         "captured_at": "2026-09-17T08:34:54.967193+09:00"
       },
       "frozen": true,
-      "days_since_post": 113,
+      "days_since_post": 114,
       "computed": {
         "er": 0.035897435897435895,
         "vs_baseline": 1.7043478260869565,
@@ -237,7 +237,7 @@
       "upload_date_notion": "2026-08-09",
       "first_seen": "2026-08-13",
       "frozen": true,
-      "days_since_post": 121,
+      "days_since_post": 122,
       "computed": {
         "er": null,
         "vs_baseline": null,

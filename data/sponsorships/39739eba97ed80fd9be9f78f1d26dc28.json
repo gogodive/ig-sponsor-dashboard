@@ -25,17 +25,17 @@
       "first_seen": "2026-11-10",
       "posted_at": "2026-11-09T05:59:59.000Z",
       "permalink": "https://www.instagram.com/p/Dfgod6Ry3Zg/",
-      "thumbnail": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/894034047_1085728804292918_6342493521689160004_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjM5NjA0NDE3MDA2NTUwNDEwODU3Mjg3OTc2MjYyNTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLkF%2BVSJ9&_nc_ohc=ahe1Uozc7jgQ7kNvwETPsVm&_nc_oc=AdrjzvY6swYW0GzbdYvF208NXkq28qbYMhynbrlbh6J9MxhFF8te757TKKN3-oEtBAVmIfAA9CGTlTZtaq_lzre2&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=1oKN_D0OpnUxCwTSqjoC9A&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWO8R39wfmcfqC0GC_s48jLghZ4MTOGlPObIcFMoXUshA&oe=6B1D68BC",
+      "thumbnail": "https://instagram.fsjp1-1.fna.fbcdn.net/v/t51.82787-15/894034047_1085728804292918_6342493521689160004_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjM5NjA0NDE3MDA2NTUwNDEwODU3Mjg3OTc2MjYyNTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=ahe1Uozc7jgQ7kNvwHNAyp4&_nc_oc=Adpjr-DcCJbb1kSe2PXMieY1b6y9PJj5Flo2ktVAri76m7MqD3N9-bT1bgpFAWNUf9I&_nc_zt=23&_nc_ht=instagram.fsjp1-1.fna&_nc_gid=QES-k1o252eK6J_5lmzSww&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWhIHEwZVhrlYNEtZgpTSTHXi18zJKKB0LO259B67zFlA&oe=6B1EBA3C",
       "caption": "#고고다이브 #프리다이빙 #프리다이빙강습 #freediving @gogodive",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "yj_diet_",
       "metrics": {
-        "views": 3256,
+        "views": 3259,
         "likes": -1,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-08T16:00:56.783344+09:00",
+      "metrics_updated_at": "2026-12-09T14:23:36.064867+09:00",
       "history": [
         {
           "d": "2026-11-10",
@@ -96,6 +96,12 @@
           "views": 3256,
           "likes": -1,
           "comments": 0
+        },
+        {
+          "d": "2026-12-09",
+          "views": 3259,
+          "likes": -1,
+          "comments": 0
         }
       ],
       "frozen": false,
@@ -104,7 +110,7 @@
         "er": null,
         "vs_baseline": null,
         "cost_per_eng": null,
-        "cost_per_view": 59.88943488943489
+        "cost_per_view": 59.83430500153421
       },
       "analysis": {
         "d3": {
@@ -118,7 +124,7 @@
           "analyzed_at": "2026-11-24T14:10:43.127393+09:00"
         }
       },
-      "last_written_reaction": "조회 3,256 · 좋아요 비공개 · 댓글 0 (D+29)"
+      "last_written_reaction": "조회 3,259 · 좋아요 비공개 · 댓글 0 (D+29)"
     },
     {
       "notion_row_id": "ba639eba-97ed-83f7-90e8-819e66fcdd74",
@@ -263,7 +269,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 46,
+      "days_since_post": 47,
       "computed": {
         "er": 0.05694796954314721,
         "vs_baseline": 0.6281714785651793,

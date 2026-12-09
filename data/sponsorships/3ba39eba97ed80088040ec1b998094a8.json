@@ -135,7 +135,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 117,
+      "days_since_post": 118,
       "computed": {
         "er": 0.027486187845303867,
         "vs_baseline": 0.5392953929539296,
@@ -580,7 +580,7 @@
         "captured_at": "2026-09-21T08:05:01.479098+09:00"
       },
       "frozen": true,
-      "days_since_post": 109,
+      "days_since_post": 110,
       "computed": {
         "er": 0.039640883977900554,
         "vs_baseline": 0.7777777777777778,
