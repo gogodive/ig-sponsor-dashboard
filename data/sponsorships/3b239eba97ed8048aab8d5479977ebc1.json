@@ -134,7 +134,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 51,
+      "days_since_post": 52,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -312,7 +312,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 93,
+      "days_since_post": 94,
       "computed": {
         "er": null,
         "vs_baseline": null,

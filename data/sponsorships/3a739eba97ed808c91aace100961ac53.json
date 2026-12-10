@@ -25,16 +25,16 @@
       "first_seen": "2026-12-04",
       "posted_at": "2026-12-01T06:49:21.000Z",
       "permalink": "https://www.instagram.com/p/DgZX7ABkgrr/",
-      "thumbnail": "https://instagram.fktw1-1.fna.fbcdn.net/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=p7attfbogiIQ7kNvwFX3g1A&_nc_oc=AdqX9bNWEaOELaao_kNvbEB2UORiw0bfgFxdWCErzTGhrGVhC471H0OaWbg4xRVxpn0&_nc_zt=23&_nc_ht=instagram.fktw1-1.fna&_nc_gid=8P7g-JHHIr3xjPMHHTY65g&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVCiUEAAAA&oh=00_AQUmwWeKFYrAH8gpeydSQdSAIf7ImtjIGU0coNj_PHeTsw&oe=6B1ECA09",
+      "thumbnail": "https://instagram.fwaw7-1.fna.fbcdn.net/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=p7attfbogiIQ7kNvwGPFLeT&_nc_oc=AdrRHRf5DQ0BKKW7F4cAb7EKqY8BmRD56KypaFg5_49UwCes-D8bH1sos5VbHrmWFtU&_nc_zt=23&_nc_ht=instagram.fwaw7-1.fna&_nc_gid=Ca3dXL3ECYFmv2XlDQ1zSg&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQU11hUU4N3ZxAleoqI2J6cLqzUEasNQ4FGHpYwhM8BPqw&oe=6B2053C9",
       "caption": "프리다이빙 연습하는 날🤿🫧\n새 수영복이랑 수모 사서 호기롭게 입장했는데 ..!!!\n잠수풀 추워서 결국 수트입었어요ㅠ ㅎㅎ\n\n확실히 수영복보다는 몸을 잡아주고 안정적인 느낌이 있었지만 약간 답답한 느낌도 들더라구용? 그런거보면 여전히 잠수의 세계에 익숙해지는 중!!!그래도 이퀄은 잘돼서 그나마 다행이랄까🥹\n\n갈때마다 항상 잘챙겨주시는 @gogodive 고고다이브 강사님도 짱 👍🏻내년에는 진짜 자격증 따서 바다투어 가보자 ...!🌊 \n\n.\n.\n#프리다이빙 #프리다이빙강습 #고고다이브 #잠수풀 #프다",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "i_myme97",
       "metrics": {
-        "likes": 399,
+        "likes": 402,
         "comments": 35
       },
-      "metrics_updated_at": "2026-12-09T14:23:36.064867+09:00",
+      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
       "history": [
         {
           "d": "2026-12-04",
@@ -71,20 +71,26 @@
           "views": null,
           "likes": 399,
           "comments": 35
+        },
+        {
+          "d": "2026-12-10",
+          "views": null,
+          "likes": 402,
+          "comments": 35
         }
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 745.0,
+        "eng_median": 546.0,
         "n": 12,
-        "captured_at": "2026-12-09T14:23:36.064867+09:00"
+        "captured_at": "2026-12-10T18:16:09.521133+09:00"
       },
       "frozen": false,
-      "days_since_post": 7,
+      "days_since_post": 9,
       "computed": {
-        "er": 0.016184971098265895,
-        "vs_baseline": 0.5825503355704698,
-        "cost_per_eng": 599.0783410138249,
+        "er": 0.01626046511627907,
+        "vs_baseline": 0.8003663003663004,
+        "cost_per_eng": 594.9656750572083,
         "cost_per_view": null
       },
       "analysis": {
@@ -94,7 +100,7 @@
           "analyzed_at": "2026-12-04T19:33:25.404142+09:00"
         }
       },
-      "last_written_reaction": "좋아요 399 · 댓글 35 · ER 1.6% · 평소대비 0.6x (D+7)"
+      "last_written_reaction": "좋아요 402 · 댓글 35 · ER 1.6% · 평소대비 0.8x (D+9)"
     },
     {
       "notion_row_id": "40239eba-97ed-80d3-9a8b-c7c6c46cd763",
@@ -233,9 +239,9 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 48,
+      "days_since_post": 49,
       "computed": {
-        "er": 0.0057430542606749955,
+        "er": 0.005730232558139535,
         "vs_baseline": null,
         "cost_per_eng": 1688.3116883116884,
         "cost_per_view": 31.265031265031265
@@ -265,7 +271,7 @@
       "first_seen": "2026-10-09",
       "posted_at": "2026-10-06T10:34:26.000Z",
       "permalink": "https://www.instagram.com/p/DeJlKjwgZjr/",
-      "thumbnail": "https://instagram.fgrq1-2.fna.fbcdn.net/v/t51.82787-15/836959248_18118236164064969_8545745966393025265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTg4NzcwMzExMjYwNjE3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzM5OC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=z1LgeciU0-kQ7kNvwFWO2Zq&_nc_oc=Ado5m1rXCawaaFSPYl-4T9Hp9r6DVvyTKi2VUOH5fG7jTbWNgA-R2Tw7y9CoNxE5RbI&_nc_zt=23&_nc_ht=instagram.fgrq1-2.fna&_nc_gid=LgFv0mwNMJxKdnnwC6Bvbw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQW0CUL_sC49Ab2KjHu82TYdb3KJrxRg71CxrZixd95MUQ&oe=6B15B537",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/836959248_18118236164064969_8545745966393025265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTg4NzcwMzExMjYwNjE3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzM5OC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=gEq7ZEumOLsQ7kNvwE-4Xmv&_nc_oc=AdqWwkV2WN5npZXtvAvPFq3K735BSdvQG6JWdylTNUCdwBb0uXeQ00gmsXmhFnEPULs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=xbOswn7wuqy7Tf9KhO1Ivw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXTrS2G41TN_Ro-nRausIpPv1wQemsBOTQE0A4gQ13_qg&oe=6B204137",
       "caption": "여러분 저 프리다이빙 시작했어요!🤿\n제가 MBTI 중 N 성향이 강한사람이라..ㅋㅋㅋ 잠수병이나 블랙아웃등 별별 상황만 상상하다 무서워서 못했었는데 ⭐️극복성공⭐️\n\n저는 @gogodive 고고다이브에서 강습받았는데 전문적이기도 하고 업체가 커서 저를 믿고 맡겼숨다...😂 어푸푸한 잠수실력이지만 촬영도 잘해주시는 우리 서면풀장 강사님 최고✨ 덕분에 이퀄라이징 호흡법도 성공해서 자신감 붙음ㅎㅎ \n\n아직 5m풀도 버겁지만 딥풀까지 가야하는나,,,,그날까지 숨참고 럽다이브 해볼게용,,💙\n\n.\n.\n#고고다이브 #프리다이빙 #프리다이빙강습 ",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -458,9 +464,9 @@
         "captured_at": "2026-11-06T10:25:50.159721+09:00"
       },
       "frozen": true,
-      "days_since_post": 63,
+      "days_since_post": 64,
       "computed": {
-        "er": 0.010814842438933433,
+        "er": 0.010790697674418604,
         "vs_baseline": 0.38385175380542685,
         "cost_per_eng": 896.551724137931,
         "cost_per_view": null
@@ -484,6 +490,6 @@
     "account_unavailable": false
   },
   "child_db_id": "59a39eba-97ed-82c9-b929-81702493a41b",
-  "followers": 26815,
-  "last_written_score": 48
+  "followers": 26875,
+  "last_written_score": 59
 }

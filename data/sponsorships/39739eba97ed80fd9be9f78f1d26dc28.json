@@ -25,7 +25,7 @@
       "first_seen": "2026-11-10",
       "posted_at": "2026-11-09T05:59:59.000Z",
       "permalink": "https://www.instagram.com/p/Dfgod6Ry3Zg/",
-      "thumbnail": "https://instagram.fsjp1-1.fna.fbcdn.net/v/t51.82787-15/894034047_1085728804292918_6342493521689160004_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjM5NjA0NDE3MDA2NTUwNDEwODU3Mjg3OTc2MjYyNTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=ahe1Uozc7jgQ7kNvwHNAyp4&_nc_oc=Adpjr-DcCJbb1kSe2PXMieY1b6y9PJj5Flo2ktVAri76m7MqD3N9-bT1bgpFAWNUf9I&_nc_zt=23&_nc_ht=instagram.fsjp1-1.fna&_nc_gid=QES-k1o252eK6J_5lmzSww&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVDCUEAAAA&oh=00_AQWhIHEwZVhrlYNEtZgpTSTHXi18zJKKB0LO259B67zFlA&oe=6B1EBA3C",
+      "thumbnail": "https://scontent-gmp1-1.cdninstagram.com/v/t51.82787-15/894034047_1085728804292918_6342493521689160004_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNjM5NjA0NDE3MDA2NTUwNDEwODU3Mjg3OTc2MjYyNTI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=Jolky8sYXnMQ7kNvwGmm5zA&_nc_oc=AdpTfPWdhMrpTB70A-U-q-e2IhCeOM9NrzUqCI0uSDhVWTCc1pwRuBfEMXidkO6521M&_nc_zt=23&_nc_ht=scontent-gmp1-1.cdninstagram.com&_nc_gid=6RCD2jUdLpQHkdvMip0FYQ&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUMJQQAAAA&oh=00_AQWhyKvAzTyE4aOXSaJsf1Q542zwFJAVG0Y21GxydPBX_g&oe=6B2043FC",
       "caption": "#고고다이브 #프리다이빙 #프리다이빙강습 #freediving @gogodive",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -104,8 +104,8 @@
           "comments": 0
         }
       ],
-      "frozen": false,
-      "days_since_post": 29,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -122,9 +122,11 @@
           "one_liner": "조회당 148원 고비용에 댓글 0건, 좋아요 비공개(-1)로 참여 지표 산출 불가, 평소대비 데이터 없어 비교 보류",
           "days": 14,
           "analyzed_at": "2026-11-24T14:10:43.127393+09:00"
-        }
+        },
+        "final_verdict": "30일 확정 조회수 3,259회로 팔로워(6,304명) 대비 약 52% 수준에 도달했지만 댓글이 0건이고 좋아요는 비공개(-1)라 실제 반응을 확인할 수 없어, 노출 외의 성과 근거가 부족합니다. 상품 가액 390,000원 기준 조회 1회당 비용은 약 120원으로 제시된 59.8원(원가 기준으로 추정)의 두 배에 달하며, 평소 대비 배수도 없어 이 계정의 일반 게시물보다 나았는지 판단할 수 없습니다. 비용 대비 가치는 낮은 편으로 보이며, 재협찬 전에 좋아요 수치와 평소 성과 데이터를 먼저 확보할 것을 권장합니다.",
+        "final_at": "2026-12-10T18:16:09.521133+09:00"
       },
-      "last_written_reaction": "조회 3,259 · 좋아요 비공개 · 댓글 0 (D+29)"
+      "last_written_reaction": "조회 3,259 · 좋아요 비공개 · 댓글 0 (확정)"
     },
     {
       "notion_row_id": "ba639eba-97ed-83f7-90e8-819e66fcdd74",
@@ -269,7 +271,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 47,
+      "days_since_post": 48,
       "computed": {
         "er": 0.05694796954314721,
         "vs_baseline": 0.6281714785651793,
