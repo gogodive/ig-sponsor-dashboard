@@ -25,16 +25,16 @@
       "first_seen": "2026-12-04",
       "posted_at": "2026-12-01T06:49:21.000Z",
       "permalink": "https://www.instagram.com/p/DgZX7ABkgrr/",
-      "thumbnail": "https://instagram.fwaw7-1.fna.fbcdn.net/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=p7attfbogiIQ7kNvwGPFLeT&_nc_oc=AdrRHRf5DQ0BKKW7F4cAb7EKqY8BmRD56KypaFg5_49UwCes-D8bH1sos5VbHrmWFtU&_nc_zt=23&_nc_ht=instagram.fwaw7-1.fna&_nc_gid=Ca3dXL3ECYFmv2XlDQ1zSg&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQU11hUU4N3ZxAleoqI2J6cLqzUEasNQ4FGHpYwhM8BPqw&oe=6B2053C9",
+      "thumbnail": "https://instagram.fcps4-1.fna.fbcdn.net/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=p7attfbogiIQ7kNvwG7kZwa&_nc_oc=AdpCiDkBjIyue0SkjHZmLzzpbKvbj3fUBlEnZLPiX_-XIA7EyuDGXNdnPaYCss84pEpWdbuL_KShHVzh46qrEEEx&_nc_zt=23&_nc_ht=instagram.fcps4-1.fna&_nc_gid=5wa5bgSvoK1ANklz_eqT9w&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUKJQQAAAA&oh=00_AQUIzz2qkb2HEuU49B3yOqi_C3z7IKYXChke-S__adCUEA&oe=6B21A549",
       "caption": "프리다이빙 연습하는 날🤿🫧\n새 수영복이랑 수모 사서 호기롭게 입장했는데 ..!!!\n잠수풀 추워서 결국 수트입었어요ㅠ ㅎㅎ\n\n확실히 수영복보다는 몸을 잡아주고 안정적인 느낌이 있었지만 약간 답답한 느낌도 들더라구용? 그런거보면 여전히 잠수의 세계에 익숙해지는 중!!!그래도 이퀄은 잘돼서 그나마 다행이랄까🥹\n\n갈때마다 항상 잘챙겨주시는 @gogodive 고고다이브 강사님도 짱 👍🏻내년에는 진짜 자격증 따서 바다투어 가보자 ...!🌊 \n\n.\n.\n#프리다이빙 #프리다이빙강습 #고고다이브 #잠수풀 #프다",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "i_myme97",
       "metrics": {
-        "likes": 402,
+        "likes": 406,
         "comments": 35
       },
-      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
+      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
       "history": [
         {
           "d": "2026-12-04",
@@ -77,20 +77,26 @@
           "views": null,
           "likes": 402,
           "comments": 35
+        },
+        {
+          "d": "2026-12-11",
+          "views": null,
+          "likes": 406,
+          "comments": 35
         }
       ],
       "baseline": {
         "views_median": null,
         "eng_median": 546.0,
         "n": 12,
-        "captured_at": "2026-12-10T18:16:09.521133+09:00"
+        "captured_at": "2026-12-11T19:48:41.684243+09:00"
       },
       "frozen": false,
-      "days_since_post": 9,
+      "days_since_post": 10,
       "computed": {
-        "er": 0.01626046511627907,
-        "vs_baseline": 0.8003663003663004,
-        "cost_per_eng": 594.9656750572083,
+        "er": 0.016409302325581396,
+        "vs_baseline": 0.8076923076923077,
+        "cost_per_eng": 589.5691609977324,
         "cost_per_view": null
       },
       "analysis": {
@@ -100,7 +106,7 @@
           "analyzed_at": "2026-12-04T19:33:25.404142+09:00"
         }
       },
-      "last_written_reaction": "좋아요 402 · 댓글 35 · ER 1.6% · 평소대비 0.8x (D+9)"
+      "last_written_reaction": "좋아요 406 · 댓글 35 · ER 1.6% · 평소대비 0.8x (D+10)"
     },
     {
       "notion_row_id": "40239eba-97ed-80d3-9a8b-c7c6c46cd763",
@@ -239,7 +245,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 49,
+      "days_since_post": 51,
       "computed": {
         "er": 0.005730232558139535,
         "vs_baseline": null,
@@ -464,7 +470,7 @@
         "captured_at": "2026-11-06T10:25:50.159721+09:00"
       },
       "frozen": true,
-      "days_since_post": 64,
+      "days_since_post": 66,
       "computed": {
         "er": 0.010790697674418604,
         "vs_baseline": 0.38385175380542685,
@@ -491,5 +497,5 @@
   },
   "child_db_id": "59a39eba-97ed-82c9-b929-81702493a41b",
   "followers": 26875,
-  "last_written_score": 59
+  "last_written_score": 60
 }

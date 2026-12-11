@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 10,
+      "days_since_post": 11,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -40,7 +40,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-26",
       "frozen": false,
-      "days_since_post": 15,
+      "days_since_post": 16,
       "computed": {
         "er": 0.08914728682170543,
         "vs_baseline": null,
@@ -49,17 +49,17 @@
       },
       "posted_at": "2026-11-25T08:18:16.000Z",
       "permalink": "https://www.instagram.com/p/DgKEztIv511/",
-      "thumbnail": "https://instagram.fktw1-1.fna.fbcdn.net/v/t51.82787-15/932152693_18267996085307598_1197136506471558926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODA2MTE2MTIzNTU4NjQyMTE4MjY3OTk2MDc5MzA3NTk4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=8zZdxq0yI_AQ7kNvwE3Gxtj&_nc_oc=Ado0GpOYMDmAAFrNgG8qRrxhu6djRMSgBn6fcXn_QNzvLBYTmgX-boH1RsG6ZgoGQG4&_nc_zt=23&_nc_ht=instagram.fktw1-1.fna&_nc_gid=lkjshMr_ZtzInOIb_tVzsw&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQWCmqnxg7bny70sLeGDtSSHpJ_aq3VzlaiC6MEV9n-89w&oe=6B205B07",
+      "thumbnail": "https://scontent-lga3-2.cdninstagram.com/v/t51.82787-15/932152693_18267996085307598_1197136506471558926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODA2MTE2MTIzNTU4NjQyMTE4MjY3OTk2MDc5MzA3NTk4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy5fSyJ9&_nc_ohc=8zZdxq0yI_AQ7kNvwHUwOVg&_nc_oc=AdoDMo7OCX-5GLkakbXQpaYlB6q1YdhhoZgU7wS_BS9lA9RX6buYqCWJ-gASvm9z7Pj6kB6495xy_mSqK8L_-af6&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=v0FCaToKWYiKT3CMxBHLvw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUEJQQAAAA&oh=00_AQXPUr4gbz4EVW9ly4FIa-PBNzaX3CL7YS31duVPx62QUQ&oe=6B21AC87",
       "caption": "🐳 고고다이브 프리다이빙 초급 1강 후기\n\n호흡법부터 이퀄라이징까지 이론으로 머리에 입력하고, 스태틱·FIM·DYN·CWT까지 실전으로 몸에 입력하기!\n\n첫 스태틱 기록은 2분! ⏱️ \n패디 기준 1분 30초는 넘겼으니 굿\n\n@gogodive 강사님들의 꼼꼼한 영상·사진 피드백 덕분에 혼자서는 몰랐던 자세와 습관까지 체크할 수 있었다.\n\n장비도 든든하게 세팅 완료!\n@intotheblue_store 에서 판매하는\n#고고젤로마스크\n스노클, #리버티핀 모두 착용감이 편안해서 물속에서도 아주 만족스러웠다 💙\n\n#고고서포터즈 #고고다이브 ",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "greenray_1986",
       "metrics": {
-        "views": 1436,
+        "views": 1437,
         "likes": 21,
         "comments": 2
       },
-      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
+      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -114,6 +114,12 @@
           "views": 1436,
           "likes": 21,
           "comments": 2
+        },
+        {
+          "d": "2026-12-11",
+          "views": 1437,
+          "likes": 21,
+          "comments": 2
         }
       ],
       "analysis": {
@@ -128,7 +134,7 @@
           "analyzed_at": "2026-12-10T18:16:09.521133+09:00"
         }
       },
-      "last_written_reaction": "조회 1,436 · 좋아요 21 · 댓글 2 · ER 8.9% (D+15)"
+      "last_written_reaction": "조회 1,437 · 좋아요 21 · 댓글 2 · ER 8.9% (D+16)"
     },
     {
       "notion_row_id": "42239eba-97ed-8131-951a-ecc957552394",
@@ -138,7 +144,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 22,
+      "days_since_post": 23,
       "computed": {
         "er": 0.23255813953488372,
         "vs_baseline": 1.0169491525423728,
@@ -147,7 +153,7 @@
       },
       "posted_at": "2026-11-17T14:09:06.000Z",
       "permalink": "https://www.instagram.com/p/Df2HHlPj_aM/",
-      "thumbnail": "https://scontent-muc2-1.cdninstagram.com/v/t51.82787-15/912408279_18267196897307598_1653075609927680891_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjQzNTc0MTY2ODQ2MDk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=jMZw6V7cl1QQ7kNvwFPWRr7&_nc_oc=AdrB_qkOaNuHeHT8FymA45POLNohjtxY3z7fCZhOUnuDkhD3uy7hmvAKO51hWUCdCYQ&_nc_zt=23&_nc_ht=scontent-muc2-1.cdninstagram.com&_nc_gid=PUPG6LzXedLgL-36sHKB1w&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQWBDJmDh4Ze967gAPF_zOWW7UcnoDsixkEjG_wzTH_8ow&oe=6B20362A",
+      "thumbnail": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/912408279_18267196897307598_1653075609927680891_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjQzNTc0MTY2ODQ2MDk1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=jMZw6V7cl1QQ7kNvwEv18wk&_nc_oc=Adr-ZBLu-JS60yQBRgXAPa8GM4-LFWm6TS1nMnRH7ql2Li-08QsItq07TAV7YYew_JM&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=XaF1MMKx3JeHHmPXnpy_zA&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQUfcSQcH1myBLtcaeZaCwj35ZeIkVJfeip_Ntim6kOA1g&oe=6B21BFEA",
       "caption": "🐬드디어 시작된 고고다이브 초급 1강!\n\n프리다이빙의 기본인 호흡법과 발살바·프렌젤 이퀄라이징까지 차근차근 배웠다.\n\n이후 스태틱, 라인잡고 하강하는 FIM, 수평잠영 DYN, 덕다이빙을 활용한 CWT까지 실습 \n\n스태틱 패디 기준 1분 30초니까 스태틱은 무난하게 통과할듯🫠🫠\n\n@gogodive 강사님들이 영상과 사진으로 자세를 꼼꼼하게 피드백해 주셔서 내가 어떤 부분을 고쳐야 하는지도 확실히 알 수 있었다!\n\n그리고 @intotheblue_store 마스크, 스노클, 핀까지 장착 완료! 물속에서도 편안해서 장비 탓은 못 하겠고 ",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -156,7 +162,7 @@
         "likes": 57,
         "comments": 3
       },
-      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
+      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -208,6 +214,12 @@
         },
         {
           "d": "2026-12-10",
+          "views": null,
+          "likes": 57,
+          "comments": 3
+        },
+        {
+          "d": "2026-12-11",
           "views": null,
           "likes": 57,
           "comments": 3
@@ -231,7 +243,7 @@
           "analyzed_at": "2026-12-02T18:36:33.488750+09:00"
         }
       },
-      "last_written_reaction": "좋아요 57 · 댓글 3 · ER 23.3% · 평소대비 1.0x (D+22)"
+      "last_written_reaction": "좋아요 57 · 댓글 3 · ER 23.3% · 평소대비 1.0x (D+23)"
     },
     {
       "notion_row_id": "42239eba-97ed-81e0-a393-d0050e4b78bc",
@@ -241,7 +253,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": false,
-      "days_since_post": 20,
+      "days_since_post": 21,
       "computed": {
         "er": 0.375968992248062,
         "vs_baseline": 1.6440677966101696,
@@ -250,7 +262,7 @@
       },
       "posted_at": "2026-11-19T12:53:31.000Z",
       "permalink": "https://www.instagram.com/p/Df7IDrQDyAj/",
-      "thumbnail": "https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/917404983_18267384736307598_7005813592745372420_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzg1Mjg1OTk4NzI4MzI0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=wNAU5k0BrlYQ7kNvwEGv0QC&_nc_oc=AdrK-iqYWhPyp2AcUp8cUV3M079q3PiPW3mQLAK4sgyFaSL9inpsNDoJen-Kmd5bBMQwY_W0fn8Ih5cuCjGfvb8a&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_gid=vrXvaMke6yrMvOU0ZYFPTg&_nc_ss=70389&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQV-i8_d6jiLMYpdUmui4YaMTbu7D5AR8i7wQfJKgAnSQg&oe=6B2053C2",
+      "thumbnail": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/917404983_18267384736307598_7005813592745372420_n.webp?_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzg1Mjg1OTk4NzI4MzI0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=wNAU5k0BrlYQ7kNvwEOlJpG&_nc_oc=AdqO8BxaWsXFbl4khPcmdvJ4IS-GUwXvv6ppsHypHtIbtf2LupbRT3664n9Bpw5tJBUNKAXzo39tmJQv6f7JTA-U&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=U9jVTKmQeN8eB-q4K7-IIA&_nc_ss=70b8c&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQVUTFjTmut_TDxyEd4X_8j787B7Yejc8QeQE_6eZK7K9w&oe=6B21A542",
       "caption": "#고고서포터즈 풀착장 리뷰 🤿💙\n\n@gogodive 와 @intotheblue_store 의 \n#고고다이브 장비를 직접 착용하고 풀장 다녀왔어요!\n\n오로라가 예쁜 #고고젤로마스크\n돌돌 말아 챙기기 좋은 #고고롤업스노클 덕분에\n시야는 넓고 수면 호흡은 정말 편안했어요\n\n발목 무리 없이 부드럽게 뻗어나가는 \n#고고리버티핀 은 가볍고 추진력이 좋아서 \n레인 왕복할 때도 피로감이 훨씬 덜했어요 🧜‍♀️✨\n\n연습 끝난 뒤엔 넉넉한 \n고고메쉬백 에 장비 툭툭 털어 넣고, \n고고후드티 쓱 걸쳐주면 집 갈 준비 완료!\n\n실내 풀장부터 바다까지 \n",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -259,7 +271,7 @@
         "likes": 93,
         "comments": 4
       },
-      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
+      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -311,6 +323,12 @@
         },
         {
           "d": "2026-12-10",
+          "views": null,
+          "likes": 93,
+          "comments": 4
+        },
+        {
+          "d": "2026-12-11",
           "views": null,
           "likes": 93,
           "comments": 4
@@ -334,7 +352,7 @@
           "analyzed_at": "2026-12-04T05:55:16.316329+09:00"
         }
       },
-      "last_written_reaction": "좋아요 93 · 댓글 4 · ER 37.6% · 평소대비 1.6x (D+20)"
+      "last_written_reaction": "좋아요 93 · 댓글 4 · ER 37.6% · 평소대비 1.6x (D+21)"
     },
     {
       "notion_row_id": "2b239eba-97ed-8351-86d5-811d6d903845",
@@ -344,7 +362,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-18",
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": 0.09689922480620156,
         "vs_baseline": 0.423728813559322,
@@ -353,7 +371,7 @@
       },
       "posted_at": "2026-11-10T14:41:30.000Z",
       "permalink": "https://www.instagram.com/p/DfkJQyxDy4M/",
-      "thumbnail": "https://scontent-dus1-1.cdninstagram.com/v/t51.82787-15/902592002_18266266840307598_6531228760323187285_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNzM3Nzk4MTM2MDg1MDYxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=JmSjc9CS77gQ7kNvwE1C96j&_nc_oc=AdpihQAWGwWsRuEesChTYTL7MjQGg2vl302na5T00nLFd_xMQ5ZSK3BzGDeqpxIGhqE&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_gid=ZP1ieLPMcb0pg4AU63nYEw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXzhMbdK1ZRT8rzlugMYkzDqYsBT-pBPz-gEZari8P2Pg&oe=6B202E64",
+      "thumbnail": "https://scontent-mia3-3.cdninstagram.com/v/t51.82787-15/902592002_18266266840307598_6531228760323187285_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNzM3Nzk4MTM2MDg1MDYxOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy5BSCJ9&_nc_ohc=JmSjc9CS77gQ7kNvwG4SG9n&_nc_oc=Adq_s0vXsaQRKZXiOJWg76WHwtAUIJI1TDu8juYQegGEO1q1pmsNi0qCdQHwyd-KPyk&_nc_zt=23&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_gid=rsTIsVNYHPxNbrXVMp9fqg&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQU4WGf4VrQg-r9m67aIhRrQbtmBqdBJI1NJnYBEJOio8g&oe=6B21B824",
       "caption": "현 시점 가장 쿨한 다이버 되는법 알려준다 . .. 그건 바로 고고다이버가 되는 것이다. . . \n\n[고고서포터즈 3기 서포터즈 키트 언박싱]\n\n✔️고고 젤로 마스크 \n영롱한 오로라 프레임에 넓은 시야각\n\n✔️고고 롤업 스노클\n말랑해서 편안하고 간편하게 롤업 가능\n\n✔️고고 메쉬백 & 리버티 핀\n물빠짐 걱정 없는 메쉬백과 가볍고 튼튼한 롱핀!\n\n✔️고고 후드티&반팔티\n수영장 갈 땐 언제나, 부드럽고 편안한 수영장룩\n\n✔️고고다이브 웰컴키트\n고고다이버만을 위한 수모, 네임텍, 스티커, 지비츠, 수건까지! \n\n사진 속 장비들은 @int",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -362,7 +380,7 @@
         "likes": 25,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-10T18:16:09.521133+09:00",
+      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -417,6 +435,12 @@
           "views": null,
           "likes": 25,
           "comments": 0
+        },
+        {
+          "d": "2026-12-11",
+          "views": null,
+          "likes": 25,
+          "comments": 0
         }
       ],
       "baseline": {
@@ -432,7 +456,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "좋아요 25 · 댓글 0 · ER 9.7% · 평소대비 0.4x (D+29)"
+      "last_written_reaction": "좋아요 25 · 댓글 0 · ER 9.7% · 평소대비 0.4x (D+30)"
     }
   ],
   "flags": {
