@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-17",
       "frozen": false,
-      "days_since_post": 27,
+      "days_since_post": 28,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-13T13:53:24.000Z",
       "permalink": "https://www.instagram.com/p/DfrxprRT4Jm/",
-      "thumbnail": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=LE-28pld4PgQ7kNvwGf426z&_nc_oc=AdoMKt0eTN5DjeiEp3NhPwgcPgdIljpfohGqzQbAz9aT6PZ18fEXS86EcMqMVCVExJ8&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=cOIiT854hlOTWh0hDbBIGA&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUOJQQAAAA&oh=00_AQXvmyKH2ZJtha2Ltt5uWma1kE7DHPkfY3RMCKS_cflc3A&oe=6B21A79C",
+      "thumbnail": "https://instagram.fric1-2.fna.fbcdn.net/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=J4RSMwU6f5gQ7kNvwEOaOqn&_nc_oc=AdoD8UdeLbFQvvSaH9vzZYnDVbFPa5hq7GxRqcIQDRZZxFs7_I7lBqUSP-g9PTTaAYXaSI4Y3lQO_C71anNWtXNY&_nc_zt=23&_nc_ht=instagram.fric1-2.fna&_nc_gid=Ra6IO-Eak7Gje0vowWwPFg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUGzhwQy90xUyUjwtn1pC-nQUhF1vWlKtWdSG8f_llLSQ&oe=6B22F91C",
       "caption": "#고고다이브 PADI 자격증 준비하기\n🦦🦦🦦🦦릴스로도 낋야왔어여\n-\n무제한코칭반만 믿고있는 나..\n#프리다이빙 #프리다이빙후기 \n#고고다이브강습",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -43,7 +43,7 @@
         "likes": -1,
         "comments": 2
       },
-      "metrics_updated_at": "2026-12-11T19:48:41.684243+09:00",
+      "metrics_updated_at": "2026-12-12T19:54:17.611336+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -110,6 +110,12 @@
           "views": 1407,
           "likes": -1,
           "comments": 2
+        },
+        {
+          "d": "2026-12-12",
+          "views": 1407,
+          "likes": -1,
+          "comments": 2
         }
       ],
       "analysis": {
@@ -119,7 +125,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 1,407 · 좋아요 비공개 · 댓글 2 (D+27)"
+      "last_written_reaction": "조회 1,407 · 좋아요 비공개 · 댓글 2 (D+28)"
     },
     {
       "notion_row_id": "1f539eba-97ed-8396-a0d5-011122534761",
@@ -203,7 +209,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 43,
+      "days_since_post": 44,
       "computed": {
         "er": null,
         "vs_baseline": null,

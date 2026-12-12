@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-10-07",
       "first_seen": "2026-10-17",
       "frozen": true,
-      "days_since_post": 66,
+      "days_since_post": 67,
       "computed": {
         "er": 0.013745019920318725,
         "vs_baseline": null,
@@ -161,7 +161,7 @@
       "upload_date_notion": "2026-10-04",
       "first_seen": "2026-10-17",
       "frozen": true,
-      "days_since_post": 68,
+      "days_since_post": 69,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -421,7 +421,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 82,
+      "days_since_post": 83,
       "computed": {
         "er": null,
         "vs_baseline": null,
