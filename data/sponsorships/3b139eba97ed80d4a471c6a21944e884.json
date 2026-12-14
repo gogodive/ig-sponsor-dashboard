@@ -24,26 +24,26 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-17",
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": null,
         "vs_baseline": null,
         "cost_per_eng": null,
-        "cost_per_view": 138.59275053304904
+        "cost_per_view": 138.4943181818182
       },
       "posted_at": "2026-11-13T13:53:24.000Z",
       "permalink": "https://www.instagram.com/p/DfrxprRT4Jm/",
-      "thumbnail": "https://scontent-xxc1-1.cdninstagram.com/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=J4RSMwU6f5gQ7kNvwH0sdX0&_nc_oc=AdohA-gCkWc7EqMet2IkVCQujcbtj94tRINKc5pXOA8aZHVYT13sOfCld5SDdkIF4E0mXlM4wTKyub7dAI0vEsIo&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=t369v9i-7zMoKPlOGDenZQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQUWAjp27k4b63WEphFn5wasNuUHbWLZWq9IpDm3EsO_Kw&oe=6B244A9C",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=J4RSMwU6f5gQ7kNvwEi7Rmg&_nc_oc=AdqSWxbMKFQnhX6czPIK60h-BN-NQREd316ISvQzBzF96-DXKizAdYPQLYjE_UghUaU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=7kUDD3R0Lvur-Q1rknLaFg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWPQbyoYd0C1HpY5_IPbErnaDSjwnOiGBklEc37zpbhVQ&oe=6B259C1C",
       "caption": "#고고다이브 PADI 자격증 준비하기\n🦦🦦🦦🦦릴스로도 낋야왔어여\n-\n무제한코칭반만 믿고있는 나..\n#프리다이빙 #프리다이빙후기 \n#고고다이브강습",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "sj__s2",
       "metrics": {
-        "views": 1407,
+        "views": 1408,
         "likes": -1,
         "comments": 2
       },
-      "metrics_updated_at": "2026-12-13T18:00:06.240123+09:00",
+      "metrics_updated_at": "2026-12-14T18:24:39.420272+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -122,6 +122,12 @@
           "views": 1407,
           "likes": -1,
           "comments": 2
+        },
+        {
+          "d": "2026-12-14",
+          "views": 1408,
+          "likes": -1,
+          "comments": 2
         }
       ],
       "analysis": {
@@ -131,7 +137,7 @@
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
         }
       },
-      "last_written_reaction": "조회 1,407 · 좋아요 비공개 · 댓글 2 (D+29)"
+      "last_written_reaction": "조회 1,408 · 좋아요 비공개 · 댓글 2 (D+30)"
     },
     {
       "notion_row_id": "1f539eba-97ed-8396-a0d5-011122534761",
@@ -215,7 +221,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 45,
+      "days_since_post": 46,
       "computed": {
         "er": null,
         "vs_baseline": null,

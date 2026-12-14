@@ -25,17 +25,17 @@
       "first_seen": "2026-12-01",
       "posted_at": "2026-11-30T08:58:15.000Z",
       "permalink": "https://www.instagram.com/p/DgXBqt_zgJE/",
-      "thumbnail": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/937397199_18396329761224771_2479865299460049323_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwNjUyNDI0MTY5MTIwNDE4Mzk2MzI5NzU4MjI0Nzcx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=lbdaSqp6yX4Q7kNvwF7Z7WY&_nc_oc=Adr8iMbN0k3x6vGALiRqsfUOVD-6NGxIwpluo6XvobUSUqzrYwRZWVzIE_FgTDRbbnntdWtZvMi4LqqaPluKG2pk&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=7j3hExOe5NdI_mHSmaNCzw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWw0O6iiBD5XMlyjIa7tMiklxJFqXQ-n8WMS6-XlB9Xiw&oe=6B242523",
+      "thumbnail": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/937397199_18396329761224771_2479865299460049323_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwNjUyNDI0MTY5MTIwNDE4Mzk2MzI5NzU4MjI0Nzcx.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=lbdaSqp6yX4Q7kNvwFLJfGh&_nc_oc=AdpvO8oh5_FYTXp7gNoeg4i4UVnJDjkMnug1SBl_tbBbbFyE6TdT1tE5X4jA0UOpylzK0GfkNZdnox5yf83i55XG&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=FAnITtBlS_4hnW9xjYnVdA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQU2rHZUanjKr5Xt18tTIerey2VxpCkkz3DOMh3wHKuhMA&oe=6B2576A3",
       "caption": "않이 진짜 프리다이빙 외 않해????🦭🫧\n\n@gogodive \n\n #고고다이브 #프리다이빙 #프리다이빙강습",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "nar_ae__",
       "metrics": {
-        "views": 17824,
+        "views": 17877,
         "likes": -1,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-13T18:00:06.240123+09:00",
+      "metrics_updated_at": "2026-12-14T18:24:39.420272+09:00",
       "history": [
         {
           "d": "2026-12-01",
@@ -108,28 +108,39 @@
           "views": 17824,
           "likes": -1,
           "comments": 6
+        },
+        {
+          "d": "2026-12-14",
+          "views": 17877,
+          "likes": -1,
+          "comments": 6
         }
       ],
       "baseline": {
         "views_median": 15467,
         "eng_median": 512,
         "n": 9,
-        "captured_at": "2026-12-13T18:00:06.240123+09:00"
+        "captured_at": "2026-12-14T18:24:39.420272+09:00"
       },
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
         "er": null,
-        "vs_baseline": 1.1523889571345445,
+        "vs_baseline": 1.1558156074222539,
         "cost_per_eng": null,
-        "cost_per_view": 33.101436265709154
+        "cost_per_view": 33.00330033003301
       },
-      "last_written_reaction": "조회 17,824 · 좋아요 비공개 · 댓글 6 · 평소대비 1.2x (D+13)",
+      "last_written_reaction": "조회 17,877 · 좋아요 비공개 · 댓글 6 · 평소대비 1.2x (D+14)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 1.7만으로 평소 대비 1.09배 수준이며, 조회당 34원으로 비용 효율은 평범한 편",
           "days": 3,
           "analyzed_at": "2026-12-03T21:07:33.606822+09:00"
+        },
+        "d14": {
+          "one_liner": "조회는 평소대비 1.16배로 무난하나 조회당 33원이라 비용효율이 낮고, 댓글 6건으로 반응도 약함(좋아요 비공개)",
+          "days": 14,
+          "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
         }
       }
     }
@@ -142,5 +153,5 @@
   },
   "child_db_id": "f2e39eba-97ed-833d-b7d1-81faace0b949",
   "followers": 34375,
-  "last_written_score": 115
+  "last_written_score": 116
 }
