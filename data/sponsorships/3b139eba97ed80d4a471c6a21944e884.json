@@ -23,8 +23,8 @@
       "media_kind": "릴스",
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-17",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 32,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-13T13:53:24.000Z",
       "permalink": "https://www.instagram.com/p/DfrxprRT4Jm/",
-      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=J4RSMwU6f5gQ7kNvwEi7Rmg&_nc_oc=AdqSWxbMKFQnhX6czPIK60h-BN-NQREd316ISvQzBzF96-DXKizAdYPQLYjE_UghUaU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=7kUDD3R0Lvur-Q1rknLaFg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQWPQbyoYd0C1HpY5_IPbErnaDSjwnOiGBklEc37zpbhVQ&oe=6B259C1C",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/901641557_18642700003019502_6783909779923039036_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAyOTUzMjY1OTg1MTk1Mjc0MjE4NjQyNzAwMDAwMDE5NTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLl9BIn0%3D&_nc_ohc=ehd1sNXhOx4Q7kNvwHOIKSx&_nc_oc=Adot1bjQ0s_DV9zntxV8We86_kQ6D-vFbK7ICD3Y2WnS9h8lolB2YAEvYWzTFVy0EvU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=oUcVE0BuvKyqb_XC4t4Q-g&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVwYnho17GKN42AD8IFmk7cT7Y_7Tki_yXCLsvkUmOPfg&oe=6B2725DC",
       "caption": "#고고다이브 PADI 자격증 준비하기\n🦦🦦🦦🦦릴스로도 낋야왔어여\n-\n무제한코칭반만 믿고있는 나..\n#프리다이빙 #프리다이빙후기 \n#고고다이브강습",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -135,9 +135,11 @@
           "one_liner": "좋아요 비공개로 참여가 과소집계됐을 수 있으나 조회 1,404회·참여당 19.5만원으로 비용효율 매우 저조, 평소대비 데이터 없음",
           "days": 16,
           "analyzed_at": "2026-11-30T17:42:24.627100+09:00"
-        }
+        },
+        "final_verdict": "30일 확정 조회수는 1,408회로 팔로워(14,378명)의 약 10%에 그쳤고 댓글도 2개뿐이어서, 39만 원 상당의 협찬 비용에 비해 도달과 반응이 모두 낮아 비용 대비 가치는 부족했다고 판단됩니다. 조회 1회당 비용은 제시된 138.5원이지만, 이 게시물 하나에 비용 전액을 배정하면 약 277원으로 더 높아집니다. 좋아요는 -1로 표시되어 비공개(숨김) 처리된 것으로 보이고 평소대비 수치도 없어, 이 게시물이 계정 평소 성과보다 저조했는지는 확인할 수 없습니다.",
+        "final_at": "2026-12-16T00:18:40.137548+09:00"
       },
-      "last_written_reaction": "조회 1,408 · 좋아요 비공개 · 댓글 2 (D+30)"
+      "last_written_reaction": "조회 1,408 · 좋아요 비공개 · 댓글 2 (확정)"
     },
     {
       "notion_row_id": "1f539eba-97ed-8396-a0d5-011122534761",
@@ -148,7 +150,7 @@
       "first_seen": "2026-11-03",
       "posted_at": "2026-10-28T12:40:04.000Z",
       "permalink": "https://www.instagram.com/p/DfCdB-OEwNa/",
-      "thumbnail": "https://instagram.fmad19-2.fna.fbcdn.net/v/t51.82787-15/865373066_18637078120019502_2555092205822427890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNzkwMTE5NTIyMTYwMjQ2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkxNi5zZHIucmVndWxhcl9waG90by5DMy5CTX5VIn0%3D&_nc_ohc=fO8aKLG_ptEQ7kNvwE05we2&_nc_oc=AdrW7wl-CX_uo3NG8eXBOgoeo8eK0Fh92EBQ8T02oXwMWnlOzstqT4SinwHPUNYFOZ0&_nc_zt=23&_nc_ht=instagram.fmad19-2.fna&_nc_gid=QQg1pqUgmh0fdcJ5bxj0Gw&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU4ksFu4RLX4DmpJbOFF1KRN5rSqhiqJhXaY77Lb8y-Pg&oe=6B1D9676",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/865373066_18637078120019502_2555092205822427890_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNzkwMTE5NTIyMTYwMjQ2OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTkxNi5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=IrOFenPotQQQ7kNvwEhC8YJ&_nc_oc=AdpvhP3heDAX7PLpUtLLSiX5epHBCvZsCXxBUrDr4TQmWgz4yiBm5ah16mlHpm5FNoAzMysNUs58d3rjrullsEG5&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=GVfC8ICGUgrf1FmcvqjZyQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVtUQ3YqWfG9WC6WjuaFaWdS52Eq0TsSQm_nO_7A46FsQ&oe=6B274176",
       "caption": "황홀하자나..?\n30대되어서야 수영을 배우고 드디어 프리다이빙🩱🏊‍♂️\n첫 수업에서 이렇게 멋진 사진 건질일..\n-\n#고고다이브 초급1강수업 @gogodive \n4가지호흡법부터 STA(숨참기), FIM(라인잡고하강),\n덕다이빙,다이나믹다이빙 등\n수업시간동안 너무나 알차고 자세히 알려주셔서\n문제점을 바로바로 고치면서 연습할 수 있었어요!\n꼼꼼한 이지훈강사님 @diver.ez \n-\nSTA 첨부터 2분 넘기는 사람 드물다고 칭찬받아서\n재능있는줄 알았지만 바로 이퀄라이징에서 박살나기ㅠ\n무제한 코칭반이 있어서 다행히\n준비열심히하고 시험볼 수",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -221,7 +223,7 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 46,
+      "days_since_post": 48,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -252,5 +254,5 @@
     "account_unavailable": false
   },
   "child_db_id": "2f439eba-97ed-83e7-994c-019d6bc06728",
-  "followers": 14347
+  "followers": 14378
 }

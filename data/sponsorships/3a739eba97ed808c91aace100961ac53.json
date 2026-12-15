@@ -1,7 +1,7 @@
 {
   "page_id": "3a739eba-97ed-808c-91aa-ce100961ac53",
-  "row_title_raw": "i_myme97",
-  "status": "진행 중",
+  "row_title_raw": "seong2.da",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -13,7 +13,7 @@
   "product_value_krw": 780000,
   "delivery_date": "2026-07-22",
   "output_link_prop": null,
-  "username": "i_myme97",
+  "username": "seong2.da",
   "followers_notion": 22000,
   "posts": [
     {
@@ -25,16 +25,16 @@
       "first_seen": "2026-12-04",
       "posted_at": "2026-12-01T06:49:21.000Z",
       "permalink": "https://www.instagram.com/p/DgZX7ABkgrr/",
-      "thumbnail": "https://scontent-mia3-2.cdninstagram.com/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=DlztPQy0WnYQ7kNvwHayVbR&_nc_oc=AdoVCPu6Ce7LIfbkXJKMJnXBdrpyx-Eks0kciGYGjQdupmEnBvZlVOPta1fvjl8sYv4_R6HdsuLtieciv3W58nh_&_nc_zt=23&_nc_ht=scontent-mia3-2.cdninstagram.com&_nc_gid=8rWYAsPi70s5Sj8zK35sIA&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQUPZuOPx5nhV1hyXLEVCPu12z2GzCBin2lnLfu-ZV_fdA&oe=6B2599C9",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/940633143_18124192589064969_7279241169628346953_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM2NjM3ODA3MzgyMDU3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuSiJ9&_nc_ohc=K2LEenWPRZoQ7kNvwF1LD3f&_nc_oc=Adqd0DZoSSFejbwu79knun98rPewpeIAH9H_bN0-cnN4dIjGxxfIFNq3J_YSKXSF2co&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=qcexGFnBQFC1qlWxbLzUWQ&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQUJNXEYNWbHtoMU5Em9Bd6hhPNi1owan9O5wo0cTyms5g&oe=6B272389",
       "caption": "프리다이빙 연습하는 날🤿🫧\n새 수영복이랑 수모 사서 호기롭게 입장했는데 ..!!!\n잠수풀 추워서 결국 수트입었어요ㅠ ㅎㅎ\n\n확실히 수영복보다는 몸을 잡아주고 안정적인 느낌이 있었지만 약간 답답한 느낌도 들더라구용? 그런거보면 여전히 잠수의 세계에 익숙해지는 중!!!그래도 이퀄은 잘돼서 그나마 다행이랄까🥹\n\n갈때마다 항상 잘챙겨주시는 @gogodive 고고다이브 강사님도 짱 👍🏻내년에는 진짜 자격증 따서 바다투어 가보자 ...!🌊 \n\n.\n.\n#프리다이빙 #프리다이빙강습 #고고다이브 #잠수풀 #프다",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "seong2.da",
       "metrics": {
-        "likes": 408,
+        "likes": 412,
         "comments": 35
       },
-      "metrics_updated_at": "2026-12-14T18:24:39.420272+09:00",
+      "metrics_updated_at": "2026-12-16T00:18:40.137548+09:00",
       "history": [
         {
           "d": "2026-12-04",
@@ -89,20 +89,26 @@
           "views": null,
           "likes": 408,
           "comments": 35
+        },
+        {
+          "d": "2026-12-16",
+          "views": null,
+          "likes": 412,
+          "comments": 35
         }
       ],
       "baseline": {
         "views_median": null,
-        "eng_median": 546.0,
+        "eng_median": 839.0,
         "n": 12,
-        "captured_at": "2026-12-14T18:24:39.420272+09:00"
+        "captured_at": "2026-12-16T00:18:40.137548+09:00"
       },
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
-        "er": 0.016483720930232558,
-        "vs_baseline": 0.8113553113553114,
-        "cost_per_eng": 586.9074492099322,
+        "er": 0.016661696734754733,
+        "vs_baseline": 0.532777115613826,
+        "cost_per_eng": 581.65548098434,
         "cost_per_view": null
       },
       "analysis": {
@@ -110,9 +116,14 @@
           "one_liner": "평소대비 0.46x로 부진, 참여당 비용은 재계산 시 약 2,287원(표기 762원 확인 필요)으로 비효율적",
           "days": 3,
           "analyzed_at": "2026-12-04T19:33:25.404142+09:00"
+        },
+        "d14": {
+          "one_liner": "평소 대비 0.53배로 저조하고 가액 기준 참여당 약 1,745원(제공값 582원과 불일치, 확인 필요)으로 비용 효율 낮음",
+          "days": 14,
+          "analyzed_at": "2026-12-16T00:18:40.137548+09:00"
         }
       },
-      "last_written_reaction": "좋아요 408 · 댓글 35 · ER 1.6% · 평소대비 0.8x (D+13)"
+      "last_written_reaction": "좋아요 412 · 댓글 35 · ER 1.7% · 평소대비 0.5x (D+14)"
     },
     {
       "notion_row_id": "40239eba-97ed-80d3-9a8b-c7c6c46cd763",
@@ -251,9 +262,9 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 54,
+      "days_since_post": 55,
       "computed": {
-        "er": 0.005730232558139535,
+        "er": 0.0057402713582823915,
         "vs_baseline": null,
         "cost_per_eng": 1688.3116883116884,
         "cost_per_view": 31.265031265031265
@@ -283,11 +294,11 @@
       "first_seen": "2026-10-09",
       "posted_at": "2026-10-06T10:34:26.000Z",
       "permalink": "https://www.instagram.com/p/DeJlKjwgZjr/",
-      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/836959248_18118236164064969_8545745966393025265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTg4NzcwMzExMjYwNjE3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzM5OC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=gEq7ZEumOLsQ7kNvwE-4Xmv&_nc_oc=AdqWwkV2WN5npZXtvAvPFq3K735BSdvQG6JWdylTNUCdwBb0uXeQ00gmsXmhFnEPULs&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=xbOswn7wuqy7Tf9KhO1Ivw&_nc_ss=70789&_nc_ct=FQQlABUKLDwVCBUCJQQAAAA&oh=00_AQXTrS2G41TN_Ro-nRausIpPv1wQemsBOTQE0A4gQ13_qg&oe=6B204137",
+      "thumbnail": "https://scontent-hou1-1.cdninstagram.com/v/t51.82787-15/836959248_18118236164064969_8545745966393025265_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAwMTg4NzcwMzExMjYwNjE3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzM5OC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=WG5OFNyY9HUQ7kNvwG4GKfA&_nc_oc=AdqSk9ZrAWo-SOPzbim9P2McKJ8wgLhjAlOL0GP0ww0ySNF-F74oiKzqh8vTmEPqPA4&_nc_zt=23&_nc_ht=scontent-hou1-1.cdninstagram.com&_nc_gid=n_HdP1SJgoriMEFKZyw4Hg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQW9BcRJ_6VHEOnWA8VR9KJwp_eHS3VT3zxDyW07_vQBVA&oe=6B274937",
       "caption": "여러분 저 프리다이빙 시작했어요!🤿\n제가 MBTI 중 N 성향이 강한사람이라..ㅋㅋㅋ 잠수병이나 블랙아웃등 별별 상황만 상상하다 무서워서 못했었는데 ⭐️극복성공⭐️\n\n저는 @gogodive 고고다이브에서 강습받았는데 전문적이기도 하고 업체가 커서 저를 믿고 맡겼숨다...😂 어푸푸한 잠수실력이지만 촬영도 잘해주시는 우리 서면풀장 강사님 최고✨ 덕분에 이퀄라이징 호흡법도 성공해서 자신감 붙음ㅎㅎ \n\n아직 5m풀도 버겁지만 딥풀까지 가야하는나,,,,그날까지 숨참고 럽다이브 해볼게용,,💙\n\n.\n.\n#고고다이브 #프리다이빙 #프리다이빙강습 ",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
-      "owner_username": "i_myme97",
+      "owner_username": "seong2.da",
       "metrics": {
         "likes": 241,
         "comments": 49
@@ -476,9 +487,9 @@
         "captured_at": "2026-11-06T10:25:50.159721+09:00"
       },
       "frozen": true,
-      "days_since_post": 68,
+      "days_since_post": 70,
       "computed": {
-        "er": 0.010790697674418604,
+        "er": 0.010809601908453854,
         "vs_baseline": 0.38385175380542685,
         "cost_per_eng": 896.551724137931,
         "cost_per_view": null
@@ -502,6 +513,6 @@
     "account_unavailable": false
   },
   "child_db_id": "59a39eba-97ed-82c9-b929-81702493a41b",
-  "followers": 26875,
-  "last_written_score": 60
+  "followers": 26828,
+  "last_written_score": 46
 }
