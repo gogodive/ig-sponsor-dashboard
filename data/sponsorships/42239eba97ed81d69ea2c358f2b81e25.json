@@ -24,7 +24,7 @@
       "upload_date_notion": "2026-11-24",
       "first_seen": "2026-11-25",
       "frozen": false,
-      "days_since_post": 23,
+      "days_since_post": 24,
       "computed": {
         "er": 0.06282722513089005,
         "vs_baseline": 0.6477312088673364,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-23T12:27:26.000Z",
       "permalink": "https://www.instagram.com/p/DgFYBlPzNgU/",
-      "thumbnail": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=BwOWXu9s6ZcQ7kNvwGjOCxG&_nc_oc=Adoj1GU4PTVUAIH9UIAGZX6d6WehNKDagMc5hHR1AT50SZWN5w5AaLN0KXxIfPvfBDCfh6dd7zhBFcv6Dzxb6pbu&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=HQF9XU4kjLW7NFdEBQZ5-w&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQX6PhnSBEL-bZYpoLWQwSrle9uka2BG_97XWVm4bJKRiw&oe=6B2908BE",
+      "thumbnail": "https://scontent-phx1-1.cdninstagram.com/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFhQ1F0N2tIWG9XIn0%3D&_nc_ohc=PzbYiK4E-gUQ7kNvwHZRvhE&_nc_oc=AdpHkLaOODntNPdWlnNyw4yqvtUhewsud0_PiPLobSX8DrgL4znlu5gIkzjMQx1zpGM&_nc_zt=23&_nc_ht=scontent-phx1-1.cdninstagram.com&_nc_gid=CoutyQ8C-lShbU4-tkEYog&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQVQUbE-IE8y_yI8qGPLTKZEmF-JMwW3Y5WCgpJZDWEKiw&oe=6B2A5A3E",
       "caption": "🤿 고고다이브 서포터즈 3기 | 장비 체험 릴스 🌊\n\n이번에는 고고다이브에서 다양한 프리다이빙 장비를 직접 착용하고 체험했던 순간들을 영상으로 담아봤습니다! 😊\n\n🤍 고고 리버티 프리다이빙 롱핀\n일반 숏핀과는 또 다른 추진력을 느낄 수 있었던 롱핀!\n\n🥽 고고 젤로 오로라 마스크\n잠수풀에서 직접 착용하며 시야와 착용감을 경험해 봤습니다.\n\n🤿 고고 롤업 스노클\n휴대하기 편리한 롤업 형태로 수면에서 직접 사용해 봤습니다.\n\n🎒 고고다이브 메쉬백\n장비를 수납하고 이동할 때 활용하기 좋은 아이템!\n\n🖤 고고다이브 블랙 후드티\n깔끔한 디자",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -43,7 +43,7 @@
         "likes": 54,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-17T10:43:41.311931+09:00",
+      "metrics_updated_at": "2026-12-18T09:18:32.746184+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -134,13 +134,19 @@
           "views": 935,
           "likes": 54,
           "comments": 6
+        },
+        {
+          "d": "2026-12-18",
+          "views": 935,
+          "likes": 54,
+          "comments": 6
         }
       ],
       "baseline": {
         "views_median": 1443.5,
         "eng_median": 103.0,
         "n": 12,
-        "captured_at": "2026-12-17T10:43:41.311931+09:00"
+        "captured_at": "2026-12-18T09:18:32.746184+09:00"
       },
       "analysis": {
         "d3": {
@@ -154,7 +160,7 @@
           "analyzed_at": "2026-12-08T16:00:56.783344+09:00"
         }
       },
-      "last_written_reaction": "조회 935 · 좋아요 54 · 댓글 6 · ER 6.3% · 평소대비 0.6x (D+23)"
+      "last_written_reaction": "조회 935 · 좋아요 54 · 댓글 6 · ER 6.3% · 평소대비 0.6x (D+24)"
     },
     {
       "notion_row_id": "42239eba-97ed-811a-8563-fd2d9af46aed",
@@ -164,7 +170,7 @@
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 40,
+      "days_since_post": 41,
       "computed": {
         "er": 0.05549738219895288,
         "vs_baseline": 0.9226006191950464,
@@ -246,8 +252,8 @@
       "media_kind": "피드",
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.0712041884816754,
         "vs_baseline": null,
@@ -256,7 +262,7 @@
       },
       "posted_at": "2026-11-16T10:41:32.000Z",
       "permalink": "https://www.instagram.com/p/DfzKkYCE5JL/",
-      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/907267307_18131636125888693_4845846284015230894_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTYxMjIyNzU5MzExODg3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI5MC5zZHIucmVndWxhcl9waG90by5DMy5CTSJ9&_nc_ohc=IDobq8GH9AcQ7kNvwGzPvpH&_nc_oc=AdoTmfbemoaorzqYhtgeQTdPOGEWcUgZTFJp5u6GNpnCSDb3uJacOorMQQo-5V-_8uo&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=35aOR9qgTgq12kx4lVF2tg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQUvjTqZf9Ejgp-TDux-gevhVYm0CEexcHH2mnp7BlZZ6Q&oe=6B2914F9",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/907267307_18131636125888693_4845846284015230894_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTYxMjIyNzU5MzExODg3NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTI5MC5zZHIucmVndWxhcl9waG90by5DMy4hQWFDUXZrcnM5Z0cifQ%3D%3D&_nc_ohc=IDobq8GH9AcQ7kNvwGsj7B4&_nc_oc=AdqduZ_UKd1cMWM0YUwG5NOCTCT37xnOwxda96-Ng1YNplZ2XuzbMIcbllb1vz6MrMKkSxHnif4jWLiOTGGgoTEp&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=ZvN0AmzLbAJIVuE78t7MJw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVWonJ-Zr9lSHQL4Xitp-ZdEejI3NPNa8xMgO7uKlCFlw&oe=6B2A6679",
       "caption": "🤿 고고다이브 서포터즈 3기 | 첫 강습 후기 💙\n\n11월 15일 성남종합스포츠센터 잠수풀에서 고고다이브 서포터즈 첫 강습을 다녀왔습니다.\n\n평소 수영은 꾸준히 해왔지만 프리다이빙은 또 다른 매력이 있더라고요.\n\n먼저 다이빙 이론 수업을 듣고, 장비를 직접 착용한 뒤 잠수풀에서 실습까지 진행했습니다.\n\n마스크와 스노클, 롱핀을 사용하면서 평소 수영할 때와는 다른 느낌을 경험할 수 있었고, 장비에 대해서도 조금 더 알아가는 시간이었습니다.\n\n무엇보다 세 분의 강사님이 친절하게 설명해 주셔서 즐겁게 참여할 수 있었습니다. 감사합니다!\n",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -368,9 +374,11 @@
           "one_liner": "참여율 7.2%(좋아요 66·댓글 2)로 소규모 계정치고 양호하나, 평소대비·상품가액 자료가 없어 비용효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
-        }
+        },
+        "final_verdict": "팔로워 955명의 나노 계정에서 참여율 7.12%(좋아요 66, 댓글 2)는 비율상 양호하지만, 절대 반응이 68건에 불과하고 댓글이 2개뿐이라 노출 규모와 대화 유발 효과는 매우 제한적입니다. 상품 가액과 평소 대비 배수가 없어 비용 효율과 협찬 효과를 확정할 수는 없으며, 저가 제품을 무상 제공한 서포터즈 건이라면 소규모 진정성 콘텐츠 확보 차원에서 수용 가능한 수준입니다. 단독 성과보다 다수 나노 서포터즈를 묶어 누적 도달과 UGC 확보로 평가하는 것이 적절합니다.",
+        "final_at": "2026-12-18T09:18:32.746184+09:00"
       },
-      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.1% (D+30)"
+      "last_written_reaction": "좋아요 66 · 댓글 2 · ER 7.1% (확정)"
     },
     {
       "notion_row_id": "42239eba-97ed-81aa-a531-e8caf301db2c",
@@ -379,8 +387,8 @@
       "media_kind": "릴스",
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.061780104712041886,
         "vs_baseline": 1.6688604087287842,
@@ -389,7 +397,7 @@
       },
       "posted_at": "2026-11-16T12:21:33.000Z",
       "permalink": "https://www.instagram.com/p/DfzViLQzHB2/",
-      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/912035703_18131645038888693_1644742483607666216_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY2MDc5ODk1ODY2MTc1MDE4MTMxNjQ1MDM1ODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuSyJ9&_nc_ohc=5vAWmEgFXzUQ7kNvwEzDjyG&_nc_oc=AdoS8LyM06OalMhNpGvW8gMbFpss4P4TEm6aWIe4mBBvfnrEWsVTTEkvvTBiDgMolDQ&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=wd20ZUI4i1ATnwiQps8vwQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQV8VVSxmnISG50FcgyT1rpd4n0NEDkOEPDsdAmsSP_bXQ&oe=6B291421",
+      "thumbnail": "https://scontent-bos5-1.cdninstagram.com/v/t51.82787-15/912035703_18131645038888693_1644742483607666216_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY2MDc5ODk1ODY2MTc1MDE4MTMxNjQ1MDM1ODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFhQ1F0N2tIWG9XIn0%3D&_nc_ohc=5vAWmEgFXzUQ7kNvwH9vJ9d&_nc_oc=AdqCfy1eQj-2GUC-msvOQDtQKz3i-zqO2fglQ-cuD-YqzHTpLS0UgamOC0gKIubUpf6GGueAHGGFtcOa6sxvk7HX&_nc_zt=23&_nc_ht=scontent-bos5-1.cdninstagram.com&_nc_gid=HIeoOHH-pkbb4BM--3_geg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQVgWmZeYDb8zyiWE_ZqecDujmS40UEh8OSRgsY1nJJO0g&oe=6B2A65A1",
       "caption": "🤿 GOGODIVE 서포터즈 3기 | 첫 프리다이빙 강습 후기🩵\n\n11월 15일 성남종합스포츠센터 잠수풀 🌊\n\n평소 수영은 꾸준히 해왔지만 프리다이빙은 또 다른 느낌!\n\n이론으로 배웠던 호흡법과 이퀄라이징, 덕다이빙을 직접 연습해 보니 생각보다 쉽지 않더라고요.\n\n특히 한쪽 귀 이퀄라이징이 잘 안 돼서 아쉬웠지만, 강사님들께 배운 팁을 활용하면서 조금씩 감을 잡아가는 시간이었습니다.\n\n아직 부족한 부분도 많지만 앞으로 더 연습해 봐야겠어요! 🏊‍♂️\n\n@gogodive @intotheblue_store \n\n#고고서포터즈 #고고다이브",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -508,9 +516,11 @@
           "one_liner": "평소대비 2.10x, 조회 2,375로 팔로워의 2.5배에 도달했으나 상품 가액 미상이라 비용효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
-        }
+        },
+        "final_verdict": "팔로워 955명의 나노 계정인데 릴스 조회 2,409회(팔로워의 약 2.5배)로 비팔로워 노출이 확보됐고, 평소 대비 1.67배(베이스라인 12개)·참여율 6.18%로 계정 평소 수준을 확실히 웃돌았습니다. 다만 상품 가액이 기록되지 않아 조회당·참여당 비용을 산출할 수 없으므로 비용 대비 가치는 확정할 수 없습니다. 절대 도달 규모가 작아 저가 제품 1회 협찬이라면 효율적이지만 고가 장비였다면 본전에 미치지 못했을 가능성이 크므로, 가액을 확인해 판단을 확정할 것을 권합니다.",
+        "final_at": "2026-12-18T09:18:32.746184+09:00"
       },
-      "last_written_reaction": "조회 2,409 · 좋아요 53 · 댓글 6 · ER 6.2% · 평소대비 1.7x (D+30)"
+      "last_written_reaction": "조회 2,409 · 좋아요 53 · 댓글 6 · ER 6.2% · 평소대비 1.7x (확정)"
     },
     {
       "notion_row_id": "42239eba-97ed-81c5-94d5-d8d5fe3432a3",
@@ -519,8 +529,8 @@
       "media_kind": "피드",
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.06701570680628273,
         "vs_baseline": null,
@@ -529,7 +539,7 @@
       },
       "posted_at": "2026-11-16T12:43:55.000Z",
       "permalink": "https://www.instagram.com/p/DfzYk0rE9QU/",
-      "thumbnail": "https://scontent-phx1-1.cdninstagram.com/v/t51.82787-15/910276120_18131647807888693_5393513357024909456_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY3MzgwMzI0NzQ1MDM2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTM2NS5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=RpBN1nct_rEQ7kNvwEzfVol&_nc_oc=AdqKuOIRT3x0rjHLdOBm6cagiwVGHLjkw8m3gQe5HZo-W-UcEL7UFK56XR1l7ZbkHgg&_nc_zt=23&_nc_ht=scontent-phx1-1.cdninstagram.com&_nc_gid=m4JEDgdFGkOSSK3fsG2uDA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQXe61yFzYt_PF_vsFeFEvmYAvdFWwpMx7FD1x0m21Gy3A&oe=6B28F6A1",
+      "thumbnail": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/910276120_18131647807888693_5393513357024909456_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTY3MzgwMzI0NzQ1MDM2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTM2NS5zZHIucmVndWxhcl9waG90by5DMy4hQWFDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=RpBN1nct_rEQ7kNvwFQ0RQp&_nc_oc=Adphsv-ujrXVX15T0dgez6-WVFikx18sFguqzselDTWit71TAondCZyRAWpuMMRjE5dclfug2QBtZyXzsiHV6VkJ&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=XoXH5mSnqCF4GVWnaGwOJQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVTlpSkkKgLWWA3sHVTRwcb8JhptsAfrtPIaLxh_mJlEg&oe=6B2A4821",
       "caption": "🤿 고고다이브 서포터즈 3기 | 장비 체험 후기 💙\n\n이번 고고다이브 강습에서 다양한 프리다이빙 장비들을 직접 착용하고 체험해 봤습니다! 🌊\n\n🤍 고고 리버티 프리다이빙 롱핀\n깔끔한 화이트 디자인이 마음에 들었고, 물속에서 사용해 보니 일반 숏핀과는 또 다른 추진력을 느낄 수 있었습니다.\n\n🥽 고고 젤로 오로라 마스크\n잠수풀에서 직접 착용하고 사용하면서 착용감과 시야를 경험해 볼 수 있었습니다.\n\n🤿 고고 롤업 스노클\n휴대하기 편리한 롤업 형태로, 마스크와 함께 착용하고 수면에서 사용해 봤습니다.\n\n🎒 고고다이브 메쉬백\n다양한 장비",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -641,9 +651,11 @@
           "one_liner": "참여율 6.78%로 소형 계정 기준 양호하나, 평소대비 수치와 상품가액이 없어 비용 효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-01T18:46:05.225104+09:00"
-        }
+        },
+        "final_verdict": "팔로워 955명 나노 계정에서 좋아요 60·댓글 4로 참여율 6.70%를 기록해 비율상 양호하지만, 피드 게시물이라 조회수가 없고 절대 도달은 수십~수백 명 수준으로 작습니다. 상품 가액이 기록되지 않았고 평소대비 배수도 없어 비용 대비 가치를 확정할 수는 없으며, 소액 협찬이었다면 수영 관심층 대상 진정성 있는 노출로서 무난한 투자였다고 봅니다. 다음 평가를 위해 협찬 가액과 비협찬 게시물 기준치를 반드시 기록해야 합니다.",
+        "final_at": "2026-12-18T09:18:32.746184+09:00"
       },
-      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.7% (D+30)"
+      "last_written_reaction": "좋아요 60 · 댓글 4 · ER 6.7% (확정)"
     }
   ],
   "flags": {
