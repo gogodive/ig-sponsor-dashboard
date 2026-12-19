@@ -1,7 +1,7 @@
 {
   "page_id": "39639eba-97ed-801a-8df2-e378aa6cd456",
   "row_title_raw": "_sora_.s",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -20,11 +20,11 @@
       "notion_row_id": "42539eba-97ed-804e-b2a6-c15983f7ca5f",
       "url": "https://www.instagram.com/p/DfZdZvXmM5f/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
       "shortcode": "DfZdZvXmM5f",
-      "media_kind": "피드",
-      "upload_date_notion": null,
+      "media_kind": "릴스",
+      "upload_date_notion": "2026-11-06",
       "first_seen": "2026-11-28",
       "frozen": true,
-      "days_since_post": 41,
+      "days_since_post": 42,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -295,7 +295,7 @@
         }
       ],
       "frozen": true,
-      "days_since_post": 93,
+      "days_since_post": 94,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -401,7 +401,7 @@
         "captured_at": "2026-09-27T08:25:49.590448+09:00"
       },
       "frozen": true,
-      "days_since_post": 112,
+      "days_since_post": 113,
       "computed": {
         "er": null,
         "vs_baseline": null,

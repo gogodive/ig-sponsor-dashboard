@@ -1,7 +1,7 @@
 {
   "page_id": "3b239eba-97ed-801d-bc32-f2f2479edef4",
   "row_title_raw": "153_hyun",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -219,7 +219,7 @@
         "recomputed": "2026-12-02"
       },
       "frozen": true,
-      "days_since_post": 87,
+      "days_since_post": 88,
       "computed": {
         "er": null,
         "vs_baseline": null,
