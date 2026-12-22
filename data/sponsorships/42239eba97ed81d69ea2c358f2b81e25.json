@@ -24,26 +24,26 @@
       "upload_date_notion": "2026-11-24",
       "first_seen": "2026-11-25",
       "frozen": false,
-      "days_since_post": 27,
+      "days_since_post": 28,
       "computed": {
         "er": 0.06282722513089005,
-        "vs_baseline": 0.6505022514721164,
+        "vs_baseline": 0.6511950121233114,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-23T12:27:26.000Z",
       "permalink": "https://www.instagram.com/p/DgFYBlPzNgU/",
-      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=glUQdh7YaRQQ7kNvwGA1GVj&_nc_oc=AdpMQObAYZB2feI0JX7xWfwTcUbrlsnBE1NMsFsJ0GFA6fxaz63tlm-soVVYcqZC9AX491vUqeFbldf3zYBnYC56&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=MyQk_o8xl19yMfKkH92ckg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQV0eExY9qKpaLvptOVLD_IIRQfrhSbdOP973R9Uv3Y7jw&oe=6B2E4EBE",
+      "thumbnail": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/924203353_18132277309888693_8833462774599101406_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjczODMwMjgzNjc5MTMxNjE4MTMyMjc3MzAzODg4Njkz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjc2OC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=glUQdh7YaRQQ7kNvwGRKTFW&_nc_oc=AdpTNu6Qq7H1lxWRrot3znxOMvUiYW9BTKvyhuhhpj5AuJnr7ZUBIf9R__j11KN7aN0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=7n3lxPRr6TfnJ_vBzpGI2Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQUWSDioangFOf1tBzZwxvkISrRvtOzdhpbJUrhjUxeAQA&oe=6B2FA03E",
       "caption": "🤿 고고다이브 서포터즈 3기 | 장비 체험 릴스 🌊\n\n이번에는 고고다이브에서 다양한 프리다이빙 장비를 직접 착용하고 체험했던 순간들을 영상으로 담아봤습니다! 😊\n\n🤍 고고 리버티 프리다이빙 롱핀\n일반 숏핀과는 또 다른 추진력을 느낄 수 있었던 롱핀!\n\n🥽 고고 젤로 오로라 마스크\n잠수풀에서 직접 착용하며 시야와 착용감을 경험해 봤습니다.\n\n🤿 고고 롤업 스노클\n휴대하기 편리한 롤업 형태로 수면에서 직접 사용해 봤습니다.\n\n🎒 고고다이브 메쉬백\n장비를 수납하고 이동할 때 활용하기 좋은 아이템!\n\n🖤 고고다이브 블랙 후드티\n깔끔한 디자",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "swim_dugong__",
       "metrics": {
-        "views": 939,
+        "views": 940,
         "likes": 54,
         "comments": 6
       },
-      "metrics_updated_at": "2026-12-21T09:16:37.248368+09:00",
+      "metrics_updated_at": "2026-12-22T11:35:23.108226+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -158,13 +158,19 @@
           "views": 939,
           "likes": 54,
           "comments": 6
+        },
+        {
+          "d": "2026-12-22",
+          "views": 940,
+          "likes": 54,
+          "comments": 6
         }
       ],
       "baseline": {
         "views_median": 1443.5,
         "eng_median": 103.0,
         "n": 12,
-        "captured_at": "2026-12-21T09:16:37.248368+09:00"
+        "captured_at": "2026-12-22T11:35:23.108226+09:00"
       },
       "analysis": {
         "d3": {
@@ -178,7 +184,7 @@
           "analyzed_at": "2026-12-08T16:00:56.783344+09:00"
         }
       },
-      "last_written_reaction": "조회 939 · 좋아요 54 · 댓글 6 · ER 6.3% · 평소대비 0.7x (D+27)"
+      "last_written_reaction": "조회 940 · 좋아요 54 · 댓글 6 · ER 6.3% · 평소대비 0.7x (D+28)"
     },
     {
       "notion_row_id": "42239eba-97ed-811a-8563-fd2d9af46aed",
@@ -188,7 +194,7 @@
       "upload_date_notion": "2026-11-07",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 44,
+      "days_since_post": 45,
       "computed": {
         "er": 0.05549738219895288,
         "vs_baseline": 0.9226006191950464,
@@ -271,7 +277,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 34,
+      "days_since_post": 35,
       "computed": {
         "er": 0.0712041884816754,
         "vs_baseline": null,
@@ -406,7 +412,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 34,
+      "days_since_post": 35,
       "computed": {
         "er": 0.061780104712041886,
         "vs_baseline": 1.6688604087287842,
@@ -548,7 +554,7 @@
       "upload_date_notion": "2026-11-16",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 34,
+      "days_since_post": 35,
       "computed": {
         "er": 0.06701570680628273,
         "vs_baseline": null,
