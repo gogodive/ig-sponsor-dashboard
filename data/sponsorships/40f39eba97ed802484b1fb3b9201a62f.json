@@ -25,17 +25,17 @@
       "first_seen": "2026-12-19",
       "posted_at": "2026-12-10T02:09:35.000Z",
       "permalink": "https://www.instagram.com/p/DgwC4exSl3n/",
-      "thumbnail": "https://scontent-lax3-2.cdninstagram.com/v/t51.71878-15/950699929_29670948659204743_9101267324300543058_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODc0ODc0MjQyOTAwNzMzNTEyMDMzMzUzNTU1NTg2NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG4tIn0%3D&_nc_ohc=2DJV6OoBTgIQ7kNvwGJ80w-&_nc_oc=Adoi8B8VDTdXCdiyXAYBnRalFHJ94zRXDDnLuNZF_BWacVpU8B7g-H1N6ZZWymjiNtHVrJpAzHlowt5jDkMN7kZj&_nc_zt=23&se=-1&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=NU37lc8Bo5NDZH2h1MyKgQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQX8V4-2lGjKzVVuGeTCE0zHgaaa3HNYsKc-87916uFbiA&oe=6B3109FB",
+      "thumbnail": "https://scontent-mia3-1.cdninstagram.com/v/t51.71878-15/950699929_29670948659204743_9101267324300543058_n.jpg?stp=dst-jpegr_e15_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODc0ODc0MjQyOTAwNzMzNTEyMDMzMzUzNTU1NTg2NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5oZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG4tIn0%3D&_nc_ohc=2DJV6OoBTgIQ7kNvwGWUbUR&_nc_oc=AdrmrhswYWEUtSdxsFh-2CSAWvlD2kUv9vKhWk865cUiFIg9oMB03_Xucbs3Ses4i1k&_nc_zt=23&se=-1&_nc_ht=scontent-mia3-1.cdninstagram.com&_nc_gid=Obwe3hRwLaXF6eyBUmOeWA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQIAAAA&oh=00_AQWmzCiB2B1t5tEfp7JIGnay2kIzP3wJu_8yrb6cFNRvIg&oe=6B325B7B",
       "caption": "크리스마스에 할 일\n: 베프랑 필라테스 하기🫪❤️🎄✨\n-\n@secrets__fit \n#시크릿스 #필라테스강사 #필라테스 \n#pilates #duetpilates",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "beborn_sujeong",
       "metrics": {
-        "views": 9415,
-        "likes": 340,
+        "views": 9454,
+        "likes": 341,
         "comments": 19
       },
-      "metrics_updated_at": "2026-12-23T10:08:29.667128+09:00",
+      "metrics_updated_at": "2026-12-24T10:14:33.616765+09:00",
       "history": [
         {
           "d": "2026-12-19",
@@ -66,21 +66,27 @@
           "views": 9415,
           "likes": 340,
           "comments": 19
+        },
+        {
+          "d": "2026-12-24",
+          "views": 9454,
+          "likes": 341,
+          "comments": 19
         }
       ],
       "baseline": {
         "views_median": 2731,
         "eng_median": 286,
         "n": 3,
-        "captured_at": "2026-12-23T10:08:29.667128+09:00"
+        "captured_at": "2026-12-24T10:14:33.616765+09:00"
       },
       "frozen": false,
-      "days_since_post": 12,
+      "days_since_post": 13,
       "computed": {
-        "er": 0.010754943079688436,
-        "vs_baseline": 3.4474551446356645,
-        "cost_per_eng": 243.73259052924791,
-        "cost_per_view": 9.293680297397769
+        "er": 0.01078490113840623,
+        "vs_baseline": 3.461735627975101,
+        "cost_per_eng": 243.05555555555554,
+        "cost_per_view": 9.25534165432621
       },
       "analysis": {
         "d3": {
@@ -89,7 +95,7 @@
           "analyzed_at": "2026-12-19T09:11:01.335892+09:00"
         }
       },
-      "last_written_reaction": "조회 9,415 · 좋아요 340 · 댓글 19 · ER 1.1% · 평소대비 3.4x (D+12)"
+      "last_written_reaction": "조회 9,454 · 좋아요 341 · 댓글 19 · ER 1.1% · 평소대비 3.5x (D+13)"
     },
     {
       "notion_row_id": "43a39eba-97ed-80de-b2c2-cae219842262",
@@ -100,16 +106,16 @@
       "first_seen": "2026-12-19",
       "posted_at": "2026-12-10T02:00:05.000Z",
       "permalink": "https://www.instagram.com/p/DgwB-PpErkY/",
-      "thumbnail": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/955460638_1188056820426018_6333255259845890637_n.png?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODc0NDUyMzk1NzI5NDMzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAyNC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=XTJ2HF-oDVQQ7kNvwF8ZB_I&_nc_oc=AdqYXrSvQg6UWMntwTYWlOudHST89pGbobnT7PMW6BlgnQG54YRuFwc4gvtBdUrkViyXs6h8NOvW0jmbIbS900TV&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=nfZwJUla6dJ9_2Agj1q_YQ&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQVkoOd5TMHVmuD63RaibQnC2LtUfJXpzLbdTNIDjtesGQ&oe=6B30DE2A",
+      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.71878-15/955460638_1188056820426018_6333255259845890637_n.png?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0ODc0NDUyMzk1NzI5NDMzNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzAyNC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=XTJ2HF-oDVQQ7kNvwHSsijD&_nc_oc=Adptzf4bJPLlzXSJf8bpPiIYwhTs10YJMC-t17fN4fMcTh9AcfSOGSyDr-jrm33P2hmP2rmKaDvpAhnZPLGOZePC&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=jgpXssITJw9uwEE9KgwdBA&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQWgX0WjcfRJU9eHtRKsWpL6UbNpKCkMY5C8iZnsP0ASLA&oe=6B322FAA",
       "caption": "요즘 내 교복🤍\n보들보들 소재도 핏도 완전 취향저격\n\n한파에도 @secrets__fit 셋업 입고\n코트 하나 툭 걸치면 따시고 좋더라구요☺️\n-\n#시크릿스 #필라테스 #필라테스강사\n#여자트레이닝셋업 #필라테스복",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "owner_username": "beborn_sujeong",
       "metrics": {
-        "likes": 129,
+        "likes": 130,
         "comments": 20
       },
-      "metrics_updated_at": "2026-12-23T10:08:29.667128+09:00",
+      "metrics_updated_at": "2026-12-24T10:14:33.616765+09:00",
       "history": [
         {
           "d": "2026-12-19",
@@ -140,20 +146,26 @@
           "views": null,
           "likes": 129,
           "comments": 20
+        },
+        {
+          "d": "2026-12-24",
+          "views": null,
+          "likes": 130,
+          "comments": 20
         }
       ],
       "baseline": {
         "views_median": null,
         "eng_median": 457,
         "n": 5,
-        "captured_at": "2026-12-23T10:08:29.667128+09:00"
+        "captured_at": "2026-12-24T10:14:33.616765+09:00"
       },
       "frozen": false,
-      "days_since_post": 12,
+      "days_since_post": 13,
       "computed": {
-        "er": 0.0044637507489514675,
-        "vs_baseline": 0.32603938730853393,
-        "cost_per_eng": 587.248322147651,
+        "er": 0.004493708807669263,
+        "vs_baseline": 0.3282275711159737,
+        "cost_per_eng": 583.3333333333334,
         "cost_per_view": null
       },
       "analysis": {
@@ -163,7 +175,7 @@
           "analyzed_at": "2026-12-19T09:11:01.335892+09:00"
         }
       },
-      "last_written_reaction": "좋아요 129 · 댓글 20 · ER 0.4% · 평소대비 0.3x (D+12)"
+      "last_written_reaction": "좋아요 130 · 댓글 20 · ER 0.4% · 평소대비 0.3x (D+13)"
     },
     {
       "notion_row_id": "91439eba-97ed-82e8-aa0d-817080bde8e7",
@@ -173,7 +185,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-26",
       "frozen": true,
-      "days_since_post": 38,
+      "days_since_post": 39,
       "computed": {
         "er": null,
         "vs_baseline": null,
