@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 26,
+      "days_since_post": 27,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -39,8 +39,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-11-26",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.08914728682170543,
         "vs_baseline": null,
@@ -49,7 +49,7 @@
       },
       "posted_at": "2026-11-25T08:18:16.000Z",
       "permalink": "https://www.instagram.com/p/DgKEztIv511/",
-      "thumbnail": "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/932152693_18267996085307598_1197136506471558926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODA2MTE2MTIzNTU4NjQyMTE4MjY3OTk2MDc5MzA3NTk4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQWJDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=YUYHPafE8TMQ7kNvwHWNUM7&_nc_oc=Adp_nzvbHYBhQ1Lro_L425oTzFSd34bpvdlOVUsLa-AwhVlBbmwC-_ABlyL5YD1KUr_anQ4bnQEGgRgj7ja2ItJu&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=2bb6U97xZjnA4Q8fujI1Mg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQWzs7hunnlpCo-gRAhqkyT0BOY2zdSwOxpAwfKfy42n_w&oe=6B34CA47",
+      "thumbnail": "https://scontent-dfw6-1.cdninstagram.com/v/t51.82787-15/932152693_18267996085307598_1197136506471558926_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODA2MTE2MTIzNTU4NjQyMTE4MjY3OTk2MDc5MzA3NTk4.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjU0MC5zZHIudmlkZW9fZGVmYXVsdF9jb3Zlcl9mcmFtZS5DMy4hQWJDUXQ3a0hYb1cifQ%3D%3D&_nc_ohc=YUYHPafE8TMQ7kNvwGFdQmG&_nc_oc=AdrIDx6swTyRUcKhxnwQrbEc5QIkKKPX989Ax9iqXs3ZnFclWLohDISNFaW_swIqjEYTc7ocmhTWEoPovwgNYukH&_nc_zt=23&_nc_ht=scontent-dfw6-1.cdninstagram.com&_nc_gid=1MhJ8NHW-dWk-RQnHXoEyg&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUEJQQAAAA&oh=00_AQZs637lW8jEatWu2elzY6VCjr8eiY36knb99jGRus4lnQ&oe=6B361BC7",
       "caption": "🐳 고고다이브 프리다이빙 초급 1강 후기\n\n호흡법부터 이퀄라이징까지 이론으로 머리에 입력하고, 스태틱·FIM·DYN·CWT까지 실전으로 몸에 입력하기!\n\n첫 스태틱 기록은 2분! ⏱️ \n패디 기준 1분 30초는 넘겼으니 굿\n\n@gogodive 강사님들의 꼼꼼한 영상·사진 피드백 덕분에 혼자서는 몰랐던 자세와 습관까지 체크할 수 있었다.\n\n장비도 든든하게 세팅 완료!\n@intotheblue_store 에서 판매하는\n#고고젤로마스크\n스노클, #리버티핀 모두 착용감이 편안해서 물속에서도 아주 만족스러웠다 💙\n\n#고고서포터즈 #고고다이브 ",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -216,9 +216,11 @@
           "one_liner": "조회 1436회로 팔로워의 5.6배에 도달했고 참여율 8.9%로 양호하나, 평소대비·상품가액 정보가 없어 비용효율 판단은 보류",
           "days": 15,
           "analyzed_at": "2026-12-10T18:16:09.521133+09:00"
-        }
+        },
+        "final_verdict": "팔로워 258명의 나노 계정임에도 조회 1,454회로 팔로워의 약 5.6배에 도달했고 참여율도 8.91%로 높아 비팔로워 노출과 반응의 질은 양호했지만, 좋아요 21·댓글 2라는 절대 규모는 작고 평소 게시물 대비 배수가 제공되지 않아 협찬 효과가 평소보다 컸는지는 판단할 수 없습니다. 상품 가액이 미기재되어 비용 대비 가치를 확정할 수 없으며, 저가 상품 협찬이었다면 노출 단가 측면에서 수용 가능한 수준이지만 고가 상품이었다면 도달 규모상 효율이 낮다고 봐야 합니다. 정확한 평가를 위해 상품 가액과 해당 계정의 비협찬 게시물 중앙값을 확보해 재산정할 것을 권장합니다.",
+        "final_at": "2026-12-27T09:26:15.187900+09:00"
       },
-      "last_written_reaction": "조회 1,454 · 좋아요 21 · 댓글 2 · ER 8.9% (D+30)"
+      "last_written_reaction": "조회 1,454 · 좋아요 21 · 댓글 2 · ER 8.9% (확정)"
     },
     {
       "notion_row_id": "42239eba-97ed-8131-951a-ecc957552394",
@@ -228,7 +230,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 38,
+      "days_since_post": 39,
       "computed": {
         "er": 0.22868217054263565,
         "vs_baseline": 1.0,
@@ -375,7 +377,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 36,
+      "days_since_post": 37,
       "computed": {
         "er": 0.3798449612403101,
         "vs_baseline": 1.6610169491525424,
@@ -534,7 +536,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-18",
       "frozen": true,
-      "days_since_post": 45,
+      "days_since_post": 46,
       "computed": {
         "er": 0.09689922480620156,
         "vs_baseline": 0.423728813559322,
