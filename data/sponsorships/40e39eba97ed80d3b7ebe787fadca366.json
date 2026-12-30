@@ -69,9 +69,9 @@
         "captured_at": "2026-11-08T09:17:15.040344+09:00"
       },
       "frozen": true,
-      "days_since_post": 81,
+      "days_since_post": 82,
       "computed": {
-        "er": 0.010347057555507652,
+        "er": 0.0103505057633498,
         "vs_baseline": 0.9450738787657286,
         "cost_per_eng": 130.20833333333334,
         "cost_per_view": 3.798132699850837
@@ -139,9 +139,9 @@
         "captured_at": "2026-11-08T09:17:15.040344+09:00"
       },
       "frozen": true,
-      "days_since_post": 79,
+      "days_since_post": 80,
       "computed": {
-        "er": 0.01487389523604225,
+        "er": 0.014878852034815338,
         "vs_baseline": 0.7463126843657817,
         "cost_per_eng": 90.57971014492753,
         "cost_per_view": null
@@ -166,7 +166,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-10-20T09:45:31.000Z",
       "permalink": "https://www.instagram.com/p/DetibOwIykV/",
-      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/858025968_2670119293425998_5074229610256282966_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjAxNDI0NzkwNDIyNTU1NzI2NzAxMTkyODY3NTkzMzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=03PrPyHi6GcQ7kNvwGYwvCz&_nc_oc=Adr44AETTy9J5ppXDvtBMW8x9FCcj1vnoc6eE_g6p6mP7ZSw6pYS8iMZnmscsGE0fARtjwOorKIEx0UAYBGhvSaD&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=pD5p6TZqTdvU1ZkPdTwQOQ&_nc_ss=70389&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQV8RBSXYlNyObj23FP2sPzaopJa69islrc-cHVGIElQvw&oe=6B30E789",
+      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/858025968_2670119293425998_5074229610256282966_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAxMjAxNDI0NzkwNDIyNTU1NzI2NzAxMTkyODY3NTkzMzI%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjEyMDYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=wj8ru7yKNXoQ7kNvwFoicNU&_nc_oc=Ado5BuIRb11Fn1_G_MPiSvnJuF9B0Qt3tbA7Y3Gt8O7WIPDLSuXv0AjdgsyDHzLMwO3CibU5p2V-wr6KwxgdMz24&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=ZRKHvdcybwwn1_2S1y4Hkg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQYWyCp_cQjYmOJO0RJKs_0oZp4rl4XsurxFCM2C6Yi3Ew&oe=6B3A2209",
       "caption": "주말 10번 지나면 2027년이래요👀\n2026년에 뭐했더라😄\n\n#오운완 #운동하는여자 #wellness",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -228,9 +228,9 @@
         "captured_at": "2026-11-11T10:06:29.745976+09:00"
       },
       "frozen": true,
-      "days_since_post": 69,
+      "days_since_post": 70,
       "computed": {
-        "er": 0.02718062278312332,
+        "er": 0.02718968085940563,
         "vs_baseline": 4.4917245340155585,
         "cost_per_eng": 49.56741167988464,
         "cost_per_view": 0.7991398349412996
@@ -254,7 +254,7 @@
       "upload_date_notion": "2026-10-19",
       "first_seen": "2026-11-05",
       "frozen": true,
-      "days_since_post": 71,
+      "days_since_post": 72,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -270,6 +270,6 @@
     "account_unavailable": false
   },
   "child_db_id": "08239eba-97ed-823c-a295-819c2c6001d7",
-  "followers": 51029,
+  "followers": 51012,
   "last_written_score": 206
 }

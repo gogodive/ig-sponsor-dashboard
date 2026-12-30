@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": false,
-      "days_since_post": 28,
+      "days_since_post": 29,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-30T08:46:50.000Z",
       "permalink": "https://www.instagram.com/p/DgXAklJE930/",
-      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938720154_17974574259197016_2437273434807292812_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwMTU3Njc1ODE4NTY0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ08ifQ%3D%3D&_nc_ohc=PA58KXquPlUQ7kNvwFSKDF9&_nc_oc=Adqqjoe5oQn7zI9t_t5qEyvtpIRF3DF6EwVHnvenFBEABeKQw1WcOwtb-SXZKyRr-EQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=OyF_j45ut__x2J4vThPtBQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQY3-SR8nfqTHiUkrj-1mo0NgCMxetXzDkAcxiD6O1LTag&oe=6B390853",
+      "thumbnail": "https://scontent-msp1-1.cdninstagram.com/v/t51.82787-15/938720154_17974574259197016_2437273434807292812_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwMTU3Njc1ODE4NTY0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ08ifQ%3D%3D&_nc_ohc=PA58KXquPlUQ7kNvwGl8HJr&_nc_oc=Adq1xonVQPH6mA0Drp-wJmehAT0gH3z2qo_sfoIE-STje3LdJ791q5uNGhZPRVHF_86InRI-oBATQllwqUoaKyk5&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=6BH3gpQTznWUJyZJlMrbqQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYnvdru-Z1Fe8FzaHHNCEkR4wJNOZu5JwvLqA3_Mpqy9Q&oe=6B3A2193",
       "caption": "26.11.15 고고다이브 프다 강습🧜‍♀️\n\n서포터즈 선정되고 처음 듣는 프다 강습🫶\n일단 너므너무 설레요.\n\n다 같이 모여 이론 수업을 먼저 듣고\n본격적인 실습을 위해 풀장으로 이동했어요.\n체력 소모를 줄이기 위해서인지\n호흡법처럼 물 밖에서 할 수 있는 건\n최대한 물 밖에서 진행해 주셨어요.\n\n개인적으로 좋았던 건 몸풀기부터 같이 해주셨다는 거예요.\nI인간이라 알아서 몸 풀고 오세요~ 하면\n안 그래도 낯선 공간이라 머쓱코쓱인데\n함께 해주신 덕분에 어색함도 덜했어요.\n\n풀에 들어가서는 물속에서 이동하는 다양한 방법을 알려주셨어요.",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -42,7 +42,7 @@
         "likes": -1,
         "comments": 9
       },
-      "metrics_updated_at": "2026-12-29T12:31:20.049674+09:00",
+      "metrics_updated_at": "2026-12-30T10:47:53.973981+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -199,6 +199,12 @@
           "views": null,
           "likes": -1,
           "comments": 9
+        },
+        {
+          "d": "2026-12-30",
+          "views": null,
+          "likes": -1,
+          "comments": 9
         }
       ],
       "analysis": {
@@ -213,7 +219,7 @@
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
         }
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 9 (D+28)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 9 (D+29)"
     },
     {
       "notion_row_id": "42839eba-97ed-818c-a9db-d8ffbc561017",
@@ -222,8 +228,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": 1.2884869872077636,
@@ -232,7 +238,7 @@
       },
       "posted_at": "2026-11-28T05:52:44.000Z",
       "permalink": "https://www.instagram.com/p/DgRiGoBTu-d/",
-      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/931976965_1494186015983217_8585112303681674273_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDE2MDMyOTU5NzkwNjg0NTIzMzY3Mjk5NzA1MDU1NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=PG3ggjLh7acQ7kNvwFIhhFY&_nc_oc=AdpGfGXLAUCN6MLKE_CpZQv5xAArkVy-bvUcHdzeuUbzGUgrerlNOOxtLr8uflyxQcw01V72ZvMYbBhUbCtJSLfr&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=m1m9zi_Khd1Oz4dwS9UqYA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYLqHEjRmpOz_nZ5QCS4nKRl0UnMJyaQDQMfqJO8kZ4BQ&oe=6B39113B",
+      "thumbnail": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/931976965_1494186015983217_8585112303681674273_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDE2MDMyOTU5NzkwNjg0NTIzMzY3Mjk5NzA1MDU1NTc%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=PG3ggjLh7acQ7kNvwFpOKDj&_nc_oc=AdpoGXIdMgbKip0mUg17tuvYTGH8kxpR0l-AYJ56N0BDsBzwZpkJQ-9TazmaTAeU6dEtQMGPzzpLxtU_XZ_FAL2-&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=FGrGQJCWUQpyOdXz82U2HQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQa9YfTy46iiHxCcr93PYNH556XROdLPBkZJRWsUKDSIIQ&oe=6B3A2A7B",
       "caption": "맨날 장비 빌려 쓰다가 드디어 내 장비 세팅했어요! 🤿\n\n다른 사람이 쓰던 게 아니라 나만 쓰는 장비니까\n찝찝함도 없고 너무 기분 좋아요🥹\n\n마스크는 김서림 방지 기능이 있다고 하더니\n진짜 김서림이 없더라구요\n덕분에 시야도 시원시원👁👄👁\n\n스노클은 롤업식이라 가방에서 자리 차지도 많이 안 해서\n보부상인 저한테 딱이었어요\n특히 마우스피스가 말랑해서\n긴장하거나 추워서 나도 모르게 이를 깍 깨물어도\n이랑 턱이 덜 아파서 매우 만족👍\n\n핀은 반투명으로 골랐는데 진짜 너무 예뻐요🥰\n내 발에 딱 맞으니 착용감도 편하고\n사진 잘 나오는 건 말모",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -417,9 +423,11 @@
           "one_liner": "조회 2,877로 팔로워의 2.2배에 도달했고 댓글 12개로 양호하나, 평소대비·가액 미제공에 좋아요 비공개라 효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-12T19:54:17.611336+09:00"
-        }
+        },
+        "final_verdict": "팔로워 1,313명 계정에서 조회 2,921회(팔로워 대비 약 2.2배)와 댓글 12개를 얻었고, 평소대비 1.29배로 평소보다 소폭 나은 성과입니다. 다만 베이스라인이 3개 게시물뿐이라 이 차이는 통상 변동 범위일 수 있고, 좋아요는 -1로 표시되어 숨김 처리 또는 수집 오류로 보이므로 참여 지표 판단에서 제외했습니다. 상품 가액이 미입력이라 비용 대비 가치는 확정할 수 없으며, 저가 상품이라면 소규모 서포터즈 협찬으로 무난한 수준이지만 가액이 높다면 효율이 낮다고 볼 수 있습니다.",
+        "final_at": "2026-12-30T10:47:53.973981+09:00"
       },
-      "last_written_reaction": "조회 2,921 · 좋아요 비공개 · 댓글 12 · 평소대비 1.3x (D+30)",
+      "last_written_reaction": "조회 2,921 · 좋아요 비공개 · 댓글 12 · 평소대비 1.3x (확정)",
       "baseline": {
         "views_median": 2267,
         "eng_median": 145,
@@ -435,7 +443,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": null,
         "vs_baseline": 1.356859285399206,
@@ -444,7 +452,7 @@
       },
       "posted_at": "2026-11-27T11:31:19.000Z",
       "permalink": "https://www.instagram.com/p/DgPktZHSIrb/",
-      "thumbnail": "https://scontent-mia5-2.cdninstagram.com/v/t15.5256-10/903377288_2992628934421126_7115675404404088390_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTYwODgzOTc5MTIxNzM3MTEwMTY2NzU1NjA4MjU4ODQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=oD42RBfDK-QQ7kNvwFUEXK3&_nc_oc=AdqjR1u2tPIoMVdBqlUFZHoPCgW7WqtCabosm5hQZngqMusiGl4OdkvFWMuzfgNl0aU&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=Yx9Ih9FPR4a2h6zPf0tfhg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQb_YIW-DDZm7HjnoKxUGCWHauJUKg0ybwlNQ4U2KuR94A&oe=6B38EBEC",
+      "thumbnail": "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/903377288_2992628934421126_7115675404404088390_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzOTYwODgzOTc5MTIxNzM3MTEwMTY2NzU1NjA4MjU4ODQ%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=oD42RBfDK-QQ7kNvwH02_Ra&_nc_oc=AdqQ9AZni8n5zh4WlzUgDQtdbcg32YyM7z9kVpiRbOelZK4-BNMu0FXryZN9nyY8rdzlge4aRVyyEx8DFWbUYtGT&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=WeYcQA4uPo3L6oc9KPrlLA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQZZm006Y24IRR_GiuZWpku8_bzQkjbyEIYF-rzC2-zwnA&oe=6B3A3D6C",
       "caption": "고고다이브 초급 수업 듣고 왔어요🫧\n\n6개월만에 다이빙풀에 들어가는 거라 \n다 까먹었을줄 알았는데 몸이 어느정도 기억하고 있더라구요🥹\n\n선생님들이 잘알려주셔서일까🤔\n늘상 버벅이던 덕다이빙도 이날은 모두 성공! \n아마도 매의 눈으로 자세 체크하고 \n무한 꿀팁 방출해주시던 강사님들 덕분이었던 것 같아요🫶\n\n🤿#제품제공\n고고 젤로 오로라 마스크\n고고 롤업 스노클\n고고 리버티 프리다이빙 핀\n\n🩱#내돈내산\n라세린 코튼캔디\n\n수영복 비롯한 장비구매는 @intotheblue_store\n다이빙 수업은 @gogodive \n\n#고고서포터즈 #고고다이",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -643,7 +651,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -652,7 +660,7 @@
       },
       "posted_at": "2026-11-29T23:56:24.000Z",
       "permalink": "https://www.instagram.com/p/DgWD3kdk1Gf/",
-      "thumbnail": "https://scontent-dfw5-2.cdninstagram.com/v/t51.82787-15/938732789_17974526727197016_8196247783432898354_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNDY1ODM0NDUyMzg4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=ff7hVFxrHPAQ7kNvwFo-CT8&_nc_oc=Ado3kyQjTwOUyZciZGW0r1NjkNHRrstyJU3h3_kxHwD-x65KlaRq4dUSCy2y_Hc7hUuIZ-bA3PcmfL0hQWH3HdpK&_nc_zt=23&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_gid=sVm-Ae0f0BgfNadT7kCybA&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQY1Jhpgse_oZVwkfwkEtp-sD14QZtkbVCr9o4LKBQfJ1Q&oe=6B38E583",
+      "thumbnail": "https://instagram.fluk1-1.fna.fbcdn.net/v/t51.82787-15/938732789_17974526727197016_8196247783432898354_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNDY1ODM0NDUyMzg4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=cmbPEtTpmToQ7kNvwH4GxUE&_nc_oc=AdoZ2CXfVUxkmEaGmMXh5yJXnB4QEqASySMOgqFB_cOGJbsYB7aOrZLB-6hQF1qrEHFy-Dbfg37jv8nfFbMgKV-D&_nc_zt=23&_nc_ht=instagram.fluk1-1.fna&_nc_gid=Hecorl7T-7ooxTBnkZJxZw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQYJw--7WALyKvf3Q3JLRNo2rZ2kF1XnQZgKyyFEYdostQ&oe=6B3A3703",
       "caption": "내가 프리다이빙 갈 때 무슨 장비 쓰는지 아르켜줄게🤿\n\n🤿 #제품제공\n⭐️ 고고 젤로 오로라 마스크\n블랙이라 물속에서도 시크한 느낌🖤\n\n⭐️ 고고 롤업 스노클\n안 그래도 챙길 거 많은 프다판에\n또로록 말려서 공간도 적게 차지하는 스노클\n얼매나 귀하게여?\n\n⭐️ 고고 리버티 프리다이빙 핀\n메쉬백에 넣어서 들고 다니면\n뚜벅이도 핀 들고 다닐 수 있다있다있다!\n풋포켓은 화이트, 핀은 아이스 색상으로 골랐는데\n반투명이라 물속에서 사진 찍으면 너무 예쁘게 나와요!\n\n⭐️ 고고 프리다이빙 메쉬백\n메쉬백이라 젖은 프리다이빙 핀 넣어도 엄청 금방",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -661,7 +669,7 @@
         "likes": -1,
         "comments": 8
       },
-      "metrics_updated_at": "2026-12-29T12:31:20.049674+09:00",
+      "metrics_updated_at": "2026-12-30T10:47:53.973981+09:00",
       "history": [
         {
           "d": "2026-11-30",
@@ -824,6 +832,12 @@
           "views": null,
           "likes": -1,
           "comments": 8
+        },
+        {
+          "d": "2026-12-30",
+          "views": null,
+          "likes": -1,
+          "comments": 8
         }
       ],
       "baseline": {
@@ -832,7 +846,7 @@
         "n": 12,
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 8 (D+29)",
+      "last_written_reaction": "좋아요 비공개 · 댓글 8 (D+30)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 비공개(-1)이고 평소대비 기준·상품가액이 없어 평가 보류. 댓글 6건만 확인됨, 데이터 보완 후 재평가 필요",
@@ -854,7 +868,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 44,
+      "days_since_post": 45,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -863,7 +877,7 @@
       },
       "posted_at": "2026-11-14T05:22:24.000Z",
       "permalink": "https://www.instagram.com/p/DftcFvASCuK/",
-      "thumbnail": "https://scontent-mia5-1.cdninstagram.com/v/t15.5256-10/896785618_2176235776297964_7033756572205951873_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDAwMDc4MDkzNjc1MjAxMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=LtVo7ym7Bt4Q7kNvwHEkw3G&_nc_oc=AdpkcV0PJTZC5G75w-x5uEmcmho2upgoFgm4B2UHJ9nBBKlFK0xwUvOJoMWtVPB75VPmOry22XmD6Kkbq3aBL5oO&_nc_zt=23&_nc_ht=scontent-mia5-1.cdninstagram.com&_nc_gid=tRUvlc3Karlvqf9H6dyfIQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQWaxnPu_z4lYyDVbNPk8Lpt5evs9ZH7JBpP0wClBg5WJw&oe=6B30FBBD",
+      "thumbnail": "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/896785618_2176235776297964_7033756572205951873_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMDAwMDc4MDkzNjc1MjAxMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjY0MC5zZHIudmlkZW9fZmlyc3RfZnJhbWVfdGh1bWJuYWlsLkMzLiFBYkNRdDdrSFhvVyJ9&_nc_ohc=tpnqWfVtALsQ7kNvwFIX8OR&_nc_oc=AdqyOlZANzFC_QmKprbLd39xhwQ9F9NqTADoRZ4lSVDpYpNrTQMYw2T_p4T9ksGPeMeXfnTGYaCUS--bwK1ArtTZ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=4-4zm9Kqr6VVKZMpYCPZfg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUKJQQAAAA&oh=00_AQbhpvXv1en6wDQaEuhMeuWvZ7X-2gLKoJVdXcBJ1aqvaA&oe=6B3A363D",
       "caption": "여러분🥹 저 고고서포터즈 3기에 선정되었어요🎉🎉\n\n예전에 프리다이빙을 배우다가 사정이 생겨서 중단했었는데\n이렇게 좋은 기회가 생겨 다시 도전하게 되었어요!\n\n이번에는 중탈하지 않고\n꼭 레벨 2까지 따보려구요‼️\n\n본격적인 활동에 앞서 웰컴키트가 도착했는데요\n과연 어떤 것들이 들어있을까요?👀\n\n언박싱 영상에서 확인해 주세요🥰\n\n#고고서포터즈 #고고다이브 #인투더블루\n@gogodive @intotheblue_store",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -973,6 +987,6 @@
     "account_unavailable": false
   },
   "child_db_id": "d1d39eba-97ed-828b-a16e-0183f8ee28b2",
-  "followers": 1308,
+  "followers": 1313,
   "last_written_score": 132
 }

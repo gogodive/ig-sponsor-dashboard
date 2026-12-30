@@ -1,7 +1,7 @@
 {
   "page_id": "3b339eba-97ed-80fc-a9a6-cb83544ad4e1",
   "row_title_raw": "__inxlaf",
-  "status": "진행 중",
+  "status": "종료",
   "media": [
     "인스타"
   ],
@@ -19,7 +19,7 @@
   "flags": {
     "unresolvable_username": false,
     "non_instagram": false,
-    "overdue_no_output": true,
+    "overdue_no_output": false,
     "account_unavailable": false
   },
   "child_db_id": "70d39eba-97ed-82fd-a627-81c79e0d130e",
