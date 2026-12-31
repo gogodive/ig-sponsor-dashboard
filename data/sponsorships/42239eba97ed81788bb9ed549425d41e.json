@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-30T08:46:50.000Z",
       "permalink": "https://www.instagram.com/p/DgXAklJE930/",
-      "thumbnail": "https://scontent-msp1-1.cdninstagram.com/v/t51.82787-15/938720154_17974574259197016_2437273434807292812_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwMTU3Njc1ODE4NTY0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ08ifQ%3D%3D&_nc_ohc=PA58KXquPlUQ7kNvwGl8HJr&_nc_oc=Adq1xonVQPH6mA0Drp-wJmehAT0gH3z2qo_sfoIE-STje3LdJ791q5uNGhZPRVHF_86InRI-oBATQllwqUoaKyk5&_nc_zt=23&_nc_ht=scontent-msp1-1.cdninstagram.com&_nc_gid=6BH3gpQTznWUJyZJlMrbqQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYnvdru-Z1Fe8FzaHHNCEkR4wJNOZu5JwvLqA3_Mpqy9Q&oe=6B3A2193",
+      "thumbnail": "https://instagram.fmem1-1.fna.fbcdn.net/v/t51.82787-15/938720154_17974574259197016_2437273434807292812_n.heic?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcwMTU3Njc1ODE4NTY0Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTQ0MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ08ifQ%3D%3D&_nc_ohc=PA58KXquPlUQ7kNvwGGVjNn&_nc_oc=AdrAtW81hlYy_F3p7cuDouixAX0PoOzYMpZFmRIroYpTGIauWFFn8ruKg001mMyydJO3n2GsQRZARX0m080rtnTk&_nc_zt=23&_nc_ht=instagram.fmem1-1.fna&_nc_gid=SIbYpJe2W1GhlDOwZv8jYQ&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZCK-b2EFpm-raHxxnSjBS_v61nijrMcqZLK-hYe2nQtA&oe=6B3B7313",
       "caption": "26.11.15 고고다이브 프다 강습🧜‍♀️\n\n서포터즈 선정되고 처음 듣는 프다 강습🫶\n일단 너므너무 설레요.\n\n다 같이 모여 이론 수업을 먼저 듣고\n본격적인 실습을 위해 풀장으로 이동했어요.\n체력 소모를 줄이기 위해서인지\n호흡법처럼 물 밖에서 할 수 있는 건\n최대한 물 밖에서 진행해 주셨어요.\n\n개인적으로 좋았던 건 몸풀기부터 같이 해주셨다는 거예요.\nI인간이라 알아서 몸 풀고 오세요~ 하면\n안 그래도 낯선 공간이라 머쓱코쓱인데\n함께 해주신 덕분에 어색함도 덜했어요.\n\n풀에 들어가서는 물속에서 이동하는 다양한 방법을 알려주셨어요.",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -42,7 +42,7 @@
         "likes": -1,
         "comments": 9
       },
-      "metrics_updated_at": "2026-12-30T10:47:53.973981+09:00",
+      "metrics_updated_at": "2026-12-31T10:32:58.085642+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -205,6 +205,12 @@
           "views": null,
           "likes": -1,
           "comments": 9
+        },
+        {
+          "d": "2026-12-31",
+          "views": null,
+          "likes": -1,
+          "comments": 9
         }
       ],
       "analysis": {
@@ -219,7 +225,7 @@
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
         }
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 9 (D+29)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 9 (D+30)"
     },
     {
       "notion_row_id": "42839eba-97ed-818c-a9db-d8ffbc561017",
@@ -229,7 +235,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": null,
         "vs_baseline": 1.2884869872077636,
@@ -443,7 +449,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
       "frozen": true,
-      "days_since_post": 32,
+      "days_since_post": 33,
       "computed": {
         "er": null,
         "vs_baseline": 1.356859285399206,
@@ -650,8 +656,8 @@
       "media_kind": "피드",
       "upload_date_notion": null,
       "first_seen": "2026-11-30",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -660,7 +666,7 @@
       },
       "posted_at": "2026-11-29T23:56:24.000Z",
       "permalink": "https://www.instagram.com/p/DgWD3kdk1Gf/",
-      "thumbnail": "https://instagram.fluk1-1.fna.fbcdn.net/v/t51.82787-15/938732789_17974526727197016_8196247783432898354_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNDY1ODM0NDUyMzg4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=cmbPEtTpmToQ7kNvwH4GxUE&_nc_oc=AdoZ2CXfVUxkmEaGmMXh5yJXnB4QEqASySMOgqFB_cOGJbsYB7aOrZLB-6hQF1qrEHFy-Dbfg37jv8nfFbMgKV-D&_nc_zt=23&_nc_ht=instagram.fluk1-1.fna&_nc_gid=Hecorl7T-7ooxTBnkZJxZw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQYJw--7WALyKvf3Q3JLRNo2rZ2kF1XnQZgKyyFEYdostQ&oe=6B3A3703",
+      "thumbnail": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/938732789_17974526727197016_8196247783432898354_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTQzNDY1ODM0NDUyMzg4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=cmbPEtTpmToQ7kNvwEHXMOQ&_nc_oc=AdrluKo-ELdXLR3J_LILY5dunvoJ4teK8WIH4_vY1IVydLlNMaafDPkgLckZ0GY0OqhxojBPxawnw2vANpvhXc6q&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=8ulyZFeer4VtxhAmgy1g5w&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQaEqEOi95VZZtAh_GSKQ2xsFj7HCDPdR3lWG3FNzbDpSg&oe=6B3B8883",
       "caption": "내가 프리다이빙 갈 때 무슨 장비 쓰는지 아르켜줄게🤿\n\n🤿 #제품제공\n⭐️ 고고 젤로 오로라 마스크\n블랙이라 물속에서도 시크한 느낌🖤\n\n⭐️ 고고 롤업 스노클\n안 그래도 챙길 거 많은 프다판에\n또로록 말려서 공간도 적게 차지하는 스노클\n얼매나 귀하게여?\n\n⭐️ 고고 리버티 프리다이빙 핀\n메쉬백에 넣어서 들고 다니면\n뚜벅이도 핀 들고 다닐 수 있다있다있다!\n풋포켓은 화이트, 핀은 아이스 색상으로 골랐는데\n반투명이라 물속에서 사진 찍으면 너무 예쁘게 나와요!\n\n⭐️ 고고 프리다이빙 메쉬백\n메쉬백이라 젖은 프리다이빙 핀 넣어도 엄청 금방",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -846,7 +852,7 @@
         "n": 12,
         "captured_at": "2026-11-30T17:42:24.627100+09:00"
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 8 (D+30)",
+      "last_written_reaction": "좋아요 비공개 · 댓글 8 (확정)",
       "analysis": {
         "d3": {
           "one_liner": "좋아요 비공개(-1)이고 평소대비 기준·상품가액이 없어 평가 보류. 댓글 6건만 확인됨, 데이터 보완 후 재평가 필요",
@@ -857,7 +863,9 @@
           "one_liner": "좋아요 비공개, 평소대비 기준·상품가액 미기재로 효율 판단 불가. 댓글 8개만 확인돼 추가 데이터 필요",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "좋아요는 비공개(-1)이고 피드 게시물이라 조회수도 없어, 확정된 공개 지표는 댓글 8개뿐이며 평소 대비 배수도 제공되지 않아 성과를 정량적으로 판단하기 어렵습니다. 팔로워 1,313명 대비 댓글 8개(약 0.6%)는 소규모 계정으로서 무난한 반응이지만 도달 규모 자체가 작고, 상품 가액이 미기재되어 비용 대비 가치는 판정할 수 없습니다. 상품 가액을 확인하고 인사이트(도달·저장 수)를 받거나 평소 게시물 댓글 수와 비교한 뒤 최종 판정하기를 권장합니다.",
+        "final_at": "2026-12-31T10:32:58.085642+09:00"
       }
     },
     {
@@ -868,7 +876,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 45,
+      "days_since_post": 46,
       "computed": {
         "er": null,
         "vs_baseline": null,

@@ -24,13 +24,37 @@
       "upload_date_notion": "2026-09-17",
       "first_seen": "2026-09-18",
       "frozen": true,
-      "days_since_post": 104,
+      "days_since_post": 105,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
-        "cost_per_eng": null,
-        "cost_per_view": null
-      }
+        "er": 0.00368282600526118,
+        "vs_baseline": 0.1888597995847251,
+        "cost_per_eng": 244.89795918367346,
+        "cost_per_view": 3.8240917782026767
+      },
+      "posted_at": "2026-09-16T15:53:30.000Z",
+      "permalink": "https://www.instagram.com/p/DdWphHYptvR/",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/811561802_18622298578060903_6274977522287951563_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=Mzk4NzU1NzExNTY2MjYyMTY0OTE4NjIyMjk4NTcyMDYwOTAz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=CeyZRNGYXc8Q7kNvwE6HEdX&_nc_oc=Adpg6whnFqFGWuPgsayG37Vr19iBN3tyAXams45Y9PV85ksEF03DrQsNBoNE3LrdcBvJhkz9kXanUiCpznVFZyrv&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=4wPPU59BKFGcgnQPFP9kmw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQag_cdb4ne4_5R6SA8VebMMCtdV7KeQAhW9BuslALeVzA&oe=6B3B7B1A",
+      "caption": "#제품제공 @laserin_swim \n\n수경케이스도 이제 ‘수꾸’하는 시대✨\n라세린 말랑가드에 취향대로 지비츠 콕콕 끼워주니까\n세상에 하나뿐인 내 수경케이스 완성🫶🏻\n\n젖은 수경은 빠르게 건조되고,\n고리홀이 있어서 수영가방이나 락커룸 어디든 걸기 편해요!\n\n귀여운데 실용성까지 챙긴 수영인의 소소한 잇템💛\n오늘도 내 수영템은 내 취향 가득담겨있지롱~\n\n@laserin_official\n#라세린 #말랑가드 #수경케이스 #수꾸",
+      "media_type": "VIDEO",
+      "product": "REELS",
+      "owner_username": "swim_ye.rang",
+      "metrics": {
+        "views": 3138,
+        "likes": 47,
+        "comments": 2
+      },
+      "metrics_updated_at": "2026-12-31T10:32:58.085642+09:00",
+      "baseline": {
+        "views_median": 16615.5,
+        "eng_median": 238.0,
+        "n": 8,
+        "captured_at": "2026-12-31T10:32:58.085642+09:00"
+      },
+      "analysis": {
+        "final_verdict": "상품가 12,000원의 저비용 협찬이라 손실 규모는 작고 조회당 3.8원, 참여당 245원의 단가도 크게 비싸지는 않습니다. 하지만 조회 3,138회는 이 계정 평소 게시물의 0.19배에 그쳤고 팔로워 대비 참여율도 0.37%로 낮아, 계정이 가진 도달력을 거의 살리지 못했습니다. 그 결과 비용 대비 가치는 '본전 수준 이하'로 판단되며, 협찬 후 105일 만의 늦은 게시가 영향을 줬을 수 있어 재협찬 시 게시 시점과 콘텐츠 형식을 사전에 합의할 필요가 있습니다.",
+        "final_at": "2026-12-31T10:32:58.085642+09:00"
+      },
+      "last_written_reaction": "조회 3,138 · 좋아요 47 · 댓글 2 · ER 0.4% · 평소대비 0.2x (확정)"
     }
   ],
   "flags": {
@@ -40,5 +64,6 @@
     "account_unavailable": false
   },
   "child_db_id": "74639eba-97ed-8363-a559-01e6d4f686b5",
-  "followers": 13279
+  "followers": 13305,
+  "last_written_score": 19
 }

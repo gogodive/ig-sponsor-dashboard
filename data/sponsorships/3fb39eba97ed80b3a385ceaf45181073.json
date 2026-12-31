@@ -24,13 +24,36 @@
       "upload_date_notion": "2026-11-01",
       "first_seen": "2026-11-04",
       "frozen": true,
-      "days_since_post": 59,
+      "days_since_post": 60,
       "computed": {
-        "er": null,
-        "vs_baseline": null,
-        "cost_per_eng": null,
+        "er": 0.05464111236377302,
+        "vs_baseline": 1.1763754045307444,
+        "cost_per_eng": 88.03301237964237,
         "cost_per_view": null
-      }
+      },
+      "posted_at": "2026-10-31T08:49:13.000Z",
+      "permalink": "https://www.instagram.com/p/DfJw_vRCYmR/",
+      "thumbnail": "https://instagram.feau1-1.fna.fbcdn.net/v/t51.82787-15/883558739_18637809184060903_6541730195970967773_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAxOTk1OTUzOTY4OTc5MTI1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuOTQxLnNkci5yZWd1bGFyX3Bob3RvLkMzLiFBYkNRdDdrSFZnRyJ9&_nc_ohc=8APlkuBOsXoQ7kNvwHNnsds&_nc_oc=AdpNFHhx3aVVx4W-rq7eYWEqoVKz5QkmvP08oR1if9Xy0M92dDPK66qJD1zyBmBaYGuh2G_jSUSpd4fS7LpoXxDi&_nc_zt=23&_nc_ht=instagram.feau1-1.fna&_nc_gid=zBd7e7nhyqq_gBTHOfx0TA&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYxX7hT6ZmQCuW6fJhuARnKc4KtlSYN_JrtwlW2lBpi4Q&oe=6B3B8DE1",
+      "caption": "#제품제공 @laserin_swim \n.\n.\n.\n🌌 밤하늘을 그대로 입은 듯한 수영복 💙\n\n여러분 수영복에 은하수를 담으면 이런 느낌일까요? ✨\n\n이번에 착용한 수영복은\nLASERIN | MIDNIGHT STAR FIXED BACK\n\n💟 164cm / 54kg / 145T / S사이즈 착용\n\n깊고 차분한 미드나잇 네이비 바탕에\n푸른빛 은하수와 작은 별들이 흩뿌려진 듯한 프린팅\n\n특히 가슴 부분에 은하수가 집중되어 있고\n허리 아래로 갈수록 짙어지는 컬러 덕분에\n시선이 자연스럽게 위로 향하면서\n허리라인이 한층 슬림해 보이는 느낌이랄까요",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "owner_username": "swim_ye.rang",
+      "metrics": {
+        "likes": 701,
+        "comments": 26
+      },
+      "metrics_updated_at": "2026-12-31T10:32:58.085642+09:00",
+      "baseline": {
+        "views_median": null,
+        "eng_median": 618.0,
+        "n": 8,
+        "captured_at": "2026-12-31T10:32:58.085642+09:00"
+      },
+      "analysis": {
+        "final_verdict": "상품 가액 64,000원으로 참여 727건(좋아요 701·댓글 26)을 얻어 참여 1건당 88원이 들었고, 팔로워 대비 참여율도 5.46%로 높아 비용 대비 가치는 있는 협찬이었다. 다만 평소 대비 1.18배로 계정의 일상 게시물보다 약간 나은 수준에 그쳐, 협찬 콘텐츠가 추가 반응을 크게 끌어내지는 못했다(베이스라인 n=8로 표본은 작다). 피드 게시물이라 조회수 지표가 없어 실제 도달 규모는 확인할 수 없다는 점도 감안해야 한다.",
+        "final_at": "2026-12-31T10:32:58.085642+09:00"
+      },
+      "last_written_reaction": "좋아요 701 · 댓글 26 · ER 5.5% · 평소대비 1.2x (확정)"
     }
   ],
   "flags": {
@@ -40,5 +63,6 @@
     "account_unavailable": false
   },
   "child_db_id": "bd039eba-97ed-820b-bca0-01b7c75149d9",
-  "followers": 13279
+  "followers": 13305,
+  "last_written_score": 118
 }

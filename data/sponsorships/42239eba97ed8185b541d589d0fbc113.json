@@ -24,26 +24,26 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": false,
-      "days_since_post": 29,
+      "days_since_post": 30,
       "computed": {
         "er": 0.002904865649963689,
-        "vs_baseline": 0.46268088347296266,
+        "vs_baseline": 0.4630616907844631,
         "cost_per_eng": null,
         "cost_per_view": null
       },
       "posted_at": "2026-11-30T15:20:21.000Z",
       "permalink": "https://www.instagram.com/p/DgXtRb4P4cA/",
-      "thumbnail": "https://scontent-mia5-2.cdninstagram.com/v/t51.82787-15/938646476_18120266642595553_3120101910558090596_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg5ODMwMDg0NzEzMDM2ODE4MTIwMjY2NjM5NTk1NTUz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=NNnw7RFfqBUQ7kNvwHLLB9u&_nc_oc=AdpYaErzR8wEsamy3-PEpZJjABBOfscP_fvgwZp1K77ZC50995Ha8Tc6Sp0FK_ttTYY&_nc_zt=23&_nc_ht=scontent-mia5-2.cdninstagram.com&_nc_gid=21HlypeOA3SBiuSp1VQrhw&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQZywliqzSiI-lRc2OFXbMq-Q8oxA9HuAjY4okVMY5a2OQ&oe=6B3A303C",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/938646476_18120266642595553_3120101910558090596_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg5ODMwMDg0NzEzMDM2ODE4MTIwMjY2NjM5NTk1NTUz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=NNnw7RFfqBUQ7kNvwEiohoc&_nc_oc=AdoDydY2vu9c61FWVJZ7s85Gw6PSVIMFzAJrQzCmw-stPPiG3_5hHFSETyJegFTjp3K3kT1E85m9vwSjbDkKmXf-&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=m-qGCG4Uu7qmZs10vi8OXA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYQ6IHcAgf0wtQ5VWY0OYPxuQlWUWgjDRGuLGmB20cGTQ&oe=6B3B81BC",
       "caption": "프리다이빙 What‘s in my bag 🫧\n\n·고고 메쉬백 \n·고고 젤로 마스크\n·고고 리버티 핀 \n·고고 롤업 스노클\n블루 자수 타월 💙 크록스 지비츠 🖤 기모 후드티\n\n고고 장비로 풀셋팅 끝 ✔️ \n\n#고고다이브 #고고서포터즈 #인투더블루",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "dasolgolf_record",
       "metrics": {
-        "views": 1215,
+        "views": 1216,
         "likes": 16,
         "comments": 0
       },
-      "metrics_updated_at": "2026-12-30T10:47:53.973981+09:00",
+      "metrics_updated_at": "2026-12-31T10:32:58.085642+09:00",
       "history": [
         {
           "d": "2026-12-03",
@@ -206,15 +206,21 @@
           "views": 1215,
           "likes": 16,
           "comments": 0
+        },
+        {
+          "d": "2026-12-31",
+          "views": 1216,
+          "likes": 16,
+          "comments": 0
         }
       ],
       "baseline": {
         "views_median": 2626,
         "eng_median": 32,
         "n": 3,
-        "captured_at": "2026-12-30T10:47:53.973981+09:00"
+        "captured_at": "2026-12-31T10:32:58.085642+09:00"
       },
-      "last_written_reaction": "조회 1,215 · 좋아요 16 · 댓글 0 · ER 0.3% · 평소대비 0.5x (D+29)",
+      "last_written_reaction": "조회 1,216 · 좋아요 16 · 댓글 0 · ER 0.3% · 평소대비 0.5x (D+30)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 1122로 평소의 0.61배, 참여율 0.29%·댓글 0으로 부진하며 상품 가액 미기재로 비용효율은 판단 불가",
@@ -235,8 +241,8 @@
       "media_kind": "릴스",
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.007262164124909223,
         "vs_baseline": 1.1382330540746382,
@@ -245,7 +251,7 @@
       },
       "posted_at": "2026-11-29T03:30:39.000Z",
       "permalink": "https://www.instagram.com/p/DgVCet-P-vD/",
-      "thumbnail": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/929418130_18120036572595553_2921175442484838709_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTE0NzE0NzY3NDk3MTA3NTE4MTIwMDM2NTY5NTk1NTUz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=IiIpsunercUQ7kNvwEnFjjs&_nc_oc=AdrZzUYC_v3mPJTgeGnzCrOcfADbRVT6z9VjtH4HWyqIDJnw8QurnZGXJKfVucNSHYI&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=YGQ6LreMkSpMbWQpMTSK2A&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQbpkXzqvqKwFRgxNLYxHu3P_e4I9PnuPKVRfqf6uEjdMA&oe=6B3A4306",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/929418130_18120036572595553_2921175442484838709_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTE0NzE0NzY3NDk3MTA3NTE4MTIwMDM2NTY5NTk1NTUz.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=IiIpsunercUQ7kNvwFSPQs1&_nc_oc=AdozZDjIKWqCuQz55q9gH54s8OlpkwlWgPY0SpK-TA83vsAvGeUOt7MuPQFDi8hrmKw&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=B36tOTFqBx78EuL6UlzkdA&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQbWU95860dUkEAFEuRYgJKmlaFCe5fM2loo-hEQEiNqwQ&oe=6B3B9486",
       "caption": "고고다이브 프리다이빙 강습 후기 Pt. 2 🫧🩵\n\n프리다이빙, 어디서 배울지 고민이라면 🤿\n\n저는 고고다이브 초급 강습으로 시작했어요\n\n✔️ 이론 수업\n 이론 수업도 재밌어서 시간 가는 줄 모르고 들었어요!\n✔️ 실습준비\n기초 자세부터 하나씩 잡아주셨어요\n✔️ 장비 사용법\n확실히 올바른 착용법을 배우니까 발 까짐도, 마스크에 물 차는 것도 없었어요\n✔️ STA · DYN · FIM · 덕다이빙\n처음엔 헷갈리고 어색했는데, 피드백을 바로바로 해주시니까 이해가 잘 되고 재밌었어요!! \n\n주희쌤과 함깨 한 강습 만족도 최상🩵\n저 코칭반 ",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -432,7 +438,7 @@
         "n": 3,
         "captured_at": "2026-12-30T10:47:53.973981+09:00"
       },
-      "last_written_reaction": "조회 2,989 · 좋아요 36 · 댓글 4 · ER 0.7% · 평소대비 1.1x (D+30)",
+      "last_written_reaction": "조회 2,989 · 좋아요 36 · 댓글 4 · ER 0.7% · 평소대비 1.1x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "평소대비 1.31x로 초기 반응은 무난하나 참여율 0.58%로 낮고, 상품 가액 미상이라 비용효율 판단은 보류",
@@ -443,7 +449,9 @@
           "one_liner": "평소대비 1.18x로 소폭 상회하나 베이스라인 n=3이라 신뢰 낮고, 상품 가액 미기재로 비용효율은 판단 불가",
           "days": 14,
           "analyzed_at": "2026-12-13T18:00:06.240123+09:00"
-        }
+        },
+        "final_verdict": "조회 2,989회(팔로워의 약 54%)와 평소 대비 1.14배로 계정 평균 수준의 노출은 확보했지만, 참여율 0.73%(좋아요 36·댓글 4)는 낮고 베이스라인도 3개뿐이라 '평소보다 잘 나왔다'고 보기는 어렵습니다. 상품 가액이 기재되지 않아 조회당·참여당 비용은 산출할 수 없으며, 골프 중심 계정으로 보여 다이빙·수영 타깃과의 적합도에도 의문이 있습니다. 저가 제품이라면 소폭의 노출 효과로 손익분기 수준이겠으나, 고가 제품이라면 비용 대비 가치는 낮았던 것으로 판단되므로 가액을 확인한 뒤 재계약 여부를 결정하길 권합니다.",
+        "final_at": "2026-12-31T10:32:58.085642+09:00"
       }
     },
     {
@@ -454,7 +462,7 @@
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.00944081336238199,
         "vs_baseline": 1.1863688871775124,
@@ -667,8 +675,8 @@
       "media_kind": "피드",
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.00962236746550472,
         "vs_baseline": 0.7737226277372263,
@@ -677,7 +685,7 @@
       },
       "posted_at": "2026-11-29T10:47:32.000Z",
       "permalink": "https://www.instagram.com/p/DgUplwEoy7e/",
-      "thumbnail": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/932008097_18120124781595553_2517440802245705707_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTAwMTAyMjgyOTQ4NzA1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=DsCq6aVIZNkQ7kNvwFdXMhR&_nc_oc=Adq-ljvGvGggPu6KlQg1HtLUSiVzsYs10yLgd3HGmE6JYmUmHEboflWUB4plJl5qXIY&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=ur-F6kWHEIEX42Jul95zOQ&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYoS1xDsMmX-aFXuqFCjnrYyQK4gV0yB4KuBTMmmADkqQ&oe=6B3A3F21",
+      "thumbnail": "https://scontent-xxc1-1.cdninstagram.com/v/t51.82787-15/932008097_18120124781595553_2517440802245705707_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTAwMTAyMjgyOTQ4NzA1Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMjE2MC5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=8sf6Mt1TYjkQ7kNvwGBV8gA&_nc_oc=AdpkiXdUoHn6T-Fax40vt1yVYq8dEIH2NZT88pEH-_Fd4cvfc628oXjNVROfhcTfgvU&_nc_zt=23&_nc_ht=scontent-xxc1-1.cdninstagram.com&_nc_gid=xdNbGIhFIsjsokNcPDmXzw&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQYnA3tuO2qFqhGO6n7a4_vQsxkBjkCdk0LZPGJjibi4hQ&oe=6B3B90A1",
       "caption": "프리다이빙 시작하려는데 장비는 어떤 걸 사야 할까요?\n\n제가 장비 고를 때 직접 체크한 기준을 정리해 봤어요 📝\n\n📌 장비 체크리스트\n ☑️ 마스크가 얼굴에 들뜨지 않고 이퀄라이징이 편한가? ☑️ 스노클은 가볍고 휴대가 쉬운가? ☑️ 핀이 입문자가 차기에 부담 없는가? ☑️ 발이 까지지 않고 편하며 추진력이 좋은가? ☑️ 가방은 젖은 장비를 한 번에 챙길 수 있는가?\n\n이 기준으로 추천하는 #고고다이브 장비를 소개할게요 🔜\n\n🤿 #고고젤로마스크 (화이트 / 퍼플 오로라)\n · 동양인 두상에 맞춘 설계라 얼굴에 착 붙어요 · 광각 렌",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -863,7 +871,7 @@
         "n": 10,
         "captured_at": "2026-12-30T10:47:53.973981+09:00"
       },
-      "last_written_reaction": "좋아요 45 · 댓글 8 · ER 1.0% · 평소대비 0.8x (D+30)",
+      "last_written_reaction": "좋아요 45 · 댓글 8 · ER 1.0% · 평소대비 0.8x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 평소대비 0.56x·참여율 0.69%로 평소 절반 수준 부진, 상품가액 미확인이라 비용효율 판단 보류",
@@ -874,7 +882,9 @@
           "one_liner": "평소대비 0.71x·참여율 0.87%로 부진, 가액 미상이라 비용효율 판단 불가·골프계정 타깃 적합성 재검토",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "평소 대비 0.77배(베이스라인 n=10)로 확정되어 계정 평소 수준에도 못 미쳤고, 팔로워 대비 참여율 0.96%(좋아요 45·댓글 8)도 5천 명대 계정치고 낮은 편입니다. 게다가 계정명(golf_record)으로 보아 주 타깃이 골프 관심층일 가능성이 커 다이빙·수영 브랜드와의 오디언스 적합도도 의문입니다. 상품 가액이 미기재라 참여당 비용은 산출할 수 없지만, 성과와 적합도를 함께 보면 비용 대비 가치는 낮았다고 판단되며, 같은 조건의 재협찬은 권장하지 않습니다.",
+        "final_at": "2026-12-31T10:32:58.085642+09:00"
       }
     },
     {
@@ -885,7 +895,7 @@
       "upload_date_notion": "2026-11-17",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 42,
+      "days_since_post": 43,
       "computed": {
         "er": 0.00907770515613653,
         "vs_baseline": 0.7407407407407407,
@@ -1032,7 +1042,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 45,
+      "days_since_post": 46,
       "computed": {
         "er": 0.015068990559186637,
         "vs_baseline": 2.682684670373312,
