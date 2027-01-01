@@ -23,8 +23,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-30T14:51:22.000Z",
       "permalink": "https://www.instagram.com/p/DgXqAROS5AS/",
-      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/938718259_18039662207852054_5895791630207050418_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MzkyNzAzNTIxOTk4NjE4MDM5NjYyMjA0ODUyMDU0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=DyVXC6EFaDIQ7kNvwHrnks6&_nc_oc=AdqmC3HZl6Zqo77DmUZFTR2xnkDUIUqNTjgr9W65WTZj7CrxliVB0VAOJ9PJh-Lhdn-tfhPveIBD6ZOTPzTYEwtF&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=eRFKihVpWG4orwSanhg_hQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYs_leB0AG8inkcB-6FbJ_elGLnwp3k0qGjbO161EI3Mw&oe=6B3B8C1F",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938718259_18039662207852054_5895791630207050418_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTg4MzkyNzAzNTIxOTk4NjE4MDM5NjYyMjA0ODUyMDU0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=DyVXC6EFaDIQ7kNvwFQ-URu&_nc_oc=Adok80fSTypQt7BKz8I3o8Vj9RIY8xAvOHfypyH9jlxGbt2Z7dK3jLfh7M7QK-qkGlI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=SUaf1QBA-oCkUPBTkP4WSw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYa3QzYzOK2Y7ry-Gd8htkijwW688kdsmRynMQpI_gFgw&oe=6B3CDD9F",
       "caption": "GOGO DIVE | GEAR REVIEW\n\n프리다이빙을 처음 배우면서 경험해 본 고고다이브와 인투더블루의 장비들!\n\n이번 강습에서는 다양한 장비를 직접 착용하고 사용해 볼 수 있었습니다.\n\n프리다이빙은 장비를 올바르게 사용하는 것도 중요한 만큼, 강습을 통해 장비 사용법을 익히고 실제 수중 환경에서 경험해 볼 수 있었습니다.\n\n앞으로도 다양한 프리다이빙 장비와 경험을 소개해 드리겠습니다!\n\n#고고다이브 #gogodive #프리다이빙초보 #장비리뷰 #고고다이브서포터즈",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -214,7 +214,7 @@
           "comments": 0
         }
       ],
-      "last_written_reaction": "조회 8,947 · 좋아요 비공개 · 댓글 0 (D+30)",
+      "last_written_reaction": "조회 8,947 · 좋아요 비공개 · 댓글 0 (확정)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 4,591(팔로워의 17%)·댓글 0, 좋아요 숨김에 평소대비·상품가액 정보가 없어 효율 판단 보류",
@@ -225,7 +225,9 @@
           "one_liner": "조회 6,981(팔로워 대비 26%)은 무난하나 댓글 0·좋아요 비공개이고, 평소대비·가액 미상이라 비용효율 판단 보류",
           "days": 15,
           "analyzed_at": "2026-12-16T00:18:40.137548+09:00"
-        }
+        },
+        "final_verdict": "30일 확정 조회수는 8,947회로 팔로워(26,614명) 대비 약 34% 수준의 도달을 확보했으나, 좋아요는 비공개(-1)여서 측정할 수 없고 댓글은 0건이라 실제 반응이나 구매 관심은 확인되지 않습니다. 상품 가액과 평소 게시물 대비 지표가 없어 비용 대비 가치를 확정할 수 없으며, 성과는 노출 중심의 제한적 수준으로 판단됩니다. 협찬 상품이 저가라면 조회당 비용 측면에서 수용 가능하지만, 고가 제품이었다면 반응 지표가 부족해 재협찬 전에 가액과 평소 성과를 확인해야 합니다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       }
     },
     {
@@ -235,8 +237,8 @@
       "media_kind": "피드",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -245,7 +247,7 @@
       },
       "posted_at": "2026-11-30T11:44:45.000Z",
       "permalink": "https://www.instagram.com/p/DgXU7u_Eg5y/",
-      "thumbnail": "https://scontent-lga3-3.cdninstagram.com/v/t51.82787-15/936936814_18039644675852054_8368600446843444757_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc5MDgxOTQ4MDUwNTM4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=Z0g82LBpms4Q7kNvwGQ3BsS&_nc_oc=Adq7skvy4iA25SqZm-R9w67Hgoo8wjOIHdh-fZCKl5XLQ3vY_0c8vNG5MjIdT7wiSRKoLN_iEkGaItAfEQFwqiOz&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=ZS7F2kM3oPHubgUYoIVHFw&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQbVUWQAa-EaWs_VKxJd6Rvr_SPaTQK2KXReWoLwcIBmiA&oe=6B3B8875",
+      "thumbnail": "https://instagram.fjan1-1.fna.fbcdn.net/v/t51.82787-15/936936814_18039644675852054_8368600446843444757_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTc5MDgxOTQ4MDUwNTM4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNzIwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=Z0g82LBpms4Q7kNvwH-huny&_nc_oc=AdqWokuKDBeHboKC26Co3tnt822xz_GOkQdOafqHttLqo9I5M3CrtgSWQMKaa5_C8lE&_nc_zt=23&_nc_ht=instagram.fjan1-1.fna&_nc_gid=j5Fiv7kE5gOANJSmuYgfRg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUKJQQAAAA&oh=00_AQaObCKl2hI1L28Dm3zh1NHGHLmkk8flnQ0XjoKwL3Tqeg&oe=6B3CD9F5",
       "caption": "고고다이브 서포터즈 3기 지급 장비 리뷰 🐬\n\n이번에는 지급받은 롱핀부터 마스크, 스노클까지 직접 사용해 봤습니다!\n\n물속에서 직접 착용하고 사용해 보니 장비마다 느껴지는 특징도 달랐는데요.\n\n앞으로도 프리다이빙을 경험하며 다양한 모습 보여드리겠습니다!\n#고고다이브 #고고다이브서포터즈 #프리다이빙 #장비리뷰 #인투더블루\n\n고고다이브 리버티 화이트 롱핀\n(GOGODIVE LIBERTY LONG FINS)\n\n이번 프리다이빙 강습에서 직접 착용해 본 고고다이브 리버티 화이트 롱핀!\n\n화이트 컬러의 깔끔한 디자인이 돋보이고, 실제 수중에서",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -435,9 +437,11 @@
           "one_liner": "좋아요 비공개, 평소대비·가액 자료 없어 효율 평가 불가. D+15 댓글 0건은 저조 신호이니 원본 지표 확인 필요",
           "days": 15,
           "analyzed_at": "2026-12-16T00:18:40.137548+09:00"
-        }
+        },
+        "final_verdict": "좋아요 -1은 실제 수치가 아니라 좋아요 숨김 또는 수집 오류로 보이며, 피드 게시물이라 조회수도 없고 '평소대비' 기준치와 상품 가액도 비어 있어 비용 대비 가치를 판정할 수 없습니다. 확인 가능한 지표는 팔로워 26,614명 규모에서 댓글 0개뿐이라 반응이 약했을 가능성이 있지만, 이것만으로 실패라고 단정하기는 어렵습니다. 인플루언서에게 인사이트 캡처(도달·노출·저장·좋아요)를 요청하고 상품 가액을 확인한 뒤 재평가해야 합니다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "좋아요 비공개 · 댓글 0 (D+30)"
+      "last_written_reaction": "좋아요 비공개 · 댓글 0 (확정)"
     },
     {
       "notion_row_id": "42839eba-97ed-8104-afce-ef23b02dd9c8",
@@ -447,7 +451,7 @@
       "upload_date_notion": "2026-11-29",
       "first_seen": "2026-11-30",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -661,7 +665,7 @@
       "upload_date_notion": "2026-11-25",
       "first_seen": "2026-11-25",
       "frozen": true,
-      "days_since_post": 36,
+      "days_since_post": 37,
       "computed": {
         "er": null,
         "vs_baseline": null,
@@ -844,7 +848,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 50,
+      "days_since_post": 51,
       "computed": {
         "er": 0.0022920267528368527,
         "vs_baseline": null,

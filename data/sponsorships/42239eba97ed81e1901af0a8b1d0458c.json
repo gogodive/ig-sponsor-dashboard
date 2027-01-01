@@ -23,8 +23,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.0967741935483871,
         "vs_baseline": null,
@@ -33,7 +33,7 @@
       },
       "posted_at": "2026-11-30T04:46:47.000Z",
       "permalink": "https://www.instagram.com/p/DgWkbjoRdL2/",
-      "thumbnail": "https://scontent-lax3-2.cdninstagram.com/v/t51.82787-15/933180960_18102437108541814_2011065418639913862_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU3NzkzODk2ODQ5ODkzNDE4MTAyNDM3MTA1NTQxODE0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=qmMKuGDlFJcQ7kNvwEhuW-r&_nc_oc=AdrxptIThpZJDZBRXkXSZq0A55ik83CjudTO5ylCR0GswIWbW5ue3D7uZG0Lpj5XGkE&_nc_zt=23&_nc_ht=scontent-lax3-2.cdninstagram.com&_nc_gid=d_RdEfNpiJQGs_ERPCj15Q&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQYz2wWJPnkYOuM_f3zSs0rW0Bd5LaP36tVGmC_XbfChwA&oe=6B3B8B74",
+      "thumbnail": "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/933180960_18102437108541814_2011065418639913862_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU3NzkzODk2ODQ5ODkzNDE4MTAyNDM3MTA1NTQxODE0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=QE2vgNJHlmsQ7kNvwGNPDXc&_nc_oc=Adq71vjp-vIy37BfROgi5bdEoRC9aK9iBAfC2zF-6wjDXzk1iwTiURrdFXh_NfMBmQRBXY-zvVkyhmGoRTOGh158&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=j13vLneC2JfsKMS72oRvlw&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQatVjy0iy2A31QHkhIOTvzpbisyYYyzCVAXyZwQs6vIXQ&oe=6B3CDCF4",
       "caption": "고고 서포터즈 강습 후기 🩵\n\n프리다이빙 강습 받구 왔습니다 😉\nSTATIC 숨참기\nDYNAMIC 다이나믹\nFREE IMMERSION 프리이머전\n\n#고고서포터즈3기 #고고다이브 #인투더블루 #고고서포터즈",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -224,9 +224,11 @@
           "one_liner": "팔로워 7.4배 조회·참여율 10.2%로 도달 양호하나 평소대비·상품가액 미확인으로 효율 판단 보류",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "팔로워 434명의 나노 계정이지만 릴스 조회 3,117회로 팔로워의 약 7.2배에 도달해 비팔로워 노출이 컸습니다. 팔로워 대비 참여율도 9.68%(좋아요 36·댓글 6)로 양호하나, 조회 대비 좋아요율은 약 1.2%에 그쳐 시청이 반응으로 이어진 정도는 평범합니다. 상품 가액과 평소 게시물 기준치가 없어 비용 효율을 확정할 수 없으며, 절대 규모가 작으므로 협찬품 가액이 약 3만 원 이하(조회당 약 10원 이하)라면 가치 있는 협찬이고 그보다 높다면 이 게시물 단독 성과만으로는 비용 대비 효과가 부족하다고 판단합니다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "조회 3,117 · 좋아요 36 · 댓글 6 · ER 9.7% (D+30)"
+      "last_written_reaction": "조회 3,117 · 좋아요 36 · 댓글 6 · ER 9.7% (확정)"
     },
     {
       "notion_row_id": "42a39eba-97ed-81d3-9c53-ff7b6eb77ea4",
@@ -235,8 +237,8 @@
       "media_kind": "피드",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.12903225806451613,
         "vs_baseline": 0.5436893203883495,
@@ -245,7 +247,7 @@
       },
       "posted_at": "2026-11-30T04:21:06.000Z",
       "permalink": "https://www.instagram.com/p/DgWiKTCmaHg/",
-      "thumbnail": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/938479026_18102435182541814_6519315878822784830_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU2MjE2MDk1NzIzMjk2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=-flWhKdtXKMQ7kNvwGjc6pa&_nc_oc=Ado8IUVX-9jO-ya9Ps1463t_nuoczI7uyTp1Q5OCoj3_i9Bm0_iLGXbUTrwD92zC2hWfSG9jCbgWJwZB6EQNkc6C&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=hp2MIC7Po5tXf_ICWGqFJw&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZ1ccGW1_zAK5W2iHlg84FSKZFr_CwznUvW_n72x5R7BQ&oe=6B3B8908",
+      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/938479026_18102435182541814_6519315878822784830_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU2MjE2MDk1NzIzMjk2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTIwNi5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=yfUv1JBKii0Q7kNvwFhzTOs&_nc_oc=AdptghiYxRIpA8BhgTi_47PCoYus2mDgy53eyNe6363drTfXvpRzaUrLWQkN1TF17VqXX11jqA5QQcZgVLgSQrlb&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=hAOspfaqVw1BpSKV0QlL8A&_nc_ss=70789&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbAAxFZgA5nXIHfAW3cc0ANOxsUgKXVjP1DYmMDkWVmxA&oe=6B3CDA88",
       "caption": "고고서포터즈 3기 장비 리뷰 🩵\n\n고고다이브와 함께하는 프리다이빙!! \n활동하면서 너무 사용 잘 하고 있어요 ☺️\n\n제품\n고고 리버티 핀 \n고고 메쉬백\n고고 롤업 스노클\n고고 젤로 마스크\n\n@gogodive @intotheblue_store \n\n#고고서포터즈 #고고서포터즈3기 #고고다이브 #인투더블루 #제품제공 \n\n고고 리버티 핀 차고 물 들어가자마자 킥 느낌이 깔끔했고, 발에 착 감기는 느낌이라 오래 차고 있어도 부담이 덜했어요!\n\n그리고 장비 챙길 때 은근 신경쓰이는 게 가방인데, 젖은 장비 담기 편한 고고 메쉬백도 같이 쓰니까",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -441,9 +443,11 @@
           "one_liner": "D+14 평소대비 0.56x로 평소의 절반 수준에 그쳐 부진, 상품가액 미확인으로 비용효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "팔로워 434명의 나노 계정에서 좋아요 52·댓글 4로 참여율 12.90%는 수치상 높아 보이지만, 이는 작은 팔로워 규모 때문이며 실제로는 계정의 평소 게시물 중앙값의 0.54배에 그쳐 협찬 콘텐츠가 평소보다 약 절반 수준의 반응만 얻었다. 피드 게시물이라 조회수가 없고 절대 도달 규모도 매우 작아 인지도 확산 효과는 제한적이다. 상품 가액이 미기재되어 비용 대비 효율은 확정할 수 없으나, 저가 제품 1회 제공 수준이라면 수용 가능한 범위이고 그 이상의 비용이었다면 가치가 낮은 협찬으로 판단된다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "좋아요 52 · 댓글 4 · ER 12.9% · 평소대비 0.5x (D+30)"
+      "last_written_reaction": "좋아요 52 · 댓글 4 · ER 12.9% · 평소대비 0.5x (확정)"
     },
     {
       "notion_row_id": "42a39eba-97ed-81e0-b24c-de39d9a18a63",
@@ -452,8 +456,8 @@
       "media_kind": "피드",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.11981566820276497,
         "vs_baseline": 0.5048543689320388,
@@ -462,7 +466,7 @@
       },
       "posted_at": "2026-11-30T06:07:24.000Z",
       "permalink": "https://www.instagram.com/p/DgWuU4bGYuQ/",
-      "thumbnail": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/938100204_18102440597541814_514478866526736553_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTYxNjQ2ODc4MzQ3ODI3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=QZfMpT7Bb_sQ7kNvwHg_rsc&_nc_oc=AdqdvogTSvERTliTvapapmrIEY3Tx-Ga1_HYAEvzlSlNWEOpYM2xaB1k9gMuE5yJ7E0&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=ptNJXYBx4aqg54Oqi3Thsg&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQbZZJrmbWEPoYuZD3OG51fyfN70V-fWA517WNom27NBvw&oe=6B3B95C2",
+      "thumbnail": "https://scontent-det1-1.cdninstagram.com/v/t51.82787-15/938100204_18102440597541814_514478866526736553_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTYxNjQ2ODc4MzQ3ODI3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMzA3MS5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0hWZ0cifQ%3D%3D&_nc_ohc=QZfMpT7Bb_sQ7kNvwGfWSaw&_nc_oc=AdoHlRv4MS1_s6q_rYD59HGl3TcsJ9uTbtgG9ywbWvX93a6BbVR5qYwfQDqTxviXhrQ&_nc_zt=23&_nc_ht=scontent-det1-1.cdninstagram.com&_nc_gid=Oavo8G7Uc3EuM4zv_vTx-A&_nc_ss=70b8c&_nc_ct=FQQlFBUKLDwVCBUCJQQAAAA&oh=00_AQZxNRj4M8CaN1eF5aQVZXrgL9mSeBEmqPW6JSEUqrxGLg&oe=6B3CE742",
       "caption": "고고 서포터즈 강습 후기 🩵\n\n고고다이브에서 프리다이빙 강습 받고 왔습니다!\n고고다이브는 무제한 코칭반을 운영하고 있어서\n될때까지 연습과 강습을 받을 수 있어요!\n\n저도 아직 이퀄이 안돼서 🥲 연습 많이 나가려구요\n나랑 프리다이빙 배우실 분 🙋\n\n@gogodive @intotheblue_store \n\n#프리다이빙 #고고서포터즈 #고고서포터즈3기 #인투더블루\n\n프리이머전은 라인을 잡고 물속 깊이 하강해야해요!\n내려가려면 이퀄라이징이 잘 되어야 하는데\n아직은 어려운 프린이 🥹\n하지만 강사님이 너무 잘 설명해주셔서\n놀랍게도 이론은 100",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
@@ -658,9 +662,11 @@
           "one_liner": "평소대비 0.52x·댓글 0으로 저조, 참여율 12.68%는 소규모 계정 효과일 뿐이며 상품가 미상으로 비용효율 판단 불가",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "팔로워 434명 대비 참여율 11.98%는 수치상 높아 보이지만, 좋아요 52·댓글 0으로 본인 평소 게시물 중앙값의 절반(0.50x)에 그쳐 협찬 게시물이 오히려 관심을 덜 받았고 제품에 대한 대화나 문의도 전혀 일어나지 않았습니다. 상품 가액이 확인되지 않아 정확한 비용 대비 효율은 산정할 수 없으나, 절대 도달 규모가 수십 명 수준이라 저가 소모품 협찬이 아니라면 비용 대비 가치는 낮다고 판단됩니다. 서포터즈 활동을 이어간다면 단발 노출 효과보다는 콘텐츠 2차 활용권 확보나 다이빙·수영 커뮤니티 내 장기 신뢰 구축 관점에서 재평가하는 것이 적절합니다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "좋아요 52 · 댓글 0 · ER 12.0% · 평소대비 0.5x (D+30)"
+      "last_written_reaction": "좋아요 52 · 댓글 0 · ER 12.0% · 평소대비 0.5x (확정)"
     },
     {
       "notion_row_id": "42a39eba-97ed-81e3-8499-c0376de1293f",
@@ -669,8 +675,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.10829493087557604,
         "vs_baseline": null,
@@ -679,7 +685,7 @@
       },
       "posted_at": "2026-11-30T05:20:33.000Z",
       "permalink": "https://www.instagram.com/p/DgWoky_BOmj/",
-      "thumbnail": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/936087228_18102438914541814_8287040019878165599_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU5NjE2NjExNzU4MzI2NzE4MTAyNDM4OTExNTQxODE0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=blvEFkut8cYQ7kNvwEoa0Hv&_nc_oc=AdpDRYuZxMIPNFyVEs-wpi9Uy95ZS-uOgajDbkiCR3vITQo55F-tEGFSwzANr8MAsIjCe7OFi1ILDUuRqswvvhPX&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=SQRPszUrZNauBBP46fctrQ&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQa4pwT4yqQjbctjRqyZ2pRTKh7lxWN8xNfds4mk2EPlbQ&oe=6B3B68E4",
+      "thumbnail": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/936087228_18102438914541814_8287040019878165599_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU5NjE2NjExNzU4MzI2NzE4MTAyNDM4OTExNTQxODE0.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl9zZWxlY3RlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=blvEFkut8cYQ7kNvwEQdKLn&_nc_oc=AdqNjmEsHSSeDJgfQ2TSaYZubq2STOjWSThkJxd-VKIqUtvJWPr7cJaw03VlUrRG6Qk&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=Zq4muA05LOeFsZykF65msQ&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaw0XCnV8lgUVZEo7PiDfVEyVvTlp7E7oGZ95CufUseTw&oe=6B3CF2A4",
       "caption": "고고 서포터즈 제품 후기 🩵\n\n꿈에 그리던 장비를 몽땅 가지고 수영하는 기분이란 ☺️✨\n\n고고 젤로 마스크\n고고 롤업 스노클\n고고 리버티 핀\n고고 메쉬백\n그리고 후드티와 반팔티까지!!\n\n좋은 제품으로 프리다이빙 더 열심히 할게요🩵\n\n#고고서포터즈3기 #고고서포터즈 #인투더블루 #고고다이브",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -870,9 +876,11 @@
           "one_liner": "조회 2,438회로 팔로워 5.9배 도달, 참여율 11.5%로 양호하나 평소대비·상품가액 미제공으로 비용효율 판단은 보류",
           "days": 14,
           "analyzed_at": "2026-12-14T18:24:39.420272+09:00"
-        }
+        },
+        "final_verdict": "팔로워 434명의 나노 계정인데 릴스 조회수 2,543회(팔로워의 약 5.9배)와 참여율 10.83%를 기록해, 계정 규모에 비하면 비팔로워 도달과 반응이 모두 양호했다. 다만 절대 도달 규모가 작고 댓글이 4개에 그쳐 구매 관심으로 이어졌다고 보기는 어렵다. 상품 가액과 평소 게시물 대비 수치가 없어 비용 대비 가치를 확정할 수는 없다. 다만 협찬 상품이 저가 소모품 수준이면 조회당 비용이 합리적인 편이라 가치가 있었다고 볼 수 있고, 고가 장비였다면 인지도 확보 효과가 비용에 비해 제한적이었을 가능성이 크다.",
+        "final_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "조회 2,543 · 좋아요 43 · 댓글 4 · ER 10.8% (D+30)"
+      "last_written_reaction": "조회 2,543 · 좋아요 43 · 댓글 4 · ER 10.8% (확정)"
     },
     {
       "notion_row_id": "42239eba-97ed-81bd-ae65-fbf35cb4f973",
@@ -882,7 +890,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 49,
+      "days_since_post": 50,
       "computed": {
         "er": 0.10829493087557604,
         "vs_baseline": null,
