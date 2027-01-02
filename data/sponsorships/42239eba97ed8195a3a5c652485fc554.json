@@ -25,17 +25,17 @@
       "first_seen": "2026-12-29",
       "posted_at": "2026-12-18T12:28:32.000Z",
       "permalink": "https://www.instagram.com/p/DhFvUEQS6pM/",
-      "thumbnail": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/962320370_18651690268059735_26789273160724545_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDg1NTEyNjY2MDkxNzgzNjE4NjUxNjkwMjY1MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=JRcvUnRuNHwQ7kNvwGX0J7u&_nc_oc=AdokgD33p8qxu8pvVp3uZpQLGxaMNZzGkZIElSXdwd1SQ_cqta9h_2-U1JwWmDgcVxM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=G7hz7U_-xSrdcEW4x4y5cA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQb1RbSe994vIw90chtsfa3RCJzp_RfpCtEaqyCq-giuSg&oe=6B3CD357",
+      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/962320370_18651690268059735_26789273160724545_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDg1NTEyNjY2MDkxNzgzNjE4NjUxNjkwMjY1MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=JRcvUnRuNHwQ7kNvwHt5V7J&_nc_oc=AdrgrK8YyOegzRAEMjUwap4fbt_4zD_e6h8UdUiDplsGM9W7yXn8tR03Q_h1_Ve0jWI&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=_l7ORIg3R07fbTUZjHiNpA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQa5-IqXI1s7HQEZaP8q9SEWd_EHYmVdfugkRGDQa5uGPA&oe=6B3E24D7",
       "caption": "(💌저장•공유!)\n\n프리다이빙을 시작하려는데 장비는 어디서 사야 할지 고민이라면? 🤿\n\n마스크부터 스노클, 롱핀까지! 다이빙에 필요한 다양한 장비를 한곳에서 만나볼 수 있는 인투더블루(INTO THE BLUE) 소개할게요!💙\n@intotheblue_store \nhttps://www.intotheblue.kr\n\n제가 사용한 제품은\n✨고고 젤로 마스크\n🌟고고 롤업 스노클\n🩱고고 리버티 핀\n🧜‍♀️고고 메쉬백\n🐟고고 후드티\n💕고고 반팔티\n🫧고고 수건\n💖고고 수모\n\n특히 마스크와 스노클은 나에게 잘 맞는 제품을 사용하는 게 정말 중요하다는",
       "media_type": "VIDEO",
       "product": "REELS",
       "owner_username": "ur___jung",
       "metrics": {
-        "views": 2888,
+        "views": 2893,
         "likes": 45,
         "comments": 10
       },
-      "metrics_updated_at": "2027-01-01T10:49:11.647966+09:00",
+      "metrics_updated_at": "2027-01-02T10:51:27.657410+09:00",
       "history": [
         {
           "d": "2026-12-29",
@@ -60,19 +60,25 @@
           "views": 2888,
           "likes": 45,
           "comments": 10
+        },
+        {
+          "d": "2027-01-02",
+          "views": 2893,
+          "likes": 45,
+          "comments": 10
         }
       ],
       "baseline": {
         "views_median": 4063,
         "eng_median": 126.5,
         "n": 11,
-        "captured_at": "2027-01-01T10:49:11.647966+09:00"
+        "captured_at": "2027-01-02T10:51:27.657410+09:00"
       },
       "frozen": false,
-      "days_since_post": 13,
+      "days_since_post": 14,
       "computed": {
         "er": 0.0834597875569044,
-        "vs_baseline": 0.7108048240216589,
+        "vs_baseline": 0.7120354417917795,
         "cost_per_eng": null,
         "cost_per_view": null
       },
@@ -81,9 +87,14 @@
           "one_liner": "조회 2881로 팔로워 4.4배 도달, 참여율 8.35%는 양호하나 평소대비 0.71x로 부진. 가액 미상이라 비용효율 판단 보류",
           "days": 10,
           "analyzed_at": "2026-12-29T12:31:20.049674+09:00"
+        },
+        "d14": {
+          "one_liner": "평소대비 0.71x로 저조하나 팔로워 4.4배 도달·참여율 8.35%는 양호, 상품가액 미상이라 비용효율 판단 보류",
+          "days": 14,
+          "analyzed_at": "2027-01-02T10:51:27.657410+09:00"
         }
       },
-      "last_written_reaction": "조회 2,888 · 좋아요 45 · 댓글 10 · ER 8.3% · 평소대비 0.7x (D+13)"
+      "last_written_reaction": "조회 2,893 · 좋아요 45 · 댓글 10 · ER 8.3% · 평소대비 0.7x (D+14)"
     },
     {
       "notion_row_id": "42a39eba-97ed-81e4-a950-d5f5bbe196e9",
@@ -93,7 +104,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.09104704097116843,
         "vs_baseline": 0.20009844942160965,
@@ -312,8 +323,8 @@
       "media_kind": "릴스",
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.1047040971168437,
         "vs_baseline": 1.1282303716465665,
@@ -322,7 +333,7 @@
       },
       "posted_at": "2026-12-01T12:00:27.000Z",
       "permalink": "https://www.instagram.com/p/DgZ7FXAyTmt/",
-      "thumbnail": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/936371696_18644647387059735_1719466605252530112_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjUyMTk5MzU5MjUxOTA4NTE4NjQ0NjQ3Mzg0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMzLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=2_tPmjQnuD0Q7kNvwGj0PUv&_nc_oc=AdpNb6UC-ikubz3xnTqJLgin4lJUSl8bIIYbJ-clXniJ93yYSmjbyq-NcnB-jjF7Ues&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=_CwGh3vqghogaL3pF-hBUA&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUOJQQAAAA&oh=00_AQaIlHmILKFSl0P5TPjYZKY87ad-M1Ak4hs2FhoQMsjjWw&oe=6B3CD6B7",
+      "thumbnail": "https://scontent-mia3-1.cdninstagram.com/v/t51.82787-15/936371696_18644647387059735_1719466605252530112_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjUyMTk5MzU5MjUxOTA4NTE4NjQ0NjQ3Mzg0MDU5NzM1.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjExNzkuc2RyLnZpZGVvX3VzZXJfc2VsZWN0ZWRfdGh1bWJuYWlsLkMyLiFBYkNRcEFOV2ZvVyJ9&_nc_ohc=7mAE3yaVnQUQ7kNvwFhGcDy&_nc_oc=Ado3uPOwURmiIR__zSGIgX6wZCLG6lcjOmNxXOqbEolyUwU1ti2zSXbeN2bul0tn6J2QKiSdWc_qPcqYi7xZ1A02&_nc_zt=23&_nc_ht=scontent-mia3-1.cdninstagram.com&_nc_gid=TxFynE8BGNdVBU81xaMSPg&_nc_ss=70789&_nc_ct=FQQlBhUILDwVCBUOJQQAAAA&oh=00_AQb7-khRkmkCUc6wpysyKvQBrcHuqCTQ1H24fiPUgjl35w&oe=6B3E2837",
       "caption": "고고다이브 장비 자랑 TIME💗🤿\n\n예뻐서 해외여행에도 델꼬 갔다왔지요🫧\n\n🤿 고고 젤로 마스크\n🐬 고고 롤업 스노클\n🧜‍♀️ 고고 리버티 핀\n\n디자인부터 컬러 조합 내 스타일,,,💘\n물 속에서 더 빛나는 내 장비✨\n프린이가 추천하는 필수템 소개해드려요!! ദ്ദി\n\n고고다이브와 함께하는 물속 세상 탐험은 계속됩니다🩵\n\n⸻\n\n#고고서포터즈 #고고다이브 #인투더블루 #프리다이빙 #프리다이버\n\n다이빙을 배워보고 싶다면?! @gogodive\n다이빙제품은 @intotheblue_store",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -515,7 +526,7 @@
         "n": 11,
         "captured_at": "2027-01-01T10:49:11.647966+09:00"
       },
-      "last_written_reaction": "조회 4,584 · 좋아요 61 · 댓글 8 · ER 10.5% · 평소대비 1.1x (D+30)",
+      "last_written_reaction": "조회 4,584 · 좋아요 61 · 댓글 8 · ER 10.5% · 평소대비 1.1x (확정)",
       "analysis": {
         "d3": {
           "one_liner": "D+3 조회 4,307(팔로워의 6.5배), 평소대비 1.08x로 평소 수준이며 상품 가액 미상이라 비용효율 판단 보류",
@@ -526,7 +537,9 @@
           "one_liner": "평소 대비 1.12x로 평이하나 조회 4.5천(팔로워 6.8배)·참여율 10%로 양호, 상품가액 미상이라 비용효율 판단 보류",
           "days": 14,
           "analyzed_at": "2026-12-16T00:18:40.137548+09:00"
-        }
+        },
+        "final_verdict": "조회 4,584회는 팔로워(659명)의 약 7배이고 참여율도 10.47%로 높지만, 평소 대비 1.13배여서 협찬 효과라기보다 이 계정의 평소 릴스 성과 수준에 그쳤습니다. 상품 가액이 미기재라 비용 대비 효율(조회당·참여당 비용)은 확정할 수 없으며, 소액 제품이었다면 나노 인플루언서 서포터즈로서 무난한 수준, 고가 제품이었다면 도달 규모상 가치가 낮다고 판단됩니다. 지속 여부를 정하려면 상품 가액부터 기록해 조회당 비용을 산출하는 것이 필요합니다.",
+        "final_at": "2027-01-02T10:51:27.657410+09:00"
       }
     },
     {
@@ -537,7 +550,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.10925644916540213,
         "vs_baseline": 0.6857142857142857,
@@ -756,7 +769,7 @@
       "upload_date_notion": "2026-11-23",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 39,
+      "days_since_post": 40,
       "computed": {
         "er": 0.13353566009104703,
         "vs_baseline": 0.8380952380952381,
@@ -933,7 +946,7 @@
       "upload_date_notion": "2026-11-14",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 48,
+      "days_since_post": 49,
       "computed": {
         "er": 0.08497723823975721,
         "vs_baseline": 0.7607774732120608,

@@ -25,7 +25,7 @@
       "first_seen": "2026-12-08",
       "posted_at": "2026-12-01T22:57:34.000Z",
       "permalink": "https://www.instagram.com/p/DgbGoo-TMy6/",
-      "thumbnail": "https://instagram.frkh1-1.fna.fbcdn.net/v/t51.82787-15/940921055_1167544462687486_294786153291777120_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjg1NDI3MTU0ODE4MTY5MDExNjc1NDQ0NTkzNTQxNTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=vCXdFSg00hoQ7kNvwGNG7zT&_nc_oc=Adp17Igtjc04GZoFy_HipEHFWt_l6zh2q_xEpWQwxaI48Lg93UfwQBxFS5TcG-v3R6c&_nc_zt=23&_nc_ht=instagram.frkh1-1.fna&_nc_gid=BgvzlNJ1jlhtRXkuPRtK-w&_nc_ss=70b8c&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQaDEZ-Y23n--8Mni4VYX0obrwoJuIdCPLVyQKJaA2iILw&oe=6B3CE7D6",
+      "thumbnail": "https://scontent-mia3-3.cdninstagram.com/v/t51.82787-15/940921055_1167544462687486_294786153291777120_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjg1NDI3MTU0ODE4MTY5MDExNjc1NDQ0NTkzNTQxNTM%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRyLjcyMC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=bUJJsFABmM0Q7kNvwE0jm9n&_nc_oc=Adr7mSrZNrrrzOp2UIfLi2y_XTBF3pO2uNaOSk-AXDxXsidjCdRb-5cc25xQTEfmB6M&_nc_zt=23&_nc_ht=scontent-mia3-3.cdninstagram.com&_nc_gid=5vCA5XTMSQ_EDiV0w2NnWg&_nc_ss=70789&_nc_ct=FQQlBhUKLDwVCBUMJQQAAAA&oh=00_AQZu3FIMx4GwJGc3LHDdz5waQMltCwJIfgWRm6wbpPIO5g&oe=6B3E3956",
       "caption": "🌊 물 좋아 인간의 물속 성장일기 🤿🧜‍♀️\n\n작년 스쿠버다이빙에 이어\n올해는 프리다이빙에 도전 🩵\n\n강습에서 자세와 호흡을 하나씩 배우면서\n프리다이빙에 꼭 필요한 부분들을 알아가는 중이에요!\n\n강사님께 코칭받으면서 연습해 보니\n처음 시작부터 제대로 배우는 과정이\n얼마나 중요한지 느꼈어요 🤿🫧\n\n아직은 어설프고 물 속에서 헤매는 순간도 많지만,\n하나씩 배우고 조금씩 성장하는 과정이 너무 재밌어요!!\n\n강습 이후에는 강사님께서 연습를 위해\n수업에 대한 내용을 한번 더 정리해서 보내주셨어요🫶🏻\n\n꼼꼼하신 울 강사님🙌  @hoo__yaa",
       "media_type": "VIDEO",
       "product": "REELS",
@@ -182,8 +182,8 @@
           "comments": 3
         }
       ],
-      "frozen": false,
-      "days_since_post": 30,
+      "frozen": true,
+      "days_since_post": 31,
       "computed": {
         "er": 0.028592375366568914,
         "vs_baseline": null,
@@ -200,9 +200,11 @@
           "one_liner": "평소대비 데이터 없음; 참여율 2.63% 무난하나 39만원 기준 참여당 약 5,417원·조회당 238원으로 비용효율 낮음",
           "days": 14,
           "analyzed_at": "2026-12-16T18:27:32.654330+09:00"
-        }
+        },
+        "final_verdict": "상품 가액 39만 원으로 조회 1,668회(팔로워의 약 61%)와 참여 78건을 얻었습니다. 참여율 2.86%는 소형 계정 기준 무난하지만, 비용 효율은 매우 낮습니다. 제공된 단가(참여당 2,500원, 조회당 116.9원)를 재계산하면 실제로는 참여당 약 5,000원, 조회당 약 234원으로 2배이며, 평소 게시물 대비 성과를 확인할 수 없어 추가 효과도 입증되지 않으므로 비용 대비 가치가 낮은 협찬으로 판단합니다.",
+        "final_at": "2027-01-02T10:51:27.657410+09:00"
       },
-      "last_written_reaction": "조회 1,668 · 좋아요 75 · 댓글 3 · ER 2.9% (D+30)"
+      "last_written_reaction": "조회 1,668 · 좋아요 75 · 댓글 3 · ER 2.9% (확정)"
     },
     {
       "notion_row_id": "bcc39eba-97ed-82af-ba73-011a66a412c6",
@@ -400,7 +402,7 @@
         "captured_at": "2026-12-30T10:47:53.973981+09:00"
       },
       "frozen": true,
-      "days_since_post": 32,
+      "days_since_post": 33,
       "computed": {
         "er": 0.06121700879765396,
         "vs_baseline": 0.7405764966740577,

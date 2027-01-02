@@ -24,7 +24,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.0967741935483871,
         "vs_baseline": null,
@@ -238,7 +238,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.12903225806451613,
         "vs_baseline": 0.5436893203883495,
@@ -457,7 +457,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.11981566820276497,
         "vs_baseline": 0.5048543689320388,
@@ -676,7 +676,7 @@
       "upload_date_notion": null,
       "first_seen": "2026-12-02",
       "frozen": true,
-      "days_since_post": 31,
+      "days_since_post": 32,
       "computed": {
         "er": 0.10829493087557604,
         "vs_baseline": null,
@@ -890,7 +890,7 @@
       "upload_date_notion": "2026-11-11",
       "first_seen": "2026-11-24",
       "frozen": true,
-      "days_since_post": 50,
+      "days_since_post": 51,
       "computed": {
         "er": 0.10829493087557604,
         "vs_baseline": null,
